@@ -1,5 +1,5 @@
 {
-  "seq": 1796505981,
+  "seq": 1796506922,
   "games": [
     {
       "id": "HotelArchitect",
@@ -884,9 +884,9 @@
     }
   ],
   "host": {
-    "version": "2.0.9",
-    "url": "releases/NioTrainer-2.0.9.exe",
-    "sha256": "419f2d3b97e2f80d1e0334062074247097dba251da5b37f5a6a80c09951d4aec",
-    "size": 579683
+    "version": "2.0.10",
+    "url": "releases/NioTrainer-2.0.10.exe",
+    "sha256": "7d1b53f9baa0ce4751613fa0f59ae902862efb0fe45bb86e61e0f1f8d3a1f82a",
+    "size": 837733
   }
 }
