@@ -1,5 +1,5 @@
 {
-  "seq": 1796506922,
+  "seq": 1796509963,
   "games": [
     {
       "id": "HotelArchitect",
@@ -591,6 +591,141 @@
       "minHost": null
     },
     {
+      "id": "StrandedAlienDawn",
+      "name": "Stranded: Alien Dawn",
+      "titleTop": "Stranded",
+      "titleBottom": "Alien Dawn",
+      "steamAppId": 1324130,
+      "process": "StrandedSteam",
+      "version": "1.0.0.0",
+      "sdk": "1.3.0.0",
+      "url": "releases/StrandedAlienDawn-1.0.0.0.nio",
+      "sha256": "91440597f54fe8e471d589e0f91921b425c66703893d5a4e6957a4b08a126414",
+      "size": 36352,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "God mód preživších",
+          "desc": "Nesmrteľní, nepotrebujú jesť, spať ani oddych",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Vyliečiť a nasýtiť všetkých",
+          "desc": "Zdravie, choroby, jedlo, únava, nálada (oživí mŕtvych)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Nastaviť všetky skilly",
+          "desc": "Úroveň všetkých zručností preživších (1 – 10)",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Okamžite dostavať všetko",
+          "desc": "Dodá materiál a dokončí všetky stavby",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Vyskúmať všetko",
+          "desc": "Všetky technológie + terénny výskum",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Dorásť úrodu",
+          "desc": "Všetky plodiny a ovocie hneď zrelé",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Surovina pod kurzor",
+          "desc": "Počet kusov pod kurzor myši v hre; surovinu vyber v menu hry (Num0)",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Naplniť všetky sklady",
+          "desc": "Každý sklad sa zaplní na maximum",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobok rýchlosti (1 = normál, max 50)",
+          "hasValue": true,
+          "default": 5,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Odomknúť budovy a recepty",
+          "desc": "Všetko v menu stavby a výroby",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Zabiť agresívnych votrelcov",
+          "desc": "Útočiace zvieratá a nájazdníci",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 2
+        },
+        {
+          "name": "Ochočiť zvieratá pri kurzore",
+          "desc": "Polomer v metroch okolo kurzora myši v hre",
+          "hasValue": true,
+          "default": 30,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Opraviť, nabiť a zásobiť",
+          "desc": "Opraví budovy, nabije batérie, doplní palivo",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Teleport vybraných na kurzor",
+          "desc": "Presunie označené jednotky / objekty na kurzor myši v hre",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true
+        },
+        {
+          "name": "Vstavané cheaty hry (Ctrl-C)",
+          "desc": "Vývojárske cheaty v infopaneli objektov",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false
+        }
+      ],
+      "minHost": null
+    },
+    {
       "id": "TheSpellBrigade",
       "name": "The Spell Brigade",
       "titleTop": "The Spell",
@@ -884,9 +1019,9 @@
     }
   ],
   "host": {
-    "version": "2.0.10",
-    "url": "releases/NioTrainer-2.0.10.exe",
-    "sha256": "7d1b53f9baa0ce4751613fa0f59ae902862efb0fe45bb86e61e0f1f8d3a1f82a",
-    "size": 837733
+    "version": "2.0.11",
+    "url": "releases/NioTrainer-2.0.11.exe",
+    "sha256": "a1895961fbb2da6eded8ce7a96364da5a5137c3ab32f2beb5ed17eb97627f53e",
+    "size": 940133
   }
 }
