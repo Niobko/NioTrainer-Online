@@ -1,5 +1,5 @@
 {
-  "seq": 1796431963,
+  "seq": 1796470075,
   "games": [
     {
       "id": "HotelArchitect",
@@ -8,11 +8,11 @@
       "titleBottom": "Architect",
       "steamAppId": 1602000,
       "process": "HotelArchitect-Win64-Shipping",
-      "version": "1.1.1.0",
-      "sdk": "1.1.0.0",
-      "url": "releases/HotelArchitect-1.1.1.0.nio",
-      "sha256": "73574383ca0e1d322d19a9bc1e5c3fa099339e73caea4ee5599b12a9980eb1a5",
-      "size": 32768,
+      "version": "1.1.3.0",
+      "sdk": "1.2.0.0",
+      "url": "releases/HotelArchitect-1.1.3.0.nio",
+      "sha256": "318aa0360e84683a60a9dbb87cfa281918ceb3043a1444b79ed1ad30733636c9",
+      "size": 33792,
       "testedBuilds": [],
       "cheats": [
         {
@@ -20,196 +20,224 @@
           "desc": "Sandbox režim – peniaze sa neminú",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 3
         },
         {
           "name": "Okamžitá stavba",
           "desc": "Všetko sa postaví hneď",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 6
         },
         {
           "name": "Nekonečné body vylepšení",
           "desc": "Upgrade body sa neminú",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 4
         },
         {
           "name": "Okamžitý tréning personálu",
           "desc": "Školenie zamestnancov ihneď",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 4
         },
         {
           "name": "Vždy čistý hotel",
           "desc": "Každých 5 s vyčistí celý hotel",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 6
         },
         {
           "name": "Vždy plné zásoby",
           "desc": "Každých 5 s doplní všetky predmety",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 5
         },
         {
           "name": "Nastaviť peniaze",
           "desc": "Presná suma na účte ($)",
           "hasValue": true,
           "default": 1000000,
-          "isAction": true
+          "isAction": true,
+          "category": 3
         },
         {
           "name": "Nastaviť hviezdy",
           "desc": "Hodnotenie hotela 1 – 5",
           "hasValue": true,
           "default": 5,
-          "isAction": true
+          "isAction": true,
+          "category": 4
         },
         {
           "name": "Pridať body vylepšení",
           "desc": "Pripíše upgrade body",
           "hasValue": true,
           "default": 10,
-          "isAction": true
+          "isAction": true,
+          "category": 4
         },
         {
           "name": "Posunúť čas (hodiny)",
           "desc": "Pretočí herný čas o X hodín",
           "hasValue": true,
           "default": 6,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Posunúť čas (dni)",
           "desc": "Pretočí herný čas o X dní",
           "hasValue": true,
           "default": 1,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Dni do dôchodku (vybraný)",
           "desc": "Vybranému zamestnancovi pridá dni",
           "hasValue": true,
           "default": 365,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "+10 000 $",
           "desc": "Pripíše 10 000 $",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 3
         },
         {
           "name": "Resetovať peniaze",
           "desc": "Vráti peniaze na začiatočnú sumu",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 3
         },
         {
           "name": "Vyčistiť všetko",
           "desc": "Jednorazovo vyčistí celý hotel",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Doplniť zásoby",
           "desc": "Jednorazovo doplní všetky predmety",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 5
         },
         {
           "name": "Zašpiniť všetko",
           "desc": "Celý hotel bude špinavý",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Vyhodiť všetkých hostí",
           "desc": "Všetci hostia odídu",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Zavolať kritika",
           "desc": "Príde hotelový kritik",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Rezervovať izbu",
           "desc": "Vytvorí novú rezerváciu",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Nová príležitosť",
           "desc": "Ponúkne novú príležitosť",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 4
         },
         {
           "name": "Obnoviť ponuku personálu",
           "desc": "Noví uchádzači o prácu",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Zavolať smetiarske auto",
           "desc": "Odvezie odpad",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Zavolať zásobovanie",
           "desc": "Príde zásobovacie auto",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 5
         },
         {
           "name": "Level up (vybraný)",
           "desc": "Vybraný zamestnanec získa level",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 4
         },
         {
           "name": "Opraviť predmet (vybraný)",
           "desc": "Opraví označený predmet",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 5
         },
         {
           "name": "Označiť na opravu",
           "desc": "Označený predmet na opravu",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 5
         },
         {
           "name": "Označiť na výmenu",
           "desc": "Označený predmet na výmenu",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 5
         },
         {
           "name": "Zvracanie (vybraný)",
@@ -242,11 +270,11 @@
       "titleBottom": "Chefs!",
       "steamAppId": 1001270,
       "process": "Kebab Chefs! - Restaurant Simulator",
-      "version": "1.2.1.0",
-      "sdk": "1.1.0.0",
-      "url": "releases/KebabChefs-1.2.1.0.nio",
-      "sha256": "e7b51dd82e4bee5c943d555bd73da7754a0f75a1287bcf2befc7d6f6d13b10da",
-      "size": 151552,
+      "version": "1.2.3.0",
+      "sdk": "1.2.0.0",
+      "url": "releases/KebabChefs-1.2.3.0.nio",
+      "sha256": "5466f2de9fec053ef0235695143ba2ef34b8f49aa0ec023c3f637583ed4c1d91",
+      "size": 152064,
       "testedBuilds": [
         26054177
       ],
@@ -256,63 +284,72 @@
           "desc": "Peniaze nikdy neklesnú pod zadanú sumu",
           "hasValue": true,
           "default": 999999,
-          "isAction": false
+          "isAction": false,
+          "category": 3
         },
         {
           "name": "Body kuchára",
           "desc": "Cook Points nikdy neklesnú pod zadanú hodnotu",
           "hasValue": true,
           "default": 99,
-          "isAction": false
+          "isAction": false,
+          "category": 4
         },
         {
           "name": "Pridať XP",
           "desc": "Jednorazovo pridá zadané množstvo skúseností",
           "hasValue": true,
           "default": 5000,
-          "isAction": true
+          "isAction": true,
+          "category": 4
         },
         {
           "name": "Rýchlosť pohybu",
           "desc": "Násobič rýchlosti chôdze a behu",
           "hasValue": true,
           "default": 2,
-          "isAction": false
+          "isAction": false,
+          "category": 1
         },
         {
           "name": "Super skok",
           "desc": "Násobič výšky skoku",
           "hasValue": true,
           "default": 2.5,
-          "isAction": false
+          "isAction": false,
+          "category": 1
         },
         {
           "name": "Trpezliví zákazníci",
           "desc": "Zákazníci čakajú takmer donekonečna",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 6
         },
         {
           "name": "Viac zákazníkov",
           "desc": "Násobič rýchlosti príchodu zákazníkov",
           "hasValue": true,
           "default": 3,
-          "isAction": false
+          "isAction": false,
+          "category": 6
         },
         {
           "name": "Rýchlosť času",
           "desc": "Násobič plynutia dňa (0 = zastavený čas)",
           "hasValue": true,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 6
         },
         {
           "name": "Spokojnosť zákazníkov",
           "desc": "Drží spokojnosť reštaurácie na zadanom % (0–100)",
           "hasValue": true,
           "default": 100,
-          "isAction": false
+          "isAction": false,
+          "category": 6
         }
       ],
       "minHost": null
@@ -324,11 +361,11 @@
       "titleBottom": "Tycoon 2",
       "steamAppId": 486860,
       "process": "MT2",
-      "version": "1.1.0.0",
-      "sdk": "1.1.0.0",
-      "url": "releases/MMORPGTycoon2-1.1.0.0.nio",
-      "sha256": "1f5c5fdabc12d4438417e8f5b504337731cb5bd4cfb77cbba845c8650ffe686d",
-      "size": 14848,
+      "version": "1.1.2.0",
+      "sdk": "1.2.0.0",
+      "url": "releases/MMORPGTycoon2-1.1.2.0.nio",
+      "sha256": "0da6ec6cb84756c589e5a79361ebe89f9051b25a0405750408187009277ce3b5",
+      "size": 15872,
       "testedBuilds": [
         26719430
       ],
@@ -338,72 +375,228 @@
           "desc": "Nová hra: nastaví voľné body (potom klikni +/− v hre)",
           "hasValue": true,
           "default": 50,
-          "isAction": true
+          "isAction": true,
+          "category": 4
         },
         {
           "name": "Nekonečné body",
           "desc": "Nová hra: voľné body sa neminú",
           "hasValue": true,
           "default": 99,
-          "isAction": false
+          "isAction": false,
+          "category": 4
         },
         {
           "name": "Príťažlivosť pre hráčov",
           "desc": "Nová hra: Prieskum, Spoločenskí, Úspech, Boj, Reklama",
           "hasValue": true,
           "default": 20,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Sloty (triedy, monštrá, NPC…)",
           "desc": "Nová hra: všetky sloty vrátane dungeonov",
           "hasValue": true,
           "default": 10,
-          "isAction": true
+          "isAction": true,
+          "category": 6
         },
         {
           "name": "Pridať peniaze",
           "desc": "Pripočíta zvolenú sumu",
           "hasValue": true,
           "default": 1000000,
-          "isAction": true
+          "isAction": true,
+          "category": 3
         },
         {
           "name": "Nastaviť peniaze",
           "desc": "Nastaví presnú sumu",
           "hasValue": true,
           "default": 10000000,
-          "isAction": true
+          "isAction": true,
+          "category": 3
         },
         {
           "name": "Peniaze nikdy neklesnú",
           "desc": "Výdavky neuberajú, príjmy pribúdajú",
           "hasValue": false,
           "default": 0,
-          "isAction": false
+          "isAction": false,
+          "category": 3
         },
         {
           "name": "Nekonečné peniaze",
           "desc": "Drží peniaze aspoň na zvolenej sume",
           "hasValue": true,
           "default": 999999999,
-          "isAction": false
+          "isAction": false,
+          "category": 3
         },
         {
           "name": "Všetko na maximum",
           "desc": "Nová hra: 99 bodov, príťažlivosť 20, sloty 10 (potom klikni +/−)",
           "hasValue": false,
           "default": 0,
-          "isAction": true
+          "isAction": true,
+          "category": 6
+        }
+      ],
+      "minHost": null
+    },
+    {
+      "id": "YetAnotherZombieSurvivors",
+      "name": "Yet Another Zombie Survivors",
+      "titleTop": "Yet Another",
+      "titleBottom": "Zombie Survivors",
+      "steamAppId": 2163330,
+      "process": "Yet Another Zombie Survivors",
+      "version": "1.0.3.0",
+      "sdk": "1.3.0.0",
+      "url": "releases/YetAnotherZombieSurvivors-1.0.3.0.nio",
+      "sha256": "429acc5c8c3641f04d55e5757b1d722bed6b4a8c97283d9070394f8e2e60d692",
+      "size": 157184,
+      "testedBuilds": [
+        26074946
+      ],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Zdravie celého tímu sa drží na maxime",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Pridať peniaze",
+          "desc": "Jednorazovo pridá zadanú sumu do aktuálneho behu",
+          "hasValue": true,
+          "default": 10000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať XP",
+          "desc": "Jednorazovo pridá zadané množstvo skúseností",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Skill pointy",
+          "desc": "Body stromu schopností nikdy neklesnú pod zadanú hodnotu (uložený postup)",
+          "hasValue": true,
+          "default": 99,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Násobič rýchlosti pohybu tímu",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Násobič poškodenia",
+          "desc": "Násobič poškodenia zbraní a schopností",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť streľby",
+          "desc": "Bonus k rýchlosti streľby v % (100 = dvojnásobná)",
+          "hasValue": true,
+          "default": 100,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Nekonečná munícia",
+          "desc": "Zásobníky sú stále plné, bez prebíjania",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Skrátenie cooldownu",
+          "desc": "Bonus ku skráteniu cooldownu schopností a zbraní v % (1000 ≈ 88 %)",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Násobič XP",
+          "desc": "Násobič získaných skúseností",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Násobič peňazí",
+          "desc": "Násobič zbieraných peňazí",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Veľký magnet",
+          "desc": "Násobič dosahu zbierania predmetov",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Šťastie",
+          "desc": "Nastaví štatistiku šťastia na zadanú hodnotu",
+          "hasValue": true,
+          "default": 100,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rerolly",
+          "desc": "Počet prelosovaní pri výbere vylepšení (panel hry ukazuje pôvodný počet)",
+          "hasValue": true,
+          "default": 99,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Kritické zásahy",
+          "desc": "Šanca na kritický zásah zbraní a schopností 100 %",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Okamžité víťazstvo",
+          "desc": "Jednorazovo ukončí aktuálny beh víťazstvom",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
         }
       ],
       "minHost": null
     }
   ],
   "host": {
-    "version": "2.0.1",
-    "url": "releases/NioTrainer-2.0.1.exe",
-    "sha256": "3da39a0ab6d10b37ee4c4dae00b3b7520276e9d49387517001509ddf83cae741",
-    "size": 548963
+    "version": "2.0.5",
+    "url": "releases/NioTrainer-2.0.5.exe",
+    "sha256": "14a4745c211a323c26ac27daf822c64e0f6b414247b779877840b0b5d04913bf",
+    "size": 575587
   }
 }
