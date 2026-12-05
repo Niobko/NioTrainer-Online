@@ -1,5 +1,5 @@
 {
-  "seq": 1796499876,
+  "seq": 1796505981,
   "games": [
     {
       "id": "HotelArchitect",
@@ -446,6 +446,151 @@
       "minHost": null
     },
     {
+      "id": "SoulstoneSurvivors",
+      "name": "Soulstone Survivors",
+      "titleTop": "Soulstone",
+      "titleBottom": "Survivors",
+      "steamAppId": 2066020,
+      "process": "Soulstone Survivors",
+      "version": "1.0.0.0",
+      "sdk": "1.3.0.0",
+      "url": "releases/SoulstoneSurvivors-1.0.0.0.nio",
+      "sha256": "e0f04b8b8d52b8b4bee5d53b59aefa76fc71fc5885f4c1bd91e3d8e965a4181f",
+      "size": 156160,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Hráč nedostáva poškodenie a zdravie sa drží na maxime",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Pridať Minor Soulstones",
+          "desc": "Jednorazovo pridá zadaný počet Minor Soulstones (uložený postup)",
+          "hasValue": true,
+          "default": 10000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať ostatné soulstones",
+          "desc": "Jednorazovo pridá zadaný počet z každého druhu: Corrupted, Vile, Wicked, Hateful, Rogue",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať XP",
+          "desc": "Jednorazovo pridá zadané množstvo skúseností",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Level up",
+          "desc": "Jednorazovo zvýši level o jeden",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Poškodenie",
+          "desc": "Bonus k poškodeniu v % (400 = +400 %)",
+          "hasValue": true,
+          "default": 400,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť útoku",
+          "desc": "Bonus k rýchlosti sesílania schopností v %",
+          "hasValue": true,
+          "default": 100,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Kritické zásahy",
+          "desc": "Šanca na kritický zásah +100 %",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Plocha schopností",
+          "desc": "Bonus k ploche schopností v %",
+          "hasValue": true,
+          "default": 100,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Multicast",
+          "desc": "Bonus k šanci na viacnásobné zoslanie v %",
+          "hasValue": true,
+          "default": 100,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Bonus k rýchlosti pohybu v %",
+          "hasValue": true,
+          "default": 100,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Veľký magnet",
+          "desc": "Bonus k dosahu zbierania predmetov v %",
+          "hasValue": true,
+          "default": 200,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Bonus k XP",
+          "desc": "Bonus k zisku skúseností v %",
+          "hasValue": true,
+          "default": 200,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Bonus k soulstones",
+          "desc": "Bonus k zisku soulstones v %",
+          "hasValue": true,
+          "default": 200,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Rerolly, banish a zámky",
+          "desc": "Jednorazovo pridá zadaný počet rerollov, banishov a zámkov pre výber schopností",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Zabiť nepriateľov",
+          "desc": "Jednorazovo zabije všetkých nepriateľov vrátane bossov",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        }
+      ],
+      "minHost": null
+    },
+    {
       "id": "TheSpellBrigade",
       "name": "The Spell Brigade",
       "titleTop": "The Spell",
@@ -739,9 +884,9 @@
     }
   ],
   "host": {
-    "version": "2.0.8",
-    "url": "releases/NioTrainer-2.0.8.exe",
-    "sha256": "231b6be29dc3aa8bff718fe66ad908b6b5fadc65b60c212b60440f0b039582a4",
+    "version": "2.0.9",
+    "url": "releases/NioTrainer-2.0.9.exe",
+    "sha256": "419f2d3b97e2f80d1e0334062074247097dba251da5b37f5a6a80c09951d4aec",
     "size": 579683
   }
 }
