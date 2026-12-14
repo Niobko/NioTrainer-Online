@@ -1,5 +1,5 @@
 {
-  "seq": 1796567029,
+  "seq": 1797212566,
   "games": [
     {
       "id": "DeepRockGalacticSurvivor",
@@ -582,6 +582,279 @@
         {
           "name": "Všetko na maximum",
           "desc": "Nová hra: 99 bodov, príťažlivosť 20, sloty 10 (potom klikni +/−)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        }
+      ],
+      "minHost": null
+    },
+    {
+      "id": "RimWorld",
+      "name": "RimWorld",
+      "titleTop": "Rim",
+      "titleBottom": "World",
+      "steamAppId": 294100,
+      "process": "RimWorld",
+      "version": "1.0.0.0",
+      "sdk": "1.3.0.0",
+      "url": "releases/RimWorld-1.0.0.0.nio",
+      "sha256": "354688c38c38e11b390ee1ecfc6010742ee7d31a324e175a194b64cbe1ce7f0c",
+      "size": 184832,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Nesmrteľní kolonisti",
+          "desc": "Kolonisti a tvoje zvieratá neprijímajú žiadne poškodenie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Vyliečiť kolonistov",
+          "desc": "Zranenia, choroby, závislosti, jazvy aj chýbajúce časti tela",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Oživiť mŕtvych kolonistov",
+          "desc": "Všetky telá a hroby tvojich ľudí na mape",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Plné potreby a nálada",
+          "desc": "Jedlo, spánok, zábava, nálada aj ostatné potreby sú na maxime",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Bez psychických zrútení",
+          "desc": "Nové nevzniknú a prebiehajúce sa ukončia",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Násobok rýchlosti tvojich ľudí a zvierat",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nosnosť",
+          "desc": "Násobok množstva, ktoré kolonista unesie v rukách",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť práce",
+          "desc": "Násobok rýchlosti stavania, ťažby, výroby, výskumu a ďalších prác",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Poškodenie nepriateľov",
+          "desc": "Násobok poškodenia, ktoré dostávajú nepriatelia",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Presné zásahy",
+          "desc": "Streľba aj útoky zblízka majú najvyššiu presnosť",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť útoku",
+          "desc": "Násobok rýchlosti mierenia, streľby a útokov zblízka",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zabiť nepriateľov",
+          "desc": "Všetci viditeľní nepriatelia na mape",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 2
+        },
+        {
+          "name": "Neobmedzené psychické sily",
+          "desc": "Plné sústredenie a žiadne psychické teplo (DLC Royalty)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Pridať striebro",
+          "desc": "Počet kusov (max 20 000) na miesto obchodu",
+          "hasValue": true,
+          "default": 5000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať materiál",
+          "desc": "Oceľ, drevo, plastoceľ, urán a látka po toľko kusov, súčiastky desatina",
+          "hasValue": true,
+          "default": 500,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať jedlo",
+          "desc": "Počet balených jedál, ktoré sa nekazia",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať lieky",
+          "desc": "Počet bežných aj najlepších liekov",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Naplniť sklady",
+          "desc": "Každá kôpka v sklade sa doplní na maximum",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Neobmedzená elektrina",
+          "desc": "Všetky elektrické siete majú energiu navyše",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Opraviť, nabiť a zásobiť",
+          "desc": "Budovy, poruchy, batérie, palivo a uhasenie požiarov",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Dorásť úrodu",
+          "desc": "Všetky zasadené rastliny sú hneď zrelé",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Dokončiť aktuálny výskum",
+          "desc": "Výskum vybraný v hre",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Dokončiť všetky výskumy",
+          "desc": "Odomkne celý strom výskumu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Nastaviť zručnosti",
+          "desc": "Úroveň všetkých zručností kolonistov (0 – 20)",
+          "hasValue": true,
+          "default": 20,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Získať označených",
+          "desc": "Väzni, cudzinci, zvieratá a mechanoidi označení v hre sa pridajú k tebe",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Stavanie zadarmo",
+          "desc": "Budovy stoja hneď, bez materiálu, práce a výskumu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Dokončiť stavby",
+          "desc": "Všetky naplánované a rozostavané stavby bez materiálu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Rýchle karavány",
+          "desc": "Karavány cestujú po svete 100× rýchlejšie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Bez nájazdov a udalostí",
+          "desc": "Rozprávač neposiela nové udalosti (ani obchodníkov a návštevy)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Pekné počasie",
+          "desc": "Jasná obloha a koniec dočasných javov (vlna horúčav, zatmenie…)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Spriateliť frakcie",
+          "desc": "Vzťahy na maximum so všetkými, s ktorými sa dá vyjednávať",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Odhaliť mapu",
+          "desc": "Odstráni hmlu z otvorenej mapy",
           "hasValue": false,
           "default": 0,
           "isAction": true,
@@ -1309,9 +1582,9 @@
     }
   ],
   "host": {
-    "version": "2.0.13",
-    "url": "releases/NioTrainer-2.0.13.exe",
-    "sha256": "deb32a6212cb9668c35eb9a7d77df27c5435ab15f1969077fce10bf60f3eb5f9",
-    "size": 1017957
+    "version": "2.0.14",
+    "url": "releases/NioTrainer-2.0.14.exe",
+    "sha256": "b539d1e2b00ac51fe9266633a901f3419017797d17086c1a4ff98665307f4210",
+    "size": 1128549
   }
 }
