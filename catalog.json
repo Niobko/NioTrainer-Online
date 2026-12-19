@@ -1,5 +1,5 @@
 {
-  "seq": 1797720041,
+  "seq": 1797721532,
   "games": [
     {
       "id": "ACMirage",
@@ -964,10 +964,10 @@
       "titleBottom": "world",
       "steamAppId": 1623730,
       "process": "Palworld-Win64-Shipping",
-      "version": "1.2.8.0",
+      "version": "1.2.9.0",
       "sdk": "1.4.0.0",
-      "url": "releases/Palworld-1.2.8.0.nio",
-      "sha256": "4222ac60f201b32bfe29bb936a8c8e5a2d407401e20752709f966c2abec8196b",
+      "url": "releases/Palworld-1.2.9.0.nio",
+      "sha256": "743fe0c7b40350ce14c3cf8c305301e3b102625efe459fdc04ea278e1a944edd",
       "size": 314368,
       "testedBuilds": [],
       "cheats": [
