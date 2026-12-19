@@ -1,5 +1,5 @@
 {
-  "seq": 1797708722,
+  "seq": 1797720041,
   "games": [
     {
       "id": "ACMirage",
@@ -964,11 +964,11 @@
       "titleBottom": "world",
       "steamAppId": 1623730,
       "process": "Palworld-Win64-Shipping",
-      "version": "1.2.7.0",
+      "version": "1.2.8.0",
       "sdk": "1.4.0.0",
-      "url": "releases/Palworld-1.2.7.0.nio",
-      "sha256": "f2738d69773ea778ba7856fcc5490a6999b24e6c523b7353e87cd66349d26885",
-      "size": 313856,
+      "url": "releases/Palworld-1.2.8.0.nio",
+      "sha256": "4222ac60f201b32bfe29bb936a8c8e5a2d407401e20752709f966c2abec8196b",
+      "size": 314368,
       "testedBuilds": [],
       "cheats": [
         {
@@ -5958,9 +5958,9 @@
     }
   ],
   "host": {
-    "version": "3.0.1",
-    "url": "releases/NioTrainer-3.0.1.exe",
-    "sha256": "479951bd688643d7b7537fb5767c284ee40e7fc284c992ba85d61a033778f061",
-    "size": 1272419
+    "version": "3.0.2",
+    "url": "releases/NioTrainer-3.0.2.exe",
+    "sha256": "243ee65a78957a2e1e44bd873a029377994f56d539288fd4254f7e167c5aeca2",
+    "size": 1276515
   }
 }
