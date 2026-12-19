@@ -1,6 +1,202 @@
 {
-  "seq": 1797685763,
+  "seq": 1797695501,
   "games": [
+    {
+      "id": "ACValhalla",
+      "name": "Assassin's Creed Valhalla",
+      "titleTop": "Assassin's Creed",
+      "titleBottom": "Valhalla",
+      "steamAppId": 2208920,
+      "process": "ACValhalla",
+      "version": "1.1.0.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/ACValhalla-1.1.0.0.nio",
+      "sha256": "72675b92bd37e81db4d7e27e5fe9251ffb6e5f86b9dff6046d89118bb6569522",
+      "size": 34816,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Eivor neprijíma žiadne poškodenie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Doplniť zdravie",
+          "desc": "Okamžite vylieči na maximum",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Nekonečný adrenalín",
+          "desc": "Adrenalín na schopnosti je stále plný",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Neviditeľnosť",
+          "desc": "Nepriatelia ťa nezbadajú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Násobič poškodenia",
+          "desc": "Násobok poškodenia, ktoré dáva Eivor",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zabitie jedným zásahom",
+          "desc": "Každý zásah nepriateľa zabije",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Nekonečné šípy",
+          "desc": "Drží všetky tri druhy šípov aspoň na zvolenom počte",
+          "hasValue": true,
+          "default": 50,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Pridať striebro",
+          "desc": "Pripočíta zvolenú sumu",
+          "hasValue": true,
+          "default": 10000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať materiál",
+          "desc": "Vyber materiál a zadaj počet kusov",
+          "hasValue": true,
+          "default": 500,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Koža",
+            "Železná ruda",
+            "Titán",
+            "Látka",
+            "Uhlíkový ingot",
+            "Niklový ingot",
+            "Volfrámový ingot",
+            "Zásoby (osada)",
+            "Suroviny (osada)"
+          ]
+        },
+        {
+          "name": "Doplniť prídely",
+          "desc": "Naplní vrecko s jedlom",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať body schopností",
+          "desc": "Voľné body do stromu schopností",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Násobič striebra a skúseností",
+          "desc": "1 až 100; platí do reštartu hry, dá sa iba zvýšiť",
+          "hasValue": true,
+          "default": 5,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobok rýchlosti celej hry (0,1 až 10)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchly kôň všade",
+          "desc": "Bez spomalenia v mestách (prejaví sa po odchode z mesta)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Výhra v Orlogu",
+          "desc": "Vyhráš po dokončení aktuálneho kola",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Výhra v pití",
+          "desc": "Súťaž v pití vyhráš hneď po začatí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Nekonečná výdrž",
+          "desc": "Eivor sa neunaví pri behu, úskokoch ani boji",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečná výdrž koňa",
+          "desc": "Kôň ani iné zviera, na ktorom jazdíš, sa neunaví",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečný kyslík",
+          "desc": "Pod vodou sa neutopíš",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Okamžite natiahnutý luk",
+          "desc": "Luk má plnú silu hneď, ako začneš mieriť",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Teleport na waypoint",
+          "desc": "Presunie Eivor na cieľ označený na mape",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        }
+      ],
+      "minHost": null
+    },
     {
       "id": "DeepRockGalacticSurvivor",
       "name": "Deep Rock Galactic: Survivor",
