@@ -1,5 +1,5 @@
 {
-  "seq": 1797640484,
+  "seq": 1797685664,
   "games": [
     {
       "id": "DeepRockGalacticSurvivor",
@@ -5591,9 +5591,9 @@
     }
   ],
   "host": {
-    "version": "2.0.17",
-    "url": "releases/NioTrainer-2.0.17.exe",
-    "sha256": "d7405b7e635e17c4789d247c81b5b85e7ea31747fc71f3bed588dc096105285a",
-    "size": 1133157
+    "version": "2.0.18",
+    "url": "releases/NioTrainer-2.0.18.exe",
+    "sha256": "e410aca95dd39a27fffa1bc6453dc6653f460cbf45ad96bdd026591bd20eb560",
+    "size": 1137253
   }
 }
