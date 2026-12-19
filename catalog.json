@@ -1,5 +1,5 @@
 {
-  "seq": 1797685664,
+  "seq": 1797685763,
   "games": [
     {
       "id": "DeepRockGalacticSurvivor",
@@ -597,11 +597,11 @@
       "titleBottom": "world",
       "steamAppId": 1623730,
       "process": "Palworld-Win64-Shipping",
-      "version": "1.2.5.0",
+      "version": "1.2.7.0",
       "sdk": "1.4.0.0",
-      "url": "releases/Palworld-1.2.5.0.nio",
-      "sha256": "84733d49bd506edf546ff8aea1b1fe64f74716e3cfd27bed94d3829ae013a6dd",
-      "size": 312832,
+      "url": "releases/Palworld-1.2.7.0.nio",
+      "sha256": "f2738d69773ea778ba7856fcc5490a6999b24e6c523b7353e87cd66349d26885",
+      "size": 313856,
       "testedBuilds": [],
       "cheats": [
         {
@@ -630,7 +630,7 @@
         },
         {
           "name": "Nekonečná stamina",
-          "desc": "Stamina hráča neklesá",
+          "desc": "Stamina hráča neklesá ani pri kácaní, ťažení a útoku",
           "hasValue": false,
           "default": 0,
           "isAction": false,
@@ -876,7 +876,7 @@
         },
         {
           "name": "Nekonečná munícia",
-          "desc": "Náboje do zbrane v ruke sa v batohu samy dopĺňajú",
+          "desc": "Náboje do zbrane v ruke sa v batohu po každom prebití doplnia na 200",
           "hasValue": false,
           "default": 0,
           "isAction": false,
