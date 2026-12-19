@@ -1,5 +1,5 @@
 {
-  "seq": 1797705705,
+  "seq": 1797707169,
   "games": [
     {
       "id": "ACMirage",
@@ -5958,9 +5958,9 @@
     }
   ],
   "host": {
-    "version": "2.0.18",
-    "url": "releases/NioTrainer-2.0.18.exe",
-    "sha256": "e410aca95dd39a27fffa1bc6453dc6653f460cbf45ad96bdd026591bd20eb560",
-    "size": 1137253
+    "version": "3.0.0",
+    "url": "releases/NioTrainer-3.0.0.exe",
+    "sha256": "1c234eb2251cd0c707574dce44c64a02d3121f38a9f54dd59549b4ab735f2e73",
+    "size": 1272419
   }
 }

@@ -17,7 +17,8 @@ Vyber hru, klikni na **AKTIVOVAŤ TRAINER** a spusti hru. Modul hry sa stiahne a
 Cheaty fungujú iba v režime pre jedného hráča – v multiplayeri a co-op sa automaticky pozastavia.
 Výnimka je Palworld: cheaty fungujú aj vo vlastnom svete, do ktorého sa pripoja priatelia. Na cudzom serveri sa pozastavia.
 
-Často používané cheaty si pripni špendlíkom, zobrazia sa hore v sekcii **OBĽÚBENÉ**.
+Cheaty sú rozdelené do kategórií vľavo, hľadať ich môžeš podľa názvu aj popisu. Často používané si označ hviezdičkou,
+nájdeš ich v kategórii **Obľúbené**.
 
 ## Aktualizácie
 
