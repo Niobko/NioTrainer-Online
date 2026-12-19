@@ -1,6 +1,177 @@
 {
-  "seq": 1797695501,
+  "seq": 1797705705,
   "games": [
+    {
+      "id": "ACMirage",
+      "name": "Assassin's Creed Mirage",
+      "titleTop": "Assassin's Creed",
+      "titleBottom": "Mirage",
+      "steamAppId": 3035570,
+      "process": "ACMirage",
+      "version": "1.0.0.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/ACMirage-1.0.0.0.nio",
+      "sha256": "ac3b52015a95827b9855732171060387832489546f58680434863d622fbfa481",
+      "size": 32256,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Basim neprijíma žiadne poškodenie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Doplniť zdravie",
+          "desc": "Okamžite vylieči na maximum",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Nekonečná výdrž",
+          "desc": "Basim sa neunaví pri behu, úskokoch ani boji",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečný kyslík",
+          "desc": "Pod vodou sa neutopíš",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečné sústredenie",
+          "desc": "Dieliky sústredenia asasína sú stále plné",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Neviditeľnosť",
+          "desc": "Nepriatelia ťa nezbadajú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nulová známosť",
+          "desc": "Najbližší priestupok známosť vynuluje a ďalej už nerastie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Teleport na waypoint",
+          "desc": "Presunie Basima na cieľ označený na mape",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Násobič poškodenia",
+          "desc": "Násobok poškodenia, ktoré dáva Basim",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zabitie jedným zásahom",
+          "desc": "Každý zásah nepriateľa zabije",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Násobič obrany",
+          "desc": "Koľkokrát menšie poškodenie Basim dostane",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Nekonečné nástroje",
+          "desc": "Drží všetky nástroje, ktoré máš pri sebe, aspoň na zvolenom počte",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Nekonečné elixíry",
+          "desc": "Drží elixíry aspoň na zvolenom počte",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Pridať dirhamy",
+          "desc": "Pripočíta zvolenú sumu",
+          "hasValue": true,
+          "default": 10000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať materiál",
+          "desc": "Vyber materiál na vylepšenia a zadaj počet kusov",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Oceľové ingoty",
+            "Koža",
+            "Súčiastky"
+          ]
+        },
+        {
+          "name": "Pridať žetóny",
+          "desc": "Vyber žetón priazne a zadaj počet kusov",
+          "hasValue": true,
+          "default": 5,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Žetón obchodníkov",
+            "Žetón moci",
+            "Žetón učencov"
+          ]
+        },
+        {
+          "name": "Pridať body schopností",
+          "desc": "Voľné body do stromu schopností",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobok rýchlosti celej hry (0,1 až 10)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        }
+      ],
+      "minHost": null
+    },
     {
       "id": "ACValhalla",
       "name": "Assassin's Creed Valhalla",
