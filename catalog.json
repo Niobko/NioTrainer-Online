@@ -1,5 +1,5 @@
 {
-  "seq": 1797774971,
+  "seq": 1797790890,
   "games": [
     {
       "id": "ACMirage",
@@ -8,10 +8,10 @@
       "titleBottom": "Mirage",
       "steamAppId": 3035570,
       "process": "ACMirage",
-      "version": "1.1.0.0",
+      "version": "1.1.1.0",
       "sdk": "1.4.0.0",
-      "url": "releases/ACMirage-1.1.0.0.nio",
-      "sha256": "4e51967df3454ceb96d7f86d9937d9ffe46ac5f6b117e903b02e137919ae123d",
+      "url": "releases/ACMirage-1.1.1.0.nio",
+      "sha256": "df78309459361de98525a51d82ab5914fb737c916a118af6cbe3da4963d971e0",
       "size": 33280,
       "testedBuilds": [],
       "cheats": [
