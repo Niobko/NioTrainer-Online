@@ -1,5 +1,5 @@
 {
-  "seq": 1797721532,
+  "seq": 1797774971,
   "games": [
     {
       "id": "ACMirage",
@@ -8,11 +8,11 @@
       "titleBottom": "Mirage",
       "steamAppId": 3035570,
       "process": "ACMirage",
-      "version": "1.0.0.0",
+      "version": "1.1.0.0",
       "sdk": "1.4.0.0",
-      "url": "releases/ACMirage-1.0.0.0.nio",
-      "sha256": "ac3b52015a95827b9855732171060387832489546f58680434863d622fbfa481",
-      "size": 32256,
+      "url": "releases/ACMirage-1.1.0.0.nio",
+      "sha256": "4e51967df3454ceb96d7f86d9937d9ffe46ac5f6b117e903b02e137919ae123d",
+      "size": 33280,
       "testedBuilds": [],
       "cheats": [
         {
@@ -168,6 +168,14 @@
           "default": 2,
           "isAction": false,
           "category": 6
+        },
+        {
+          "name": "Nekonečná výdrž koňa",
+          "desc": "Kôň ani ťava, na ktorej jazdíš, sa neunaví",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
         }
       ],
       "minHost": null
