@@ -1,5 +1,5 @@
 {
-  "seq": 1797854671,
+  "seq": 1797868263,
   "games": [
     {
       "id": "ACMirage",
@@ -1160,6 +1160,554 @@
         "Kredity: {0:N0}": [
           "Kredity: {0:N0}",
           "Credits: {0:N0}"
+        ]
+      }
+    },
+    {
+      "id": "GhostOfTsushima",
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "titleTop": "Ghost of Tsushima",
+      "titleBottom": "Director's Cut",
+      "steamAppId": 2215430,
+      "process": "GhostOfTsushima",
+      "version": "1.0.0.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/GhostOfTsushima-1.0.0.0.nio",
+      "sha256": "ddeea7edc04eb8cf39eccecdd94c10bd82a76bd85dfa6de88f2c11e7fb284899",
+      "size": 38400,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Jin neprijíma žiadne poškodenie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Doplniť zdravie",
+          "desc": "Okamžite vylieči na maximum",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Nenápadnosť",
+          "desc": "Nepriatelia ťa nezbadajú; kto ťa už videl, o tebe vie aj naďalej",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Násobič poškodenia",
+          "desc": "Násobok poškodenia, ktoré dostanú ostatné postavy",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zabitie jedným zásahom",
+          "desc": "Každá postava okrem Jina padne po prvom zásahu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Násobič obrany",
+          "desc": "Koľkokrát menšie poškodenie Jin dostane",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Vždy perfektný úskok",
+          "desc": "Každý úskok sa počíta ako perfektný",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Automatický blok",
+          "desc": "Jin vykryje útoky zblízka aj bez stlačenia bloku",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Vždy perfektné odrazenie",
+          "desc": "Každý blok je perfektné odrazenie (parry)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Nekonečná munícia a nástroje",
+          "desc": "Šípy, kunai, bomby a ostatné nástroje sa neminú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Pridať zásoby",
+          "desc": "Pripočíta zvolené množstvo zásob",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať materiál",
+          "desc": "Vyber surovinu a zadaj počet kusov",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Bambus",
+            "Tisové drevo",
+            "Voskové drevo",
+            "Železo",
+            "Oceľ",
+            "Zlato",
+            "Striebro",
+            "Ľan",
+            "Koža",
+            "Hodváb",
+            "Látka",
+            "Medvedia koža",
+            "Kančia koža",
+            "Jelenia koža",
+            "Kože dravcov",
+            "Kosti",
+            "Perie",
+            "Pazúry",
+            "Šľachy",
+            "Jedové vačky",
+            "Toxín",
+            "Zápalný olej",
+            "Zelené byliny",
+            "Kvety",
+            "Kvety duchov"
+          ]
+        },
+        {
+          "name": "Pridať muníciu a nástroje",
+          "desc": "Vyber druh a zadaj počet kusov",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Šípy",
+            "Ohnivé šípy",
+            "Ťažké šípy",
+            "Výbušné šípy",
+            "Halucinačné šípky",
+            "Jedové šípky",
+            "Petardy",
+            "Zvonkohry",
+            "Bomby so strelným prachom",
+            "Kunai",
+            "Dymovnice",
+            "Lepkavé bomby"
+          ]
+        },
+        {
+          "name": "Násobič zbierania",
+          "desc": "Zo surovín a zásob, ktoré zbieraš, dostaneš násobok",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Nekonečné odhodlanie",
+          "desc": "Odhodlanie sa pri liečení a technikách neminie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Pridať body techník",
+          "desc": "Pripočíta body na odomykanie techník",
+          "hasValue": true,
+          "default": 5,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Násobok rýchlosti chôdze, behu a jazdy (1 až 5)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobok rýchlosti celej hry (0,1 až 10)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        }
+      ],
+      "minHost": null,
+      "texts": {
+        "Bambus": [
+          "Bambus",
+          "Bamboo"
+        ],
+        "Tisové drevo": [
+          "Tisové dřevo",
+          "Yew wood"
+        ],
+        "Voskové drevo": [
+          "Voskové dřevo",
+          "Wax wood"
+        ],
+        "Železo": [
+          "Železo",
+          "Iron"
+        ],
+        "Oceľ": [
+          "Ocel",
+          "Steel"
+        ],
+        "Zlato": [
+          "Zlato",
+          "Gold"
+        ],
+        "Striebro": [
+          "Stříbro",
+          "Silver"
+        ],
+        "Ľan": [
+          "Len",
+          "Linen"
+        ],
+        "Koža": [
+          "Kůže",
+          "Leather"
+        ],
+        "Hodváb": [
+          "Hedvábí",
+          "Silk"
+        ],
+        "Látka": [
+          "Látka",
+          "Cloth"
+        ],
+        "Medvedia koža": [
+          "Medvědí kůže",
+          "Bear hide"
+        ],
+        "Kančia koža": [
+          "Kančí kůže",
+          "Boar hide"
+        ],
+        "Jelenia koža": [
+          "Jelení kůže",
+          "Deer hide"
+        ],
+        "Kože dravcov": [
+          "Kůže dravců",
+          "Predator hides"
+        ],
+        "Kosti": [
+          "Kosti",
+          "Bones"
+        ],
+        "Perie": [
+          "Peří",
+          "Feathers"
+        ],
+        "Pazúry": [
+          "Drápy",
+          "Talons"
+        ],
+        "Šľachy": [
+          "Šlachy",
+          "Sinew"
+        ],
+        "Jedové vačky": [
+          "Jedové váčky",
+          "Venom pouches"
+        ],
+        "Toxín": [
+          "Toxin",
+          "Toxin"
+        ],
+        "Zápalný olej": [
+          "Zápalný olej",
+          "Incendiary oil"
+        ],
+        "Zelené byliny": [
+          "Zelené byliny",
+          "Green herbs"
+        ],
+        "Kvety": [
+          "Květiny",
+          "Flowers"
+        ],
+        "Kvety duchov": [
+          "Květiny duchů",
+          "Ghost flowers"
+        ],
+        "Šípy": [
+          "Šípy",
+          "Arrows"
+        ],
+        "Ohnivé šípy": [
+          "Ohnivé šípy",
+          "Fire arrows"
+        ],
+        "Ťažké šípy": [
+          "Těžké šípy",
+          "Heavy arrows"
+        ],
+        "Výbušné šípy": [
+          "Výbušné šípy",
+          "Explosive arrows"
+        ],
+        "Halucinačné šípky": [
+          "Halucinační šipky",
+          "Hallucination darts"
+        ],
+        "Jedové šípky": [
+          "Jedové šipky",
+          "Poison darts"
+        ],
+        "Petardy": [
+          "Petardy",
+          "Firecrackers"
+        ],
+        "Zvonkohry": [
+          "Zvonkohry",
+          "Wind chimes"
+        ],
+        "Bomby so strelným prachom": [
+          "Bomby se střelným prachem",
+          "Black powder bombs"
+        ],
+        "Kunai": [
+          "Kunai",
+          "Kunai"
+        ],
+        "Dymovnice": [
+          "Dýmovnice",
+          "Smoke bombs"
+        ],
+        "Lepkavé bomby": [
+          "Lepkavé bomby",
+          "Sticky bombs"
+        ],
+        "Nesmrteľnosť": [
+          "Nesmrtelnost",
+          "God mode"
+        ],
+        "Jin neprijíma žiadne poškodenie": [
+          "Jin nedostává žádné poškození",
+          "Jin takes no damage"
+        ],
+        "Zdravie: {0:N0}": [
+          "Zdraví: {0:N0}",
+          "Health: {0:N0}"
+        ],
+        "Doplniť zdravie": [
+          "Doplnit zdraví",
+          "Refill health"
+        ],
+        "Okamžite vylieči na maximum": [
+          "Okamžitě vyléčí na maximum",
+          "Heals to full instantly"
+        ],
+        "Nenápadnosť": [
+          "Nenápadnost",
+          "Stealth"
+        ],
+        "Nepriatelia ťa nezbadajú; kto ťa už videl, o tebe vie aj naďalej": [
+          "Nepřátelé tě nezpozorují; kdo tě už viděl, o tobě ví i nadále",
+          "Enemies do not notice you; those who already saw you still know"
+        ],
+        "Násobič poškodenia": [
+          "Násobič poškození",
+          "Damage multiplier"
+        ],
+        "Násobok poškodenia, ktoré dostanú ostatné postavy": [
+          "Násobek poškození, které dostanou ostatní postavy",
+          "Multiplies the damage every other character takes"
+        ],
+        "Zabitie jedným zásahom": [
+          "Zabití jedním zásahem",
+          "One hit kill"
+        ],
+        "Každá postava okrem Jina padne po prvom zásahu": [
+          "Každá postava kromě Jina padne po prvním zásahu",
+          "Every character except Jin falls to the first hit"
+        ],
+        "Násobič obrany": [
+          "Násobič obrany",
+          "Defense multiplier"
+        ],
+        "Koľkokrát menšie poškodenie Jin dostane": [
+          "Kolikrát menší poškození Jin dostane",
+          "How many times less damage Jin takes"
+        ],
+        "Vždy perfektný úskok": [
+          "Vždy perfektní úskok",
+          "Always perfect dodge"
+        ],
+        "Každý úskok sa počíta ako perfektný": [
+          "Každý úskok se počítá jako perfektní",
+          "Every dodge counts as perfect"
+        ],
+        "Automatický blok": [
+          "Automatický blok",
+          "Auto block"
+        ],
+        "Jin vykryje útoky zblízka aj bez stlačenia bloku": [
+          "Jin vykryje útoky zblízka i bez stisknutí bloku",
+          "Jin blocks melee attacks without pressing block"
+        ],
+        "Vždy perfektné odrazenie": [
+          "Vždy perfektní odražení",
+          "Always perfect parry"
+        ],
+        "Každý blok je perfektné odrazenie (parry)": [
+          "Každý blok je perfektní odražení (parry)",
+          "Every block is a perfect parry"
+        ],
+        "Nekonečná munícia a nástroje": [
+          "Nekonečná munice a nástroje",
+          "Infinite ammo and tools"
+        ],
+        "Šípy, kunai, bomby a ostatné nástroje sa neminú": [
+          "Šípy, kunai, bomby a ostatní nástroje nedojdou",
+          "Arrows, kunai, bombs and other tools never run out"
+        ],
+        "Pridať zásoby": [
+          "Přidat zásoby",
+          "Add supplies"
+        ],
+        "Pripočíta zvolené množstvo zásob": [
+          "Přičte zvolené množství zásob",
+          "Adds the chosen amount of supplies"
+        ],
+        "Aktuálne: {0:N0}": [
+          "Aktuálně: {0:N0}",
+          "Current: {0:N0}"
+        ],
+        "Pridať materiál": [
+          "Přidat materiál",
+          "Add material"
+        ],
+        "Vyber surovinu a zadaj počet kusov": [
+          "Vyber surovinu a zadej počet kusů",
+          "Pick a material and enter the amount"
+        ],
+        "Pridať muníciu a nástroje": [
+          "Přidat munici a nástroje",
+          "Add ammo and tools"
+        ],
+        "Vyber druh a zadaj počet kusov": [
+          "Vyber druh a zadej počet kusů",
+          "Pick a kind and enter the amount"
+        ],
+        "Násobič zbierania": [
+          "Násobič sběru",
+          "Pickup multiplier"
+        ],
+        "Zo surovín a zásob, ktoré zbieraš, dostaneš násobok": [
+          "Ze surovin a zásob, které sbíráš, dostaneš násobek",
+          "You get a multiple of the materials and supplies you pick up"
+        ],
+        "Vyber spustenú hru v traineri.": [
+          "Vyber spuštěnou hru v traineru.",
+          "Pick the running game in the trainer."
+        ],
+        "Windows nepovolil prístup k procesu hry. Ak ju spúšťaš ako správca, spusti ako správca aj trainer.": [
+          "Windows nepovolil přístup k procesu hry. Pokud ji spouštíš jako správce, spusť jako správce i trainer.",
+          "Windows denied access to the game process. If you run the game as administrator, run the trainer as administrator too."
+        ],
+        "V tomto EXE chýbajú očakávané štruktúry Ghost of Tsushima.": [
+          "V tomto EXE chybí očekávané struktury Ghost of Tsushima.",
+          "This EXE lacks the expected Ghost of Tsushima structures."
+        ],
+        "Cheat v tejto verzii hry nefunguje. Ak predtým fungoval, reštartuj hru.": [
+          "Cheat v této verzi hry nefunguje. Pokud dříve fungoval, restartuj hru.",
+          "The cheat does not work in this game version. If it worked before, restart the game."
+        ],
+        "Cheat v tejto verzii hry nefunguje.": [
+          "Cheat v této verzi hry nefunguje.",
+          "The cheat does not work in this game version."
+        ],
+        "Najprv načítaj uloženú hru.": [
+          "Nejprve načti uloženou hru.",
+          "Load a saved game first."
+        ],
+        "Nekonečné odhodlanie": [
+          "Nekonečné odhodlání",
+          "Infinite resolve"
+        ],
+        "Odhodlanie sa pri liečení a technikách neminie": [
+          "Odhodlání se při léčení a technikách nevyčerpá",
+          "Resolve is not used up by healing and techniques"
+        ],
+        "Odhodlanie: {0:N1}": [
+          "Odhodlání: {0:N1}",
+          "Resolve: {0:N1}"
+        ],
+        "Pridať body techník": [
+          "Přidat body technik",
+          "Add technique points"
+        ],
+        "Pripočíta body na odomykanie techník": [
+          "Přičte body pro odemykání technik",
+          "Adds points for unlocking techniques"
+        ],
+        "Rýchlosť pohybu": [
+          "Rychlost pohybu",
+          "Movement speed"
+        ],
+        "Násobok rýchlosti chôdze, behu a jazdy (1 až 5)": [
+          "Násobek rychlosti chůze, běhu a jízdy (1 až 5)",
+          "Walking, running and riding speed multiplier (1 to 5)"
+        ],
+        "Rýchlosť hry": [
+          "Rychlost hry",
+          "Game speed"
+        ],
+        "Násobok rýchlosti celej hry (0,1 až 10)": [
+          "Násobek rychlosti celé hry (0,1 až 10)",
+          "Whole-game speed multiplier (0.1 to 10)"
+        ],
+        "Cheaty fungujú iba v príbehu.": [
+          "Cheaty fungují jen v příběhu.",
+          "Cheats work only in the story."
+        ],
+        "Hra neodpovedala. Reštartuj ju.": [
+          "Hra neodpověděla. Restartuj ji.",
+          "The game did not respond. Restart it."
+        ],
+        "V pamäti hry nie je miesto pre trainer.": [
+          "V paměti hry není místo pro trainer.",
+          "There is no room for the trainer in the game's memory."
+        ],
+        "Chyba prístupu do pamäte hry": [
+          "Chyba přístupu do paměti hry",
+          "Game memory access error"
         ]
       }
     },
@@ -17192,9 +17740,9 @@
     }
   ],
   "host": {
-    "version": "3.1.0",
-    "url": "releases/NioTrainer-3.1.0.exe",
-    "sha256": "6883278f9004a0941f8c33fe0ed23d81bc69f79a29760e64cb6a9dd411e21b23",
-    "size": 1321571
+    "version": "3.1.1",
+    "url": "releases/NioTrainer-3.1.1.exe",
+    "sha256": "9aa81db6cf59e335b78a43f9771c2c84b5be29b4115c68dbfcb64bd02fbf2251",
+    "size": 1358435
   }
 }
