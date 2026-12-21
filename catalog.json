@@ -1,5 +1,5 @@
 {
-  "seq": 1797868263,
+  "seq": 1797872065,
   "games": [
     {
       "id": "ACMirage",
@@ -1170,11 +1170,11 @@
       "titleBottom": "Director's Cut",
       "steamAppId": 2215430,
       "process": "GhostOfTsushima",
-      "version": "1.0.0.0",
+      "version": "1.0.1.0",
       "sdk": "1.4.0.0",
-      "url": "releases/GhostOfTsushima-1.0.0.0.nio",
-      "sha256": "ddeea7edc04eb8cf39eccecdd94c10bd82a76bd85dfa6de88f2c11e7fb284899",
-      "size": 38400,
+      "url": "releases/GhostOfTsushima-1.0.1.0.nio",
+      "sha256": "af1dee0a291cd4c15987f2ea00515fe68e1ecd68ed47ec5fa3a55bf0c0bf481d",
+      "size": 36864,
       "testedBuilds": [],
       "cheats": [
         {
@@ -1696,10 +1696,6 @@
         "Cheaty fungujú iba v príbehu.": [
           "Cheaty fungují jen v příběhu.",
           "Cheats work only in the story."
-        ],
-        "Hra neodpovedala. Reštartuj ju.": [
-          "Hra neodpověděla. Restartuj ji.",
-          "The game did not respond. Restart it."
         ],
         "V pamäti hry nie je miesto pre trainer.": [
           "V paměti hry není místo pro trainer.",
