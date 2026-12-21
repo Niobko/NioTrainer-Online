@@ -13,7 +13,7 @@ si stiahne sám z tohto repozitára a pred použitím overí ich digitálny podp
 
 ## Použitie
 
-Vyber hru, klikni na **AKTIVOVAŤ TRAINER** a spusti hru. Modul hry sa stiahne až pri aktivácii.
+Vyber hru vľavo, klikni na **Aktivovat trainer** a spusti hru. Jazyk (čeština/angličtina) prepneš tlačidlami **CZ** a **EN** vpravo hore. Modul hry sa stiahne až pri aktivácii.
 Cheaty fungujú iba v režime pre jedného hráča – v multiplayeri a co-op sa automaticky pozastavia.
 Výnimka je Palworld: cheaty fungujú aj vo vlastnom svete, do ktorého sa pripoja priatelia. Na cudzom serveri sa pozastavia.
 
