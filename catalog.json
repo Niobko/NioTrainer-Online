@@ -1,5 +1,5 @@
 {
-  "seq": 1797878231,
+  "seq": 1797908909,
   "games": [
     {
       "id": "ACMirage",
@@ -2682,6 +2682,449 @@
         "Nová hra: 99 bodov, príťažlivosť 20, sloty 10 (potom klikni +/−)": [
           "Nová hra: 99 bodů, přitažlivost 20, sloty 10 (pak klikni +/−)",
           "New game: 99 points, appeal 20, slots 10 (then click +/−)"
+        ]
+      }
+    },
+    {
+      "id": "MonsterLabSimulator",
+      "name": "Monster Lab Simulator",
+      "titleTop": "Monster Lab",
+      "titleBottom": "Simulator",
+      "steamAppId": 3994610,
+      "process": "Monster Lab Simulator",
+      "version": "1.1.0.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/MonsterLabSimulator-1.1.0.0.nio",
+      "sha256": "6a8ccb4b387e4efcfae844cfaf955b55d5c7e54b989e02e0b36eb51e7a983fb9",
+      "size": 178176,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Pridať peniaze",
+          "desc": "Jednorazovo pridá zadanú sumu",
+          "hasValue": true,
+          "default": 100000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať tickety",
+          "desc": "Jednorazovo pridá zadaný počet ticketov",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Peniaze a tickety neklesnú",
+          "desc": "Míňanie peňazí ani ticketov nič nestojí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Pridať XP",
+          "desc": "Jednorazovo pridá zadané množstvo skúseností",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Pridať level",
+          "desc": "Jednorazovo zvýši level laboratória o zadaný počet",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Pridať prášky",
+          "desc": "Jednorazovo pridá zadané množstvo každého prášku z baní",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Fulu vždy zdravé a sýte",
+          "desc": "Zdravie a sýtosť tvojich Fulu sa držia na maxime (aj v boji)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Max. puto (Bestie)",
+          "desc": "Jednorazovo zvýši puto všetkých tvojich Fulu na Bestie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Okamžité víťazstvo v boji",
+          "desc": "Jednorazovo porazí všetkých nepriateľov v prebiehajúcom boji",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 2
+        },
+        {
+          "name": "Okamžité stroje",
+          "desc": "Spustená práca strojov (liahnutie, spájanie, injekcia…) sa hneď dokončí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobič rýchlosti celej hry (stroje, čas dňa, pohyb)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Zastaviť čas dňa",
+          "desc": "Čas dňa stojí, deň sa nekončí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Nastaviť hodinu",
+          "desc": "Jednorazovo nastaví čas dňa na zadanú hodinu (0–23)",
+          "hasValue": true,
+          "default": 8,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Násobič rýchlosti chôdze a behu",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Neobmedzená ťažba",
+          "desc": "Denný limit úderov do minerálnych žíl sa nevyčerpá",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchla ťažba",
+          "desc": "Násobič rýchlosti ťažby minerálnych žíl",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Bez denného limitu obchodu",
+          "desc": "Denné limity nákupu v obchode sa stále vynulujú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Odomknúť všetky recepty",
+          "desc": "Jednorazovo odomkne všetky vyrábateľné recepty",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť všetky doplnky Fulu",
+          "desc": "Jednorazovo odomkne všetky doplnky vzhľadu Fulu (klobúky, tašky…)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Rýchle liahnutie vajec",
+          "desc": "Násobič rýchlosti tvorby vajec v habitatoch",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Automat: najvzácnejšie odmeny",
+          "desc": "Hrací automat dáva vždy odmenu najvyššej vzácnosti",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Objednávky nevypršia",
+          "desc": "Čas otvorených objednávok sa stále drží na maxime",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Schopnosti bez čakania",
+          "desc": "Schopnosti tvojich Fulu v boji sú hneď znova pripravené",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        }
+      ],
+      "minHost": "3.1.7",
+      "texts": {
+        "Pridať peniaze": [
+          "Přidat peníze",
+          "Add money"
+        ],
+        "Jednorazovo pridá zadanú sumu": [
+          "Jednorázově přidá zadanou částku",
+          "Adds the set amount once"
+        ],
+        "Peniaze: {0:N0} $": [
+          "Peníze: {0:N0} $",
+          "Money: {0:N0} $"
+        ],
+        "Pridať tickety": [
+          "Přidat tickety",
+          "Add tickets"
+        ],
+        "Jednorazovo pridá zadaný počet ticketov": [
+          "Jednorázově přidá zadaný počet ticketů",
+          "Adds the set number of tickets once"
+        ],
+        "Tickety: {0:N0}": [
+          "Tickety: {0:N0}",
+          "Tickets: {0:N0}"
+        ],
+        "Peniaze a tickety neklesnú": [
+          "Peníze a tickety neklesnou",
+          "Money and tickets never drop"
+        ],
+        "Míňanie peňazí ani ticketov nič nestojí": [
+          "Utrácení peněz ani ticketů nic nestojí",
+          "Spending money or tickets costs nothing"
+        ],
+        "Pridať XP": [
+          "Přidat XP",
+          "Add XP"
+        ],
+        "Jednorazovo pridá zadané množstvo skúseností": [
+          "Jednorázově přidá zadané množství zkušeností",
+          "Adds the set amount of experience once"
+        ],
+        "XP: {0:N0}": [
+          "XP: {0:N0}",
+          "XP: {0:N0}"
+        ],
+        "Pridať level": [
+          "Přidat level",
+          "Add level"
+        ],
+        "Jednorazovo zvýši level laboratória o zadaný počet": [
+          "Jednorázově zvýší level laboratoře o zadaný počet",
+          "Raises the lab level by the set number once"
+        ],
+        "Level: {0:N0}": [
+          "Level: {0:N0}",
+          "Level: {0:N0}"
+        ],
+        "Pridať prášky": [
+          "Přidat prášky",
+          "Add powders"
+        ],
+        "Jednorazovo pridá zadané množstvo každého prášku z baní": [
+          "Jednorázově přidá zadané množství každého prášku z dolů",
+          "Adds the set amount of every mined powder once"
+        ],
+        "Fulu vždy zdravé a sýte": [
+          "Fulu vždy zdravá a sytá",
+          "Fulus always healthy and fed"
+        ],
+        "Zdravie a sýtosť tvojich Fulu sa držia na maxime (aj v boji)": [
+          "Zdraví a sytost tvých Fulu se drží na maximu (i v boji)",
+          "Your Fulus' health and hunger stay full (also in battle)"
+        ],
+        "Fulu: {0:N0}": [
+          "Fulu: {0:N0}",
+          "Fulus: {0:N0}"
+        ],
+        "Max. puto (Bestie)": [
+          "Max. pouto (Bestie)",
+          "Max bond (Bestie)"
+        ],
+        "Jednorazovo zvýši puto všetkých tvojich Fulu na Bestie": [
+          "Jednorázově zvýší pouto všech tvých Fulu na Bestie",
+          "Raises the bond of all your Fulus to Bestie once"
+        ],
+        "Okamžité víťazstvo v boji": [
+          "Okamžité vítězství v boji",
+          "Instant battle win"
+        ],
+        "Jednorazovo porazí všetkých nepriateľov v prebiehajúcom boji": [
+          "Jednorázově porazí všechny nepřátele v probíhajícím boji",
+          "Defeats every enemy of the running battle once"
+        ],
+        "Okamžité stroje": [
+          "Okamžité stroje",
+          "Instant machines"
+        ],
+        "Spustená práca strojov (liahnutie, spájanie, injekcia…) sa hneď dokončí": [
+          "Spuštěná práce strojů (líhnutí, spojování, injekce…) se hned dokončí",
+          "Started machine jobs (incubation, merging, injection…) finish at once"
+        ],
+        "Rýchlosť hry": [
+          "Rychlost hry",
+          "Game speed"
+        ],
+        "Násobič rýchlosti celej hry (stroje, čas dňa, pohyb)": [
+          "Násobič rychlosti celé hry (stroje, čas dne, pohyb)",
+          "Speed multiplier for the whole game (machines, time of day, movement)"
+        ],
+        "Rýchlosť: {0:0.##}×": [
+          "Rychlost: {0:0.##}×",
+          "Speed: {0:0.##}×"
+        ],
+        "Zastaviť čas dňa": [
+          "Zastavit čas dne",
+          "Freeze time of day"
+        ],
+        "Čas dňa stojí, deň sa nekončí": [
+          "Čas dne stojí, den nekončí",
+          "Time of day stands still, the day never ends"
+        ],
+        "Hodina: {0:N0}": [
+          "Hodina: {0:N0}",
+          "Hour: {0:N0}"
+        ],
+        "Nastaviť hodinu": [
+          "Nastavit hodinu",
+          "Set hour"
+        ],
+        "Jednorazovo nastaví čas dňa na zadanú hodinu (0–23)": [
+          "Jednorázově nastaví čas dne na zadanou hodinu (0–23)",
+          "Sets the time of day to the set hour (0–23) once"
+        ],
+        "Rýchlosť pohybu": [
+          "Rychlost pohybu",
+          "Movement speed"
+        ],
+        "Násobič rýchlosti chôdze a behu": [
+          "Násobič rychlosti chůze a běhu",
+          "Walk and run speed multiplier"
+        ],
+        "Násobič: {0:0.##}": [
+          "Násobič: {0:0.##}",
+          "Multiplier: {0:0.##}"
+        ],
+        "Neobmedzená ťažba": [
+          "Neomezená těžba",
+          "Unlimited mining"
+        ],
+        "Denný limit úderov do minerálnych žíl sa nevyčerpá": [
+          "Denní limit úderů do minerálních žil se nevyčerpá",
+          "The daily hit limit of mineral veins never runs out"
+        ],
+        "Údery dnes: {0:N0}": [
+          "Údery dnes: {0:N0}",
+          "Hits today: {0:N0}"
+        ],
+        "Rýchla ťažba": [
+          "Rychlá těžba",
+          "Fast mining"
+        ],
+        "Násobič rýchlosti ťažby minerálnych žíl": [
+          "Násobič rychlosti těžby minerálních žil",
+          "Mineral vein mining speed multiplier"
+        ],
+        "Sekúnd na úder: {0:0.#}": [
+          "Sekund na úder: {0:0.#}",
+          "Seconds per hit: {0:0.#}"
+        ],
+        "Bez denného limitu obchodu": [
+          "Bez denního limitu obchodu",
+          "No daily shop limit"
+        ],
+        "Denné limity nákupu v obchode sa stále vynulujú": [
+          "Denní limity nákupu v obchodě se stále nulují",
+          "Daily shop purchase limits keep resetting"
+        ],
+        "Odomknúť všetky recepty": [
+          "Odemknout všechny recepty",
+          "Unlock all recipes"
+        ],
+        "Jednorazovo odomkne všetky vyrábateľné recepty": [
+          "Jednorázově odemkne všechny vyrobitelné recepty",
+          "Unlocks every craftable recipe once"
+        ],
+        "Recepty: {0:N0}": [
+          "Recepty: {0:N0}",
+          "Recipes: {0:N0}"
+        ],
+        "Odomknúť všetky doplnky Fulu": [
+          "Odemknout všechny doplňky Fulu",
+          "Unlock all Fulu accessories"
+        ],
+        "Jednorazovo odomkne všetky doplnky vzhľadu Fulu (klobúky, tašky…)": [
+          "Jednorázově odemkne všechny doplňky vzhledu Fulu (klobouky, tašky…)",
+          "Unlocks every Fulu accessory once (hats, bags…)"
+        ],
+        "Doplnky: {0:N0}": [
+          "Doplňky: {0:N0}",
+          "Accessories: {0:N0}"
+        ],
+        "Rýchle liahnutie vajec": [
+          "Rychlé líhnutí vajec",
+          "Fast egg laying"
+        ],
+        "Násobič rýchlosti tvorby vajec v habitatoch": [
+          "Násobič rychlosti tvorby vajec v habitatech",
+          "Speed multiplier for eggs in habitats"
+        ],
+        "Vajce za: {0:0.#} min": [
+          "Vejce za: {0:0.#} min",
+          "Egg in: {0:0.#} min"
+        ],
+        "Automat: najvzácnejšie odmeny": [
+          "Automat: nejvzácnější odměny",
+          "Slot machine: rarest rewards"
+        ],
+        "Hrací automat dáva vždy odmenu najvyššej vzácnosti": [
+          "Hrací automat dává vždy odměnu nejvyšší vzácnosti",
+          "The slot machine always gives the highest rarity reward"
+        ],
+        "Objednávky nevypršia": [
+          "Objednávky nevyprší",
+          "Orders never expire"
+        ],
+        "Čas otvorených objednávok sa stále drží na maxime": [
+          "Čas otevřených objednávek se stále drží na maximu",
+          "Open orders keep their full time"
+        ],
+        "Objednávky: {0:N0}": [
+          "Objednávky: {0:N0}",
+          "Orders: {0:N0}"
+        ],
+        "Schopnosti bez čakania": [
+          "Schopnosti bez čekání",
+          "No skill cooldowns"
+        ],
+        "Schopnosti tvojich Fulu v boji sú hneď znova pripravené": [
+          "Schopnosti tvých Fulu v boji jsou hned znovu připravené",
+          "Your Fulus' battle skills are ready again at once"
         ]
       }
     },
@@ -17736,9 +18179,9 @@
     }
   ],
   "host": {
-    "version": "3.1.6",
-    "url": "releases/NioTrainer-3.1.6.exe",
-    "sha256": "36f1e0394a2f977b85f53ef43531a7d32163e774f51f48c6a2339b1aa8c00548",
-    "size": 1595491
+    "version": "3.1.7",
+    "url": "releases/NioTrainer-3.1.7.exe",
+    "sha256": "ccdb48fc55e56e181c72aef65cd8720ac8abe28117636bd977643bf215ba64be",
+    "size": 1698403
   }
 }
