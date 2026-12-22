@@ -1,5 +1,5 @@
 {
-  "seq": 1797910670,
+  "seq": 1797911645,
   "games": [
     {
       "id": "ACMirage",
@@ -2692,12 +2692,14 @@
       "titleBottom": "Simulator",
       "steamAppId": 3994610,
       "process": "Monster Lab Simulator",
-      "version": "1.1.1.0",
+      "version": "1.1.2.0",
       "sdk": "1.4.0.0",
-      "url": "releases/MonsterLabSimulator-1.1.1.0.nio",
-      "sha256": "ab360ac6f5160dd03931f98bb5b5657448ec1d58cf0efac9d49ff63c1f3decd3",
+      "url": "releases/MonsterLabSimulator-1.1.2.0.nio",
+      "sha256": "3d17e9309da1238a0c577cb3a2e34754865cc777e9c7bebc3443a442eb3da184",
       "size": 178176,
-      "testedBuilds": [],
+      "testedBuilds": [
+        27546205
+      ],
       "cheats": [
         {
           "name": "Pridať peniaze",
