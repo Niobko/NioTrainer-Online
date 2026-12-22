@@ -1,5 +1,5 @@
 {
-  "seq": 1797911645,
+  "seq": 1797961139,
   "games": [
     {
       "id": "ACMirage",
@@ -17259,6 +17259,1340 @@
       }
     },
     {
+      "id": "SpaceEngineers2",
+      "name": "Space Engineers 2",
+      "titleTop": "Space",
+      "titleBottom": "Engineers 2",
+      "steamAppId": 1133870,
+      "process": "SpaceEngineers2",
+      "version": "1.0.3.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/SpaceEngineers2-1.0.3.0.nio",
+      "sha256": "c8fc7955d1952998b441fe756104b87c4338c8fbc7da5771d8b170e2ade22abc",
+      "size": 244224,
+      "testedBuilds": [
+        27325098
+      ],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Postava nedostáva žiadne poškodenie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Plné zdravie, kyslík a energia",
+          "desc": "Všetky životné hodnoty postavy ostávajú na maxime",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Doplniť všetko",
+          "desc": "Raz doplní zdravie, kyslík, energiu a palivo jetpacku",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Nekonečné palivo jetpacku",
+          "desc": "Presný let aj zrýchlenie (boost)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť jetpacku",
+          "desc": "Násobok ťahu a najvyššej rýchlosti jetpacku",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Násobok rýchlosti chôdze a behu",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Výška skoku",
+          "desc": "Násobok výšky skoku",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Imunita voči oslepeniu",
+          "desc": "Oslepujúce granáty na teba nepôsobia",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nočné videnie",
+          "desc": "Zosvetlí tmavé miesta",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečná munícia",
+          "desc": "Streľba neuberá náboje zo zásobníka (platí pre všetkých)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť streľby",
+          "desc": "Násobok rýchlosti streľby tvojich zbraní a veží",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Okamžité prebíjanie",
+          "desc": "Zbrane sa prebijú hneď (platí pre všetkých)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Bez rozptylu a spätného rázu",
+          "desc": "Zbrane a veže strieľajú presne, zbraň, mieridlá ani kamera nepodskočia",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Poškodenie zbraní",
+          "desc": "Násobok poškodenia tvojich zbraní a veží",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zabiť nepriateľov",
+          "desc": "Všetky nepriateľské postavy v načítanom okolí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 2
+        },
+        {
+          "name": "Pridať kredity",
+          "desc": "Počet kreditov, záporné číslo ich uberie",
+          "hasValue": true,
+          "default": 100000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať komponenty",
+          "desc": "Vyber komponent a zadaj počet kusov (max 100 000)",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Oceľový plát",
+            "Konštrukčný diel",
+            "Oceľová rúrka",
+            "Kovová mriežka",
+            "Sklo",
+            "Drôt",
+            "Elektronické súčiastky",
+            "Motor",
+            "Energetický článok",
+            "Lopatky turbíny",
+            "Olovená tyč",
+            "Zlatá niť",
+            "Horčíkový prášok",
+            "Chrómový povlak",
+            "Nehrdzavejúca oceľ",
+            "Titánový plech",
+            "Strieborná tyč",
+            "Horčíková tyč",
+            "Permanentný magnet",
+            "Platinová elektróda",
+            "Tienenie proti radiácii",
+            "Supravodič",
+            "Obohatený urán",
+            "Kompresor",
+            "Odolný plát",
+            "Tlakové potrubie",
+            "Spaľovacia komora",
+            "Chemický syntetizátor",
+            "Základná doska",
+            "Pevný disk",
+            "Laser",
+            "Rádiokomunikačný modul",
+            "Energetický modul",
+            "Titánové lopatky",
+            "Iónová komora",
+            "Gravitačné jadro",
+            "Jadro reaktora",
+            "Pokročilý kompresor",
+            "Iónový urýchľovač",
+            "Sálový počítač",
+            "Ultraodolný plát"
+          ]
+        },
+        {
+          "name": "Pridať rudu",
+          "desc": "Vyber rudu a zadaj množstvo (max 100 000)",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Železná ruda",
+            "Niklová ruda",
+            "Kremíková ruda",
+            "Medená ruda",
+            "Kobaltová ruda",
+            "Strieborná ruda",
+            "Zlatá ruda",
+            "Horčíková ruda",
+            "Olovená ruda",
+            "Titánová ruda",
+            "Chrómová ruda",
+            "Platinová ruda",
+            "Uránová ruda",
+            "Ľad",
+            "Kameň"
+          ]
+        },
+        {
+          "name": "Pridať zbrane, muníciu a nástroje",
+          "desc": "Vyber predmet a zadaj počet kusov (max 1 000)",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 3,
+          "options": [
+            "Pištoľ",
+            "Puška",
+            "Raketomet",
+            "Trieštivý granát",
+            "Oslepujúci granát",
+            "Zásobník do pištole",
+            "Zásobník do pušky",
+            "Raketa",
+            "Munícia do rotačného guľometu",
+            "Munícia do interiérovej veže",
+            "Vŕtačka Mk1",
+            "Vŕtačka Mk2",
+            "Vŕtačka Mk3",
+            "Vŕtačka Mk4",
+            "Brúska Mk1",
+            "Brúska Mk2",
+            "Brúska Mk3",
+            "Brúska Mk4",
+            "Zváračka Mk1",
+            "Zváračka Mk2",
+            "Zváračka Mk3",
+            "Zváračka Mk4",
+            "Plošná zváračka Mk1"
+          ]
+        },
+        {
+          "name": "Nosnosť",
+          "desc": "Násobok nosnosti inventára postavy",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Zváranie bez surovín",
+          "desc": "Stavanie a oprava zváračkou nepotrebujú ani neminú žiadne súčiastky",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Rýchlosť zvárania a brúsenia",
+          "desc": "Násobok rýchlosti ručných nástrojov aj blokov",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Rýchlosť ťažby",
+          "desc": "Násobok rýchlosti ručných vŕtačiek aj vŕtacích blokov",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Dosah nástrojov",
+          "desc": "Násobok dosahu zváračiek a brúsok",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Okamžité vyťahovanie nástrojov",
+          "desc": "Bez čakania pri výmene nástroja či zbrane",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Rýchlosť výroby",
+          "desc": "Násobok rýchlosti rafinérií, výrobných blokov aj batohu",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Napájanie bez zdroja",
+          "desc": "Bloky fungujú aj bez elektriny a paliva",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Plné batérie a nádrže",
+          "desc": "Všetky batérie a nádrže vo svete ostávajú plné",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Ťah motorov lodí",
+          "desc": "Násobok ťahu všetkých motorov",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Opraviť a dokončiť loď",
+          "desc": "Bez surovín, všetky bloky lode či základne, v ktorej sedíš alebo si pri nej",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Zastaviť loď",
+          "desc": "Okamžite zastaví loď, v ktorej sedíš alebo si pri nej",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Odomknúť všetky bloky",
+          "desc": "Všetky odmeny s blokmi natrvalo",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Stavanie bez odomykania",
+          "desc": "Kým je zapnuté, všetky bloky sa dajú stavať",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Odhaliť všetky objavy",
+          "desc": "Miesta na mape, ktoré hra pozná",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Kolonizovať tento sektor",
+          "desc": "Dokončí kolonizáciu sektora, v ktorom si",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Kolonizovať všetky sektory",
+          "desc": "Dokončí kolonizáciu celého sveta (nedá sa vrátiť)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Dokončiť aktívny kontrakt",
+          "desc": "Kontrakt sa uzavrie ako splnený",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Kreatívny režim",
+          "desc": "Stavanie zadarmo a bez obmedzení len pre teba",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Bez ničenia pri nárazoch",
+          "desc": "Nárazy neničia lode, základne ani terén",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Ignorovať bezpečné zóny",
+          "desc": "Stavanie, ťažba aj streľba fungujú aj v nich",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Zastaviť slnko",
+          "desc": "Poloha slnka 0 – 24 (pre svoje miesto na planéte vyskúšaj inú hodnotu)",
+          "hasValue": true,
+          "default": 12,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Pekné počasie",
+          "desc": "Ukončí búrky a iné javy",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Náhodné počasie",
+          "desc": "Spustí náhodný jav pri tebe",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Vypnúť počasie",
+          "desc": "Vo svete nie sú žiadne búrky ani hmla",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Zobraziť ložiská rúd",
+          "desc": "Ložiská do 1 km viditeľné cez terén",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Uložiť pozíciu",
+          "desc": "Zapamätá si, kde stojíš (do vypnutia hry)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Vrátiť sa na pozíciu",
+          "desc": "Presunie teba alebo loď, v ktorej sedíš",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Presun na náhodné miesto",
+          "desc": "Niekam na povrch planéty – najprv si ulož pozíciu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Voľná kamera",
+          "desc": "Lietanie kamerou mimo postavy, vypnutím sa vrátiš",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Uložiť hru",
+          "desc": "Uloží svet hneď",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        }
+      ],
+      "minHost": null,
+      "texts": {
+        "Vyber spustenú hru v traineri.": [
+          "Vyber spuštěnou hru v traineru.",
+          "Select the running game in the trainer."
+        ],
+        "Cheaty sa v hre nepodarilo spustiť (kód {0}). Reštartuj hru.": [
+          "Cheaty se ve hře nepodařilo spustit (kód {0}). Restartuj hru.",
+          "Cheats could not start in the game (code {0}). Restart the game."
+        ],
+        "V hre beží iná verzia modulu. Ulož a reštartuj hru.": [
+          "Ve hře běží jiná verze modulu. Ulož a restartuj hru.",
+          "Another module version runs in the game. Save and restart the game."
+        ],
+        "Hra neodpovedá. Prepni sa do nej alebo počkaj, kým sa načíta.": [
+          "Hra neodpovídá. Přepni se do ní nebo počkej, až se načte.",
+          "The game is not responding. Switch to it or wait until it loads."
+        ],
+        "Hra sa spúšťa. Čakám na jej načítanie.": [
+          "Hra se spouští. Čekám na její načtení.",
+          "The game is starting. Waiting for it to load."
+        ],
+        "Modul sa nepodarilo načítať do hry. Skontroluj hlásenia zabezpečenia a reštartuj hru.": [
+          "Modul se nepodařilo načíst do hry. Zkontroluj hlášení zabezpečení a restartuj hru.",
+          "The module could not be loaded into the game. Check your security software alerts and restart the game."
+        ],
+        "Hra neodpovedá – akcia sa vykoná, keď sa do nej prepneš.": [
+          "Hra neodpovídá – akce se provede, až se do ní přepneš.",
+          "The game is not responding – the action runs when you switch to it."
+        ],
+        "Modul sa nedá zapísať do {0}: {1}": [
+          "Modul nelze zapsat do {0}: {1}",
+          "The module cannot be written to {0}: {1}"
+        ],
+        "Windows nepovolil prístup k procesu hry.": [
+          "Windows nepovolil přístup k procesu hry.",
+          "Windows denied access to the game process."
+        ],
+        "Do hry sa nepodarilo zapísať cestu k modulu.": [
+          "Do hry se nepodařilo zapsat cestu k modulu.",
+          "The module path could not be written into the game."
+        ],
+        "Hra nepovolila načítanie modulu.": [
+          "Hra nepovolila načtení modulu.",
+          "The game did not allow loading the module."
+        ],
+        "Hra nenačítala modul včas.": [
+          "Hra nenačetla modul včas.",
+          "The game did not load the module in time."
+        ],
+        "Hra odmietla načítať modul.": [
+          "Hra odmítla načíst modul.",
+          "The game refused to load the module."
+        ],
+        "Táto verzia hry nemá funkcie, ktoré modul potrebuje. {0}": [
+          "Tato verze hry nemá funkce, které modul potřebuje. {0}",
+          "This game version lacks functions the module needs. {0}"
+        ],
+        "Pripojené – načítaj uloženú hru alebo začni novú hru.": [
+          "Připojeno – načti uloženou hru nebo začni novou hru.",
+          "Connected – load a save or start a new game."
+        ],
+        "Modul podporuje Space Engineers 2 zo Steamu (SpaceEngineers2.exe).": [
+          "Modul podporuje Space Engineers 2 ze Steamu (SpaceEngineers2.exe).",
+          "The module supports the Steam version of Space Engineers 2 (SpaceEngineers2.exe)."
+        ],
+        "Načítaj svet v hre.": [
+          "Načti svět ve hře.",
+          "Load a world in the game."
+        ],
+        "Chyba hry: {0}": [
+          "Chyba hry: {0}",
+          "Game error: {0}"
+        ],
+        "V okolí nie sú žiadni nepriatelia.": [
+          "V okolí nejsou žádní nepřátelé.",
+          "There are no enemies nearby."
+        ],
+        "Sadni si do kokpitu alebo sa postav k lodi či základni.": [
+          "Sedni si do kokpitu nebo se postav k lodi či základně.",
+          "Sit in a cockpit or stand next to a ship or base."
+        ],
+        "Tu nie je žiadny sektor.": [
+          "Tady není žádný sektor.",
+          "There is no sector here."
+        ],
+        "Najprv ulož pozíciu.": [
+          "Nejdřív ulož pozici.",
+          "Save a position first."
+        ],
+        "Neznáma akcia.": [
+          "Neznámá akce.",
+          "Unknown action."
+        ],
+        "V tomto svete nie je planéta s počasím.": [
+          "V tomto světě není planeta s počasím.",
+          "This world has no planet with weather."
+        ],
+        "Predmet v tejto verzii hry nie je.": [
+          "Předmět v této verzi hry není.",
+          "This game version does not have the item."
+        ],
+        "Do inventára sa zmestilo iba {0} ks. Zapni Nosnosť.": [
+          "Do inventáře se vešlo jen {0} ks. Zapni Nosnost.",
+          "Only {0} fit in the inventory. Turn on Carry capacity."
+        ],
+        "Nesmrteľnosť": [
+          "Nesmrtelnost",
+          "Invulnerability"
+        ],
+        "Postava nedostáva žiadne poškodenie": [
+          "Postava nedostává žádné poškození",
+          "Your character takes no damage"
+        ],
+        "Plné zdravie, kyslík a energia": [
+          "Plné zdraví, kyslík a energie",
+          "Full health, oxygen and energy"
+        ],
+        "Všetky životné hodnoty postavy ostávajú na maxime": [
+          "Všechny životní hodnoty postavy zůstávají na maximu",
+          "All life-support values of your character stay at maximum"
+        ],
+        "Doplniť všetko": [
+          "Doplnit vše",
+          "Refill everything"
+        ],
+        "Raz doplní zdravie, kyslík, energiu a palivo jetpacku": [
+          "Jednou doplní zdraví, kyslík, energii a palivo jetpacku",
+          "Refills health, oxygen, energy and jetpack fuel once"
+        ],
+        "Nekonečné palivo jetpacku": [
+          "Nekonečné palivo jetpacku",
+          "Unlimited jetpack fuel"
+        ],
+        "Presný let aj zrýchlenie (boost)": [
+          "Přesný let i zrychlení (boost)",
+          "Both precision flight and boost"
+        ],
+        "Rýchlosť jetpacku": [
+          "Rychlost jetpacku",
+          "Jetpack speed"
+        ],
+        "Násobok ťahu a najvyššej rýchlosti jetpacku": [
+          "Násobek tahu a nejvyšší rychlosti jetpacku",
+          "Multiplier of jetpack thrust and top speed"
+        ],
+        "Rýchlosť pohybu": [
+          "Rychlost pohybu",
+          "Movement speed"
+        ],
+        "Násobok rýchlosti chôdze a behu": [
+          "Násobek rychlosti chůze a běhu",
+          "Multiplier of walking and running speed"
+        ],
+        "Výška skoku": [
+          "Výška skoku",
+          "Jump height"
+        ],
+        "Násobok výšky skoku": [
+          "Násobek výšky skoku",
+          "Multiplier of jump height"
+        ],
+        "Imunita voči oslepeniu": [
+          "Imunita vůči oslepení",
+          "Flash immunity"
+        ],
+        "Oslepujúce granáty na teba nepôsobia": [
+          "Oslepující granáty na tebe nepůsobí",
+          "Flash grenades do not affect you"
+        ],
+        "Nočné videnie": [
+          "Noční vidění",
+          "Night vision"
+        ],
+        "Zosvetlí tmavé miesta": [
+          "Zesvětlí tmavá místa",
+          "Brightens dark places"
+        ],
+        "Nekonečná munícia": [
+          "Nekonečná munice",
+          "Unlimited ammo"
+        ],
+        "Streľba neuberá náboje zo zásobníka (platí pre všetkých)": [
+          "Střelba neubírá náboje ze zásobníku (platí pro všechny)",
+          "Shooting uses no rounds from the magazine (applies to everyone)"
+        ],
+        "Rýchlosť streľby": [
+          "Rychlost střelby",
+          "Fire rate"
+        ],
+        "Násobok rýchlosti streľby tvojich zbraní a veží": [
+          "Násobek rychlosti střelby tvých zbraní a věží",
+          "Fire rate multiplier of your weapons and turrets"
+        ],
+        "Okamžité prebíjanie": [
+          "Okamžité přebíjení",
+          "Instant reload"
+        ],
+        "Zbrane sa prebijú hneď (platí pre všetkých)": [
+          "Zbraně se přebijí hned (platí pro všechny)",
+          "Weapons reload at once (applies to everyone)"
+        ],
+        "Bez rozptylu a spätného rázu": [
+          "Bez rozptylu a zpětného rázu",
+          "No spread and recoil"
+        ],
+        "Zbrane a veže strieľajú presne, zbraň, mieridlá ani kamera nepodskočia": [
+          "Zbraně a věže střílejí přesně, zbraň, mířidla ani kamera neposkočí",
+          "No recoil: weapons and turrets shoot straight; weapon, sights and camera stay still"
+        ],
+        "Poškodenie zbraní": [
+          "Poškození zbraní",
+          "Weapon damage"
+        ],
+        "Násobok poškodenia tvojich zbraní a veží": [
+          "Násobek poškození tvých zbraní a věží",
+          "Damage multiplier of your weapons and turrets"
+        ],
+        "Zabiť nepriateľov": [
+          "Zabít nepřátele",
+          "Kill enemies"
+        ],
+        "Všetky nepriateľské postavy v načítanom okolí": [
+          "Všechny nepřátelské postavy v načteném okolí",
+          "All hostile characters in the loaded area"
+        ],
+        "Nepriatelia: {0:N0}": [
+          "Nepřátelé: {0:N0}",
+          "Enemies: {0:N0}"
+        ],
+        "Pridať kredity": [
+          "Přidat kredity",
+          "Add credits"
+        ],
+        "Počet kreditov, záporné číslo ich uberie": [
+          "Počet kreditů, záporné číslo je ubere",
+          "Number of credits, a negative number takes them away"
+        ],
+        "Kredity: {0:N0}": [
+          "Kredity: {0:N0}",
+          "Credits: {0:N0}"
+        ],
+        "Pridať komponenty": [
+          "Přidat komponenty",
+          "Add components"
+        ],
+        "Vyber komponent a zadaj počet kusov (max 100 000)": [
+          "Vyber komponent a zadej počet kusů (max 100 000)",
+          "Pick a component and enter the amount (max 100,000)"
+        ],
+        "Pridať rudu": [
+          "Přidat rudu",
+          "Add ore"
+        ],
+        "Vyber rudu a zadaj množstvo (max 100 000)": [
+          "Vyber rudu a zadej množství (max 100 000)",
+          "Pick an ore and enter the amount (max 100,000)"
+        ],
+        "Pridať zbrane, muníciu a nástroje": [
+          "Přidat zbraně, munici a nástroje",
+          "Add weapons, ammo and tools"
+        ],
+        "Vyber predmet a zadaj počet kusov (max 1 000)": [
+          "Vyber předmět a zadej počet kusů (max 1 000)",
+          "Pick an item and enter the amount (max 1,000)"
+        ],
+        "Nosnosť": [
+          "Nosnost",
+          "Carry capacity"
+        ],
+        "Násobok nosnosti inventára postavy": [
+          "Násobek nosnosti inventáře postavy",
+          "Multiplier of your inventory capacity"
+        ],
+        "Rýchlosť zvárania a brúsenia": [
+          "Rychlost svařování a broušení",
+          "Welding and grinding speed"
+        ],
+        "Násobok rýchlosti ručných nástrojov aj blokov": [
+          "Násobek rychlosti ručních nástrojů i bloků",
+          "Speed multiplier of hand tools and tool blocks"
+        ],
+        "Rýchlosť ťažby": [
+          "Rychlost těžby",
+          "Drilling speed"
+        ],
+        "Násobok rýchlosti ručných vŕtačiek aj vŕtacích blokov": [
+          "Násobek rychlosti ručních vrtaček i vrtacích bloků",
+          "Speed multiplier of hand drills and drill blocks"
+        ],
+        "Dosah nástrojov": [
+          "Dosah nástrojů",
+          "Tool reach"
+        ],
+        "Násobok dosahu zváračiek a brúsok": [
+          "Násobek dosahu svářeček a brusek",
+          "Reach multiplier of welders and grinders"
+        ],
+        "Okamžité vyťahovanie nástrojov": [
+          "Okamžité vytahování nástrojů",
+          "Instant tool switching"
+        ],
+        "Bez čakania pri výmene nástroja či zbrane": [
+          "Bez čekání při výměně nástroje či zbraně",
+          "No delay when you switch a tool or weapon"
+        ],
+        "Rýchlosť výroby": [
+          "Rychlost výroby",
+          "Production speed"
+        ],
+        "Násobok rýchlosti rafinérií, výrobných blokov aj batohu": [
+          "Násobek rychlosti rafinerií, výrobních bloků i batohu",
+          "Speed multiplier of refineries, production blocks and the backpack"
+        ],
+        "Napájanie bez zdroja": [
+          "Napájení bez zdroje",
+          "Power without a source"
+        ],
+        "Bloky fungujú aj bez elektriny a paliva": [
+          "Bloky fungují i bez elektřiny a paliva",
+          "Blocks work even without electricity and fuel"
+        ],
+        "Plné batérie a nádrže": [
+          "Plné baterie a nádrže",
+          "Full batteries and tanks"
+        ],
+        "Všetky batérie a nádrže vo svete ostávajú plné": [
+          "Všechny baterie a nádrže ve světě zůstávají plné",
+          "All batteries and tanks in the world stay full"
+        ],
+        "Ťah motorov lodí": [
+          "Tah motorů lodí",
+          "Ship thrust"
+        ],
+        "Násobok ťahu všetkých motorov": [
+          "Násobek tahu všech motorů",
+          "Thrust multiplier of all thrusters"
+        ],
+        "Opraviť a dokončiť loď": [
+          "Opravit a dokončit loď",
+          "Repair and finish the ship"
+        ],
+        "Bez surovín, všetky bloky lode či základne, v ktorej sedíš alebo si pri nej": [
+          "Bez surovin, všechny bloky lodi či základny, ve které sedíš nebo jsi u ní",
+          "No materials needed, all blocks of the ship or base you sit in or stand next to"
+        ],
+        "Zváranie bez surovín": [
+          "Svařování bez surovin",
+          "Welding without materials"
+        ],
+        "Stavanie a oprava zváračkou nepotrebujú ani neminú žiadne súčiastky": [
+          "Stavba a oprava svářečkou nepotřebují ani nespotřebují žádné součástky",
+          "Building and repairing with a welder neither needs nor uses any components"
+        ],
+        "Zastaviť loď": [
+          "Zastavit loď",
+          "Stop the ship"
+        ],
+        "Okamžite zastaví loď, v ktorej sedíš alebo si pri nej": [
+          "Okamžitě zastaví loď, ve které sedíš nebo jsi u ní",
+          "Stops the ship you sit in or stand next to at once"
+        ],
+        "Odomknúť všetky bloky": [
+          "Odemknout všechny bloky",
+          "Unlock all blocks"
+        ],
+        "Všetky odmeny s blokmi natrvalo": [
+          "Všechny odměny s bloky natrvalo",
+          "All block rewards, permanently"
+        ],
+        "Stavanie bez odomykania": [
+          "Stavění bez odemykání",
+          "Build without unlocking"
+        ],
+        "Kým je zapnuté, všetky bloky sa dajú stavať": [
+          "Dokud je zapnuto, lze stavět všechny bloky",
+          "While on, every block can be built"
+        ],
+        "Odhaliť všetky objavy": [
+          "Odhalit všechny objevy",
+          "Reveal all discoveries"
+        ],
+        "Miesta na mape, ktoré hra pozná": [
+          "Místa na mapě, která hra zná",
+          "Places on the map the game knows about"
+        ],
+        "Kolonizovať tento sektor": [
+          "Kolonizovat tento sektor",
+          "Colonize this sector"
+        ],
+        "Dokončí kolonizáciu sektora, v ktorom si": [
+          "Dokončí kolonizaci sektoru, ve kterém jsi",
+          "Completes colonization of the sector you are in"
+        ],
+        "Kolonizovať všetky sektory": [
+          "Kolonizovat všechny sektory",
+          "Colonize all sectors"
+        ],
+        "Dokončí kolonizáciu celého sveta (nedá sa vrátiť)": [
+          "Dokončí kolonizaci celého světa (nelze vrátit)",
+          "Completes colonization of the whole world (cannot be undone)"
+        ],
+        "Dokončiť aktívny kontrakt": [
+          "Dokončit aktivní kontrakt",
+          "Finish the active contract"
+        ],
+        "Kontrakt sa uzavrie ako splnený": [
+          "Kontrakt se uzavře jako splněný",
+          "The contract closes as completed"
+        ],
+        "Kreatívny režim": [
+          "Kreativní režim",
+          "Creative mode"
+        ],
+        "Stavanie zadarmo a bez obmedzení len pre teba": [
+          "Stavění zdarma a bez omezení jen pro tebe",
+          "Free, unrestricted building just for you"
+        ],
+        "Bez ničenia pri nárazoch": [
+          "Bez ničení při nárazech",
+          "No crash damage"
+        ],
+        "Nárazy neničia lode, základne ani terén": [
+          "Nárazy neničí lodě, základny ani terén",
+          "Collisions do not destroy ships, bases or terrain"
+        ],
+        "Ignorovať bezpečné zóny": [
+          "Ignorovat bezpečné zóny",
+          "Ignore safe zones"
+        ],
+        "Stavanie, ťažba aj streľba fungujú aj v nich": [
+          "Stavění, těžba i střelba fungují i v nich",
+          "Building, drilling and shooting work inside them too"
+        ],
+        "Zastaviť slnko": [
+          "Zastavit slunce",
+          "Stop the sun"
+        ],
+        "Poloha slnka 0 – 24 (pre svoje miesto na planéte vyskúšaj inú hodnotu)": [
+          "Poloha slunce 0 – 24 (pro své místo na planetě zkus jinou hodnotu)",
+          "Sun position 0 – 24 (try another value for your place on the planet)"
+        ],
+        "Pekné počasie": [
+          "Pěkné počasí",
+          "Clear weather"
+        ],
+        "Ukončí búrky a iné javy": [
+          "Ukončí bouře a jiné jevy",
+          "Ends storms and other events"
+        ],
+        "Náhodné počasie": [
+          "Náhodné počasí",
+          "Random weather"
+        ],
+        "Spustí náhodný jav pri tebe": [
+          "Spustí náhodný jev u tebe",
+          "Starts a random event near you"
+        ],
+        "Vypnúť počasie": [
+          "Vypnout počasí",
+          "No weather"
+        ],
+        "Vo svete nie sú žiadne búrky ani hmla": [
+          "Ve světě nejsou žádné bouře ani mlha",
+          "No storms or fog in the world"
+        ],
+        "Zobraziť ložiská rúd": [
+          "Zobrazit ložiska rud",
+          "Show ore deposits"
+        ],
+        "Ložiská do 1 km viditeľné cez terén": [
+          "Ložiska do 1 km viditelná skrz terén",
+          "Deposits within 1 km visible through terrain"
+        ],
+        "Uložiť pozíciu": [
+          "Uložit pozici",
+          "Save position"
+        ],
+        "Zapamätá si, kde stojíš (do vypnutia hry)": [
+          "Zapamatuje si, kde stojíš (do vypnutí hry)",
+          "Remembers where you stand (until the game closes)"
+        ],
+        "Vrátiť sa na pozíciu": [
+          "Vrátit se na pozici",
+          "Return to position"
+        ],
+        "Presunie teba alebo loď, v ktorej sedíš": [
+          "Přesune tebe nebo loď, ve které sedíš",
+          "Moves you or the ship you sit in"
+        ],
+        "Presun na náhodné miesto": [
+          "Přesun na náhodné místo",
+          "Teleport to a random place"
+        ],
+        "Niekam na povrch planéty – najprv si ulož pozíciu": [
+          "Někam na povrch planety – nejdřív si ulož pozici",
+          "Somewhere on the planet surface – save your position first"
+        ],
+        "Voľná kamera": [
+          "Volná kamera",
+          "Free camera"
+        ],
+        "Lietanie kamerou mimo postavy, vypnutím sa vrátiš": [
+          "Létání kamerou mimo postavu, vypnutím se vrátíš",
+          "Fly the camera away from your character; switch off to return"
+        ],
+        "Uložiť hru": [
+          "Uložit hru",
+          "Save the game"
+        ],
+        "Uloží svet hneď": [
+          "Uloží svět hned",
+          "Saves the world right now"
+        ],
+        "Oceľový plát": [
+          "Ocelový plát",
+          "Steel plate"
+        ],
+        "Konštrukčný diel": [
+          "Konstrukční díl",
+          "Construction component"
+        ],
+        "Oceľová rúrka": [
+          "Ocelová trubka",
+          "Steel tube"
+        ],
+        "Kovová mriežka": [
+          "Kovová mřížka",
+          "Metal grid"
+        ],
+        "Sklo": [
+          "Sklo",
+          "Glass"
+        ],
+        "Drôt": [
+          "Drát",
+          "Wire"
+        ],
+        "Elektronické súčiastky": [
+          "Elektronické součástky",
+          "Electronic parts"
+        ],
+        "Motor": [
+          "Motor",
+          "Motor"
+        ],
+        "Energetický článok": [
+          "Energetický článek",
+          "Power cell"
+        ],
+        "Lopatky turbíny": [
+          "Lopatky turbíny",
+          "Turbine blades"
+        ],
+        "Olovená tyč": [
+          "Olověná tyč",
+          "Lead bar"
+        ],
+        "Zlatá niť": [
+          "Zlatá nit",
+          "Gold thread"
+        ],
+        "Horčíkový prášok": [
+          "Hořčíkový prášek",
+          "Magnesium powder"
+        ],
+        "Chrómový povlak": [
+          "Chromový povlak",
+          "Chrome coating"
+        ],
+        "Nehrdzavejúca oceľ": [
+          "Nerezová ocel",
+          "Stainless steel"
+        ],
+        "Titánový plech": [
+          "Titanový plech",
+          "Titanium sheet"
+        ],
+        "Strieborná tyč": [
+          "Stříbrná tyč",
+          "Silver rod"
+        ],
+        "Horčíková tyč": [
+          "Hořčíková tyč",
+          "Magnesium bar"
+        ],
+        "Permanentný magnet": [
+          "Permanentní magnet",
+          "Permanent magnet"
+        ],
+        "Platinová elektróda": [
+          "Platinová elektroda",
+          "Platinum electrode"
+        ],
+        "Tienenie proti radiácii": [
+          "Stínění proti radiaci",
+          "Radiation shielding"
+        ],
+        "Supravodič": [
+          "Supravodič",
+          "Superconductor"
+        ],
+        "Obohatený urán": [
+          "Obohacený uran",
+          "Enriched uranium"
+        ],
+        "Kompresor": [
+          "Kompresor",
+          "Compressor"
+        ],
+        "Odolný plát": [
+          "Odolný plát",
+          "Heavy-duty plate"
+        ],
+        "Tlakové potrubie": [
+          "Tlakové potrubí",
+          "Pressure pipe"
+        ],
+        "Spaľovacia komora": [
+          "Spalovací komora",
+          "Combustion chamber"
+        ],
+        "Chemický syntetizátor": [
+          "Chemický syntetizátor",
+          "Chemical synthesizer"
+        ],
+        "Základná doska": [
+          "Základní deska",
+          "Motherboard"
+        ],
+        "Pevný disk": [
+          "Pevný disk",
+          "Hard drive"
+        ],
+        "Laser": [
+          "Laser",
+          "Laser"
+        ],
+        "Rádiokomunikačný modul": [
+          "Radiokomunikační modul",
+          "Radio-comm module"
+        ],
+        "Energetický modul": [
+          "Energetický modul",
+          "Power module"
+        ],
+        "Titánové lopatky": [
+          "Titanové lopatky",
+          "Titanium blades"
+        ],
+        "Iónová komora": [
+          "Iontová komora",
+          "Ion chamber"
+        ],
+        "Gravitačné jadro": [
+          "Gravitační jádro",
+          "Gravity core"
+        ],
+        "Jadro reaktora": [
+          "Jádro reaktoru",
+          "Reactor core"
+        ],
+        "Pokročilý kompresor": [
+          "Pokročilý kompresor",
+          "Advanced compressor"
+        ],
+        "Iónový urýchľovač": [
+          "Iontový urychlovač",
+          "Ion accelerator"
+        ],
+        "Sálový počítač": [
+          "Sálový počítač",
+          "Mainframe"
+        ],
+        "Ultraodolný plát": [
+          "Ultraodolný plát",
+          "Ultra-resistant plate"
+        ],
+        "Železná ruda": [
+          "Železná ruda",
+          "Iron ore"
+        ],
+        "Niklová ruda": [
+          "Niklová ruda",
+          "Nickel ore"
+        ],
+        "Kremíková ruda": [
+          "Křemíková ruda",
+          "Silicon ore"
+        ],
+        "Medená ruda": [
+          "Měděná ruda",
+          "Copper ore"
+        ],
+        "Kobaltová ruda": [
+          "Kobaltová ruda",
+          "Cobalt ore"
+        ],
+        "Strieborná ruda": [
+          "Stříbrná ruda",
+          "Silver ore"
+        ],
+        "Zlatá ruda": [
+          "Zlatá ruda",
+          "Gold ore"
+        ],
+        "Horčíková ruda": [
+          "Hořčíková ruda",
+          "Magnesium ore"
+        ],
+        "Olovená ruda": [
+          "Olověná ruda",
+          "Lead ore"
+        ],
+        "Titánová ruda": [
+          "Titanová ruda",
+          "Titanium ore"
+        ],
+        "Chrómová ruda": [
+          "Chromová ruda",
+          "Chromium ore"
+        ],
+        "Platinová ruda": [
+          "Platinová ruda",
+          "Platinum ore"
+        ],
+        "Uránová ruda": [
+          "Uranová ruda",
+          "Uranium ore"
+        ],
+        "Ľad": [
+          "Led",
+          "Ice"
+        ],
+        "Kameň": [
+          "Kámen",
+          "Stone"
+        ],
+        "Pištoľ": [
+          "Pistole",
+          "Pistol"
+        ],
+        "Puška": [
+          "Puška",
+          "Rifle"
+        ],
+        "Raketomet": [
+          "Raketomet",
+          "Rocket launcher"
+        ],
+        "Trieštivý granát": [
+          "Tříštivý granát",
+          "Frag grenade"
+        ],
+        "Oslepujúci granát": [
+          "Oslepující granát",
+          "Flash grenade"
+        ],
+        "Zásobník do pištole": [
+          "Zásobník do pistole",
+          "Pistol magazine"
+        ],
+        "Zásobník do pušky": [
+          "Zásobník do pušky",
+          "Rifle magazine"
+        ],
+        "Raketa": [
+          "Raketa",
+          "Rocket"
+        ],
+        "Munícia do rotačného guľometu": [
+          "Munice do rotačního kulometu",
+          "Gatling ammo box"
+        ],
+        "Munícia do interiérovej veže": [
+          "Munice do interiérové věže",
+          "Interior turret ammo box"
+        ],
+        "Plošná zváračka Mk1": [
+          "Plošná svářečka Mk1",
+          "Area welder Mk1"
+        ],
+        "Vŕtačka Mk1": [
+          "Vrtačka Mk1",
+          "Drill Mk1"
+        ],
+        "Vŕtačka Mk2": [
+          "Vrtačka Mk2",
+          "Drill Mk2"
+        ],
+        "Vŕtačka Mk3": [
+          "Vrtačka Mk3",
+          "Drill Mk3"
+        ],
+        "Vŕtačka Mk4": [
+          "Vrtačka Mk4",
+          "Drill Mk4"
+        ],
+        "Brúska Mk1": [
+          "Bruska Mk1",
+          "Grinder Mk1"
+        ],
+        "Brúska Mk2": [
+          "Bruska Mk2",
+          "Grinder Mk2"
+        ],
+        "Brúska Mk3": [
+          "Bruska Mk3",
+          "Grinder Mk3"
+        ],
+        "Brúska Mk4": [
+          "Bruska Mk4",
+          "Grinder Mk4"
+        ],
+        "Zváračka Mk1": [
+          "Svářečka Mk1",
+          "Welder Mk1"
+        ],
+        "Zváračka Mk2": [
+          "Svářečka Mk2",
+          "Welder Mk2"
+        ],
+        "Zváračka Mk3": [
+          "Svářečka Mk3",
+          "Welder Mk3"
+        ],
+        "Zváračka Mk4": [
+          "Svářečka Mk4",
+          "Welder Mk4"
+        ]
+      }
+    },
+    {
       "id": "StrandedAlienDawn",
       "name": "Stranded: Alien Dawn",
       "titleTop": "Stranded",
@@ -18181,9 +19515,9 @@
     }
   ],
   "host": {
-    "version": "3.1.7",
-    "url": "releases/NioTrainer-3.1.7.exe",
-    "sha256": "ccdb48fc55e56e181c72aef65cd8720ac8abe28117636bd977643bf215ba64be",
-    "size": 1698403
+    "version": "3.1.8",
+    "url": "releases/NioTrainer-3.1.8.exe",
+    "sha256": "c58a0ac7c7f3acb7dc3d3dccf534346a1d4f05ca62f5353a9b911881ddd14785",
+    "size": 1759843
   }
 }
