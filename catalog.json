@@ -1,5 +1,5 @@
 {
-  "seq": 1797908909,
+  "seq": 1797910670,
   "games": [
     {
       "id": "ACMirage",
@@ -2692,10 +2692,10 @@
       "titleBottom": "Simulator",
       "steamAppId": 3994610,
       "process": "Monster Lab Simulator",
-      "version": "1.1.0.0",
+      "version": "1.1.1.0",
       "sdk": "1.4.0.0",
-      "url": "releases/MonsterLabSimulator-1.1.0.0.nio",
-      "sha256": "6a8ccb4b387e4efcfae844cfaf955b55d5c7e54b989e02e0b36eb51e7a983fb9",
+      "url": "releases/MonsterLabSimulator-1.1.1.0.nio",
+      "sha256": "ab360ac6f5160dd03931f98bb5b5657448ec1d58cf0efac9d49ff63c1f3decd3",
       "size": 178176,
       "testedBuilds": [],
       "cheats": [
@@ -2773,7 +2773,7 @@
         },
         {
           "name": "Okamžité stroje",
-          "desc": "Spustená práca strojov (liahnutie, spájanie, injekcia…) sa hneď dokončí",
+          "desc": "Spustená práca strojov (inkubátor, spájanie, injekcia…) sa hneď dokončí",
           "hasValue": false,
           "default": 0,
           "isAction": false,
@@ -2852,8 +2852,8 @@
           "category": 4
         },
         {
-          "name": "Rýchle liahnutie vajec",
-          "desc": "Násobič rýchlosti tvorby vajec v habitatoch",
+          "name": "Rýchle vajcia v habitatoch",
+          "desc": "Fulu v habitatoch znesú vajce rýchlejšie (inkubátor zrýchli „Okamžité stroje“)",
           "hasValue": true,
           "default": 10,
           "isAction": false,
@@ -2982,9 +2982,9 @@
           "Okamžité stroje",
           "Instant machines"
         ],
-        "Spustená práca strojov (liahnutie, spájanie, injekcia…) sa hneď dokončí": [
-          "Spuštěná práce strojů (líhnutí, spojování, injekce…) se hned dokončí",
-          "Started machine jobs (incubation, merging, injection…) finish at once"
+        "Spustená práca strojov (inkubátor, spájanie, injekcia…) sa hneď dokončí": [
+          "Spuštěná práce strojů (inkubátor, spojování, injekce…) se hned dokončí",
+          "Started machine jobs (incubator, merging, injection…) finish at once"
         ],
         "Rýchlosť hry": [
           "Rychlost hry",
@@ -3086,13 +3086,13 @@
           "Doplňky: {0:N0}",
           "Accessories: {0:N0}"
         ],
-        "Rýchle liahnutie vajec": [
-          "Rychlé líhnutí vajec",
-          "Fast egg laying"
+        "Rýchle vajcia v habitatoch": [
+          "Rychlá vejce v habitatech",
+          "Fast habitat eggs"
         ],
-        "Násobič rýchlosti tvorby vajec v habitatoch": [
-          "Násobič rychlosti tvorby vajec v habitatech",
-          "Speed multiplier for eggs in habitats"
+        "Fulu v habitatoch znesú vajce rýchlejšie (inkubátor zrýchli „Okamžité stroje“)": [
+          "Fulu v habitatech snesou vejce rychleji (inkubátor zrychlí „Okamžité stroje“)",
+          "Fulus in habitats lay eggs faster (for the incubator use “Instant machines”)"
         ],
         "Vajce za: {0:0.#} min": [
           "Vejce za: {0:0.#} min",
