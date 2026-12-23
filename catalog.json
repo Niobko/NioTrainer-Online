@@ -1,5 +1,5 @@
 {
-  "seq": 1797961139,
+  "seq": 1797990601,
   "games": [
     {
       "id": "ACMirage",
@@ -3137,11 +3137,11 @@
       "titleBottom": "world",
       "steamAppId": 1623730,
       "process": "Palworld-Win64-Shipping",
-      "version": "1.2.10.0",
+      "version": "1.3.1.0",
       "sdk": "1.4.0.0",
-      "url": "releases/Palworld-1.2.10.0.nio",
-      "sha256": "2e4da75f90029cbcef1e1ee13a274dfa5c11a6ba68745ce7e295bfc4d67b71b2",
-      "size": 459264,
+      "url": "releases/Palworld-1.3.1.0.nio",
+      "sha256": "e76cd75333998593e154b807cfae1451bab1dd3dec3a733aea023112d7c573fc",
+      "size": 465920,
       "testedBuilds": [],
       "cheats": [
         {
@@ -6815,10 +6815,38 @@
           "default": 0,
           "isAction": true,
           "category": 6
+        },
+        {
+          "name": "[Co-op] Cheaty aj pre priateľov",
+          "desc": "Zapína hostiteľ: zdravie, zlato, predmety, úrovne aj vyvolaný pal platia aj pre pripojených",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
         }
       ],
       "minHost": "2.0.16",
       "texts": {
+        "[Co-op] Cheaty aj pre priateľov": [
+          "[Co-op] Cheaty i pro přátele",
+          "[Co-op] Cheats for friends too"
+        ],
+        "Zapína hostiteľ: zdravie, zlato, predmety, úrovne aj vyvolaný pal platia aj pre pripojených": [
+          "Zapíná hostitel: zdraví, zlato, předměty, úrovně i vyvolaný pal platí i pro připojené",
+          "For the host: health, gold, items, levels and the active pal also apply to joined friends"
+        ],
+        "Hostiteľ musí mať zapnuté „[Co-op] Cheaty aj pre priateľov“.": [
+          "Hostitel musí mít zapnuté „[Co-op] Cheaty i pro přátele“.",
+          "The host must have “[Co-op] Cheats for friends too” on."
+        ],
+        "V cudzom svete to môže zapnúť iba hostiteľ (aj „[Co-op] Cheaty aj pre priateľov“).": [
+          "V cizím světě to může zapnout jen hostitel (i „[Co-op] Cheaty i pro přátele“).",
+          "In someone else's world only the host can turn this on (also “[Co-op] Cheats for friends too”)."
+        ],
+        "Priateľ: {0}": [
+          "Přítel: {0}",
+          "Friend: {0}"
+        ],
         "Vyber spustenú hru v traineri.": [
           "Vyber spuštěnou hru v traineru.",
           "Select the running game in the trainer."

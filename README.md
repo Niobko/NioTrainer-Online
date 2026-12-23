@@ -15,7 +15,7 @@ si stiahne sám z tohto repozitára a pred použitím overí ich digitálny podp
 
 Vyber hru vľavo, klikni na **Aktivovat trainer** a spusti hru. Jazyk (čeština/angličtina) prepneš tlačidlami **CZ** a **EN** vpravo hore. Modul hry sa stiahne až pri aktivácii.
 Cheaty fungujú iba v režime pre jedného hráča – v multiplayeri a co-op sa automaticky pozastavia.
-Výnimka je Palworld: cheaty fungujú aj vo vlastnom svete, do ktorého sa pripoja priatelia. Na cudzom serveri sa pozastavia.
+Výnimka je Palworld: cheaty fungujú aj v súkromnom koope s priateľmi, hostiteľovi aj pripojeným. Na dedikovaných a oficiálnych serveroch sú zablokované.
 
 Cheaty sú rozdelené do kategórií vľavo, hľadať ich môžeš podľa názvu aj popisu. Často používané si označ hviezdičkou,
 nájdeš ich v kategórii **Obľúbené**.
