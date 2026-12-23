@@ -1,5 +1,5 @@
 {
-  "seq": 1797990601,
+  "seq": 1797994377,
   "games": [
     {
       "id": "ACMirage",
@@ -3127,6 +3127,1133 @@
         "Schopnosti tvojich Fulu v boji sú hneď znova pripravené": [
           "Schopnosti tvých Fulu v boji jsou hned znovu připravené",
           "Your Fulus' battle skills are ready again at once"
+        ]
+      }
+    },
+    {
+      "id": "NordicAshes",
+      "name": "Nordic Ashes",
+      "titleTop": "Nordic",
+      "titleBottom": "Ashes",
+      "steamAppId": 2068280,
+      "process": "Nordic Ashes",
+      "version": "1.0.0.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/NordicAshes-1.0.0.0.nio",
+      "sha256": "59cb01dac97a1a18fdef55d22a42917d0907e85f2559978725dbd2030980d88a",
+      "size": 244736,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Hrdina nedostáva žiadne poškodenie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Odolnosť voči efektom",
+          "desc": "Na hrdinu nepôsobia záporné efekty (jed, oheň, mráz…)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Vyliečiť hrdinu",
+          "desc": "Jednorazovo doplní všetky srdcia",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Pridať srdcia",
+          "desc": "Jednorazovo pridá zadaný počet červených sŕdc, aj nad limit hry",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Pridať oživenia",
+          "desc": "Jednorazovo pridá zadaný počet oživení po smrti",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Násobič rýchlosti pohybu hrdinu",
+          "hasValue": true,
+          "default": 1.5,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Neobmedzený úskok",
+          "desc": "Úskok je hneď znova pripravený",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Magnet",
+          "desc": "Násobič dosahu, z ktorého hrdina priťahuje skúsenosti a predmety",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Pozbierať všetko",
+          "desc": "Jednorazovo pozbiera všetky skúsenosti a predmety na mape",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Poškodenie",
+          "desc": "Násobič poškodenia všetkých zbraní",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Poškodenie bossov",
+          "desc": "Násobič poškodenia, ktoré dávaš bossom",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť útoku",
+          "desc": "Násobič rýchlosti útokov",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlejšie nabíjanie zbraní",
+          "desc": "Čakanie medzi použitiami zbraní je zadaný počet ráz kratšie",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Šanca na kritický zásah",
+          "desc": "Pridá zadané percentá k šanci na kritický zásah",
+          "hasValue": true,
+          "default": 50,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Kritické poškodenie",
+          "desc": "Násobič poškodenia kritických zásahov",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Viac projektilov",
+          "desc": "Pridá zbraniam zadaný počet projektilov",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Prierazné projektily",
+          "desc": "Projektily preletia cez zadaný počet nepriateľov navyše",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť projektilov",
+          "desc": "Násobič rýchlosti projektilov",
+          "hasValue": true,
+          "default": 1.5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Oblasť účinku",
+          "desc": "Násobič veľkosti útokov a ich oblasti",
+          "hasValue": true,
+          "default": 1.5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Trvanie útokov",
+          "desc": "Násobič trvania útokov a ich účinkov",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Viac odrazov",
+          "desc": "Projektily sa odrazia zadaný počet ráz navyše",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Viac vyvolaných pomocníkov",
+          "desc": "Pridá zadaný počet vyvolaných pomocníkov",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Silnejšie odhodenie",
+          "desc": "Násobič sily, ktorou útoky odhadzujú nepriateľov",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Šanca na efekt",
+          "desc": "Pridá zadané percentá k šanci spôsobiť efekt (oheň, jed, mráz…)",
+          "hasValue": true,
+          "default": 50,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Poškodenie ohňom",
+          "desc": "Násobič poškodenia horením",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Poškodenie jedom",
+          "desc": "Násobič poškodenia jedom",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Trvanie efektov",
+          "desc": "Násobič trvania efektov na nepriateľoch",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Šťastie",
+          "desc": "Pridá zadané šťastie; pri 1000 šťastné hody vyjdú takmer vždy",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Špeciálna schopnosť bez čakania",
+          "desc": "Špeciálna schopnosť je po skončení hneď znova pripravená",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Artefakt sa neminie",
+          "desc": "Použitý artefakt sa po skončení účinku vráti",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zabiť všetkých nepriateľov",
+          "desc": "Jednorazovo zabije všetkých nepriateľov na mape vrátane bossov",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 2
+        },
+        {
+          "name": "Zmraziť nepriateľov",
+          "desc": "Nepriatelia stoja na mieste",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť nepriateľov",
+          "desc": "Násobič rýchlosti nepriateľov (0,5 = polovičná)",
+          "hasValue": true,
+          "default": 0.5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Životy nepriateľov",
+          "desc": "Násobič životov nových nepriateľov, elít a bossov (0,5 = polovica)",
+          "hasValue": true,
+          "default": 0.5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Poškodenie od nepriateľov",
+          "desc": "Násobič poškodenia, ktoré dávajú nepriatelia (0,5 = polovica)",
+          "hasValue": true,
+          "default": 0.5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Viac nepriateľov",
+          "desc": "Násobič počtu nepriateľov vo vlnách (viac skúseností a koristi)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Pridať zlato",
+          "desc": "Jednorazovo pridá zadané množstvo zlata, aj nad limit hry",
+          "hasValue": true,
+          "default": 500,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Zlato neklesá",
+          "desc": "Míňanie zlata nič nestojí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Viac zlata",
+          "desc": "Každé zdvihnuté zlato dá o zadané množstvo viac",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Pridať kryštály",
+          "desc": "Jednorazovo pridá zadaný počet kryštálov vzostupu",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Kryštály neklesajú",
+          "desc": "Míňanie kryštálov vzostupu nič nestojí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Viac predmetov z nepriateľov",
+          "desc": "Násobič šance, že z nepriateľa vypadne predmet",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Viac semienok a úlomkov",
+          "desc": "Násobič šance na semienka Yggdrasilu a úlomky Valhaly",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Najvzácnejšie predmety",
+          "desc": "Z koristi, oltárov a ponúk padá takmer vždy najvyššia vzácnosť, akú majú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Vyhodiť legendárne truhly",
+          "desc": "Jednorazovo vyhodí k hrdinovi zadaný počet legendárnych truhiel (max. 20)",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Vyhodiť legendárne runy",
+          "desc": "Jednorazovo vyhodí k hrdinovi každú legendárnu runu zadaný počet ráz (max. 20)",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pridať skúsenosti",
+          "desc": "Jednorazovo pridá zadané skúsenosti, hrdina hneď postúpi o levely",
+          "hasValue": true,
+          "default": 500,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Viac skúseností",
+          "desc": "Násobič získaných skúseností",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Pridať body konštelácie",
+          "desc": "Jednorazovo pridá zadaný počet bodov na vylepšenie zbraní a relikvií",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Body konštelácie neklesajú",
+          "desc": "Vylepšovanie zbraní a relikvií nič nestojí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Neobmedzené prehodenia",
+          "desc": "Prehodenie ponuky v konštelácii a truhliciach je stále zadarmo",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Pridať semienka Yggdrasilu",
+          "desc": "Natrvalo pridá zadaný počet semienok (aj v menu)",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Pridať listy Yggdrasilu",
+          "desc": "Natrvalo pridá listy na trvalé vylepšenia, najviac po limit výmeny za semienka (aj v menu)",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Pridať medaily",
+          "desc": "Natrvalo pridá zadaný počet medailí na zlaté vzhľady (aj v menu)",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Pridať úlomky Valhaly",
+          "desc": "Natrvalo pridá zadaný počet úlomkov na vylepšenia veže (aj v menu)",
+          "hasValue": true,
+          "default": 500,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Pridať skúsenosti majstrovstva",
+          "desc": "Natrvalo pridá skúsenosti majstrovstva vybranej postave (aj v menu)",
+          "hasValue": true,
+          "default": 5000,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Zlato pre Gnokiho",
+          "desc": "Natrvalo započíta zadané zlato do Gnokiho spokojnosti (aj v menu)",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Neobmedzená energia relikvií",
+          "desc": "Pri výmene relikvií pred behom energia nedôjde (aj v menu)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť všetky postavy",
+          "desc": "Natrvalo odomkne postavy (DLC iba ak ho máš) aj ich achievementy (aj v menu)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť všetky vzhľady",
+          "desc": "Natrvalo odomkne vzhľady postáv (DLC iba ak ho máš) aj ich achievementy (aj v menu)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť mapy a náročnosti",
+          "desc": "Natrvalo odomkne mapy a všetky ich náročnosti aj s achievementmi (aj v menu)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť relikvie a predmety",
+          "desc": "Natrvalo odomkne relikvie, predmety a herné režimy aj s achievementmi (aj v menu)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odstrániť kliatby",
+          "desc": "Jednorazovo zruší kliatby behu a skazu vo veži Valhaly",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobič rýchlosti celej hry (max. 20)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        }
+      ],
+      "minHost": "3.1.9",
+      "texts": {
+        "Nesmrteľnosť": [
+          "Nesmrtelnost",
+          "God mode"
+        ],
+        "Hrdina nedostáva žiadne poškodenie": [
+          "Hrdina nedostává žádné poškození",
+          "The hero takes no damage"
+        ],
+        "Odolnosť voči efektom": [
+          "Odolnost vůči efektům",
+          "Status immunity"
+        ],
+        "Na hrdinu nepôsobia záporné efekty (jed, oheň, mráz…)": [
+          "Na hrdinu nepůsobí záporné efekty (jed, oheň, mráz…)",
+          "Negative effects (poison, fire, frost…) do not affect the hero"
+        ],
+        "Vyliečiť hrdinu": [
+          "Vyléčit hrdinu",
+          "Heal the hero"
+        ],
+        "Jednorazovo doplní všetky srdcia": [
+          "Jednorázově doplní všechna srdce",
+          "Refills all hearts once"
+        ],
+        "Pridať srdcia": [
+          "Přidat srdce",
+          "Add hearts"
+        ],
+        "Jednorazovo pridá zadaný počet červených sŕdc, aj nad limit hry": [
+          "Jednorázově přidá zadaný počet červených srdcí, i nad limit hry",
+          "Adds the set number of red hearts once, even above the game limit"
+        ],
+        "Srdcia: {0:N0}": [
+          "Srdce: {0:N0}",
+          "Hearts: {0:N0}"
+        ],
+        "Pridať oživenia": [
+          "Přidat oživení",
+          "Add revives"
+        ],
+        "Jednorazovo pridá zadaný počet oživení po smrti": [
+          "Jednorázově přidá zadaný počet oživení po smrti",
+          "Adds the set number of revives after death once"
+        ],
+        "Oživenia: {0:N0}": [
+          "Oživení: {0:N0}",
+          "Revives: {0:N0}"
+        ],
+        "Rýchlosť pohybu": [
+          "Rychlost pohybu",
+          "Movement speed"
+        ],
+        "Násobič rýchlosti pohybu hrdinu": [
+          "Násobič rychlosti pohybu hrdiny",
+          "Multiplies the movement speed of the hero"
+        ],
+        "Násobič: {0:0.##}×": [
+          "Násobič: {0:0.##}×",
+          "Multiplier: {0:0.##}×"
+        ],
+        "Neobmedzený úskok": [
+          "Neomezený úskok",
+          "Unlimited dash"
+        ],
+        "Úskok je hneď znova pripravený": [
+          "Úskok je hned znovu připravený",
+          "The dash is ready again at once"
+        ],
+        "Magnet": [
+          "Magnet",
+          "Magnet"
+        ],
+        "Násobič dosahu, z ktorého hrdina priťahuje skúsenosti a predmety": [
+          "Násobič dosahu, ze kterého hrdina přitahuje zkušenosti a předměty",
+          "Multiplies the range from which the hero attracts XP and items"
+        ],
+        "Pozbierať všetko": [
+          "Posbírat vše",
+          "Collect everything"
+        ],
+        "Jednorazovo pozbiera všetky skúsenosti a predmety na mape": [
+          "Jednorázově posbírá všechny zkušenosti a předměty na mapě",
+          "Collects all XP and items on the map once"
+        ],
+        "Poškodenie": [
+          "Poškození",
+          "Damage"
+        ],
+        "Násobič poškodenia všetkých zbraní": [
+          "Násobič poškození všech zbraní",
+          "Multiplies the damage of all weapons"
+        ],
+        "Poškodenie bossov": [
+          "Poškození bossů",
+          "Boss damage"
+        ],
+        "Násobič poškodenia, ktoré dávaš bossom": [
+          "Násobič poškození, které dáváš bossům",
+          "Multiplies the damage you deal to bosses"
+        ],
+        "Rýchlosť útoku": [
+          "Rychlost útoku",
+          "Attack speed"
+        ],
+        "Násobič rýchlosti útokov": [
+          "Násobič rychlosti útoků",
+          "Multiplies the attack speed"
+        ],
+        "Rýchlejšie nabíjanie zbraní": [
+          "Rychlejší nabíjení zbraní",
+          "Faster weapon cooldown"
+        ],
+        "Čakanie medzi použitiami zbraní je zadaný počet ráz kratšie": [
+          "Čekání mezi použitími zbraní je zadaný počet krát kratší",
+          "The wait between weapon uses is shorter by the set factor"
+        ],
+        "Šanca na kritický zásah": [
+          "Šance na kritický zásah",
+          "Critical chance"
+        ],
+        "Pridá zadané percentá k šanci na kritický zásah": [
+          "Přidá zadaná procenta k šanci na kritický zásah",
+          "Adds the set percentage to the critical hit chance"
+        ],
+        "Bonus: {0:0.#} %": [
+          "Bonus: {0:0.#} %",
+          "Bonus: {0:0.#} %"
+        ],
+        "Kritické poškodenie": [
+          "Kritické poškození",
+          "Critical damage"
+        ],
+        "Násobič poškodenia kritických zásahov": [
+          "Násobič poškození kritických zásahů",
+          "Multiplies the damage of critical hits"
+        ],
+        "Viac projektilov": [
+          "Více projektilů",
+          "More projectiles"
+        ],
+        "Pridá zbraniam zadaný počet projektilov": [
+          "Přidá zbraním zadaný počet projektilů",
+          "Adds the set number of projectiles to weapons"
+        ],
+        "Bonus: {0:N0}": [
+          "Bonus: {0:N0}",
+          "Bonus: {0:N0}"
+        ],
+        "Prierazné projektily": [
+          "Průrazné projektily",
+          "Piercing projectiles"
+        ],
+        "Projektily preletia cez zadaný počet nepriateľov navyše": [
+          "Projektily proletí přes zadaný počet nepřátel navíc",
+          "Projectiles pass through the set number of extra enemies"
+        ],
+        "Rýchlosť projektilov": [
+          "Rychlost projektilů",
+          "Projectile speed"
+        ],
+        "Násobič rýchlosti projektilov": [
+          "Násobič rychlosti projektilů",
+          "Multiplies the projectile speed"
+        ],
+        "Oblasť účinku": [
+          "Oblast účinku",
+          "Area of effect"
+        ],
+        "Násobič veľkosti útokov a ich oblasti": [
+          "Násobič velikosti útoků a jejich oblasti",
+          "Multiplies the size and area of attacks"
+        ],
+        "Trvanie útokov": [
+          "Trvání útoků",
+          "Attack duration"
+        ],
+        "Násobič trvania útokov a ich účinkov": [
+          "Násobič trvání útoků a jejich účinků",
+          "Multiplies the duration of attacks and their effects"
+        ],
+        "Viac odrazov": [
+          "Více odrazů",
+          "More bounces"
+        ],
+        "Projektily sa odrazia zadaný počet ráz navyše": [
+          "Projektily se odrazí zadaný počet krát navíc",
+          "Projectiles bounce the set number of extra times"
+        ],
+        "Viac vyvolaných pomocníkov": [
+          "Více vyvolaných pomocníků",
+          "More summons"
+        ],
+        "Pridá zadaný počet vyvolaných pomocníkov": [
+          "Přidá zadaný počet vyvolaných pomocníků",
+          "Adds the set number of summons"
+        ],
+        "Silnejšie odhodenie": [
+          "Silnější odhození",
+          "Stronger knockback"
+        ],
+        "Násobič sily, ktorou útoky odhadzujú nepriateľov": [
+          "Násobič síly, kterou útoky odhazují nepřátele",
+          "Multiplies the force with which attacks push enemies away"
+        ],
+        "Šanca na efekt": [
+          "Šance na efekt",
+          "Status chance"
+        ],
+        "Pridá zadané percentá k šanci spôsobiť efekt (oheň, jed, mráz…)": [
+          "Přidá zadaná procenta k šanci způsobit efekt (oheň, jed, mráz…)",
+          "Adds the set percentage to the chance of causing an effect (fire, poison, frost…)"
+        ],
+        "Poškodenie ohňom": [
+          "Poškození ohněm",
+          "Burn damage"
+        ],
+        "Násobič poškodenia horením": [
+          "Násobič poškození hořením",
+          "Multiplies the burn damage"
+        ],
+        "Poškodenie jedom": [
+          "Poškození jedem",
+          "Poison damage"
+        ],
+        "Násobič poškodenia jedom": [
+          "Násobič poškození jedem",
+          "Multiplies the poison damage"
+        ],
+        "Trvanie efektov": [
+          "Trvání efektů",
+          "Status duration"
+        ],
+        "Násobič trvania efektov na nepriateľoch": [
+          "Násobič trvání efektů na nepřátelích",
+          "Multiplies the duration of effects on enemies"
+        ],
+        "Šťastie": [
+          "Štěstí",
+          "Luck"
+        ],
+        "Pridá zadané šťastie; pri 1000 šťastné hody vyjdú takmer vždy": [
+          "Přidá zadané štěstí; při 1000 šťastné hody vyjdou téměř vždy",
+          "Adds the set luck; at 1000 lucky rolls succeed almost always"
+        ],
+        "Špeciálna schopnosť bez čakania": [
+          "Speciální schopnost bez čekání",
+          "Ultimate without cooldown"
+        ],
+        "Špeciálna schopnosť je po skončení hneď znova pripravená": [
+          "Speciální schopnost je po skončení hned znovu připravená",
+          "The ultimate is ready again as soon as it ends"
+        ],
+        "Artefakt sa neminie": [
+          "Artefakt se nespotřebuje",
+          "Artifact is not used up"
+        ],
+        "Použitý artefakt sa po skončení účinku vráti": [
+          "Použitý artefakt se po skončení účinku vrátí",
+          "A used artifact comes back once its effect ends"
+        ],
+        "Zabiť všetkých nepriateľov": [
+          "Zabít všechny nepřátele",
+          "Kill all enemies"
+        ],
+        "Jednorazovo zabije všetkých nepriateľov na mape vrátane bossov": [
+          "Jednorázově zabije všechny nepřátele na mapě včetně bossů",
+          "Kills all enemies on the map once, bosses included"
+        ],
+        "Nepriatelia: {0:N0}": [
+          "Nepřátelé: {0:N0}",
+          "Enemies: {0:N0}"
+        ],
+        "Zmraziť nepriateľov": [
+          "Zmrazit nepřátele",
+          "Freeze enemies"
+        ],
+        "Nepriatelia stoja na mieste": [
+          "Nepřátelé stojí na místě",
+          "Enemies stand still"
+        ],
+        "Rýchlosť nepriateľov": [
+          "Rychlost nepřátel",
+          "Enemy speed"
+        ],
+        "Násobič rýchlosti nepriateľov (0,5 = polovičná)": [
+          "Násobič rychlosti nepřátel (0,5 = poloviční)",
+          "Multiplies the enemy speed (0.5 = half)"
+        ],
+        "Životy nepriateľov": [
+          "Životy nepřátel",
+          "Enemy health"
+        ],
+        "Násobič životov nových nepriateľov, elít a bossov (0,5 = polovica)": [
+          "Násobič životů nových nepřátel, elit a bossů (0,5 = polovina)",
+          "Multiplies the health of new enemies, elites and bosses (0.5 = half)"
+        ],
+        "Poškodenie od nepriateľov": [
+          "Poškození od nepřátel",
+          "Enemy damage"
+        ],
+        "Násobič poškodenia, ktoré dávajú nepriatelia (0,5 = polovica)": [
+          "Násobič poškození, které dávají nepřátelé (0,5 = polovina)",
+          "Multiplies the damage enemies deal (0.5 = half)"
+        ],
+        "Viac nepriateľov": [
+          "Více nepřátel",
+          "More enemies"
+        ],
+        "Násobič počtu nepriateľov vo vlnách (viac skúseností a koristi)": [
+          "Násobič počtu nepřátel ve vlnách (více zkušeností a kořisti)",
+          "Multiplies the number of enemies in waves (more XP and loot)"
+        ],
+        "Pridať zlato": [
+          "Přidat zlato",
+          "Add gold"
+        ],
+        "Jednorazovo pridá zadané množstvo zlata, aj nad limit hry": [
+          "Jednorázově přidá zadané množství zlata, i nad limit hry",
+          "Adds the set amount of gold once, even above the game limit"
+        ],
+        "Zlato: {0:N0}": [
+          "Zlato: {0:N0}",
+          "Gold: {0:N0}"
+        ],
+        "Zlato neklesá": [
+          "Zlato neklesá",
+          "Gold never drops"
+        ],
+        "Míňanie zlata nič nestojí": [
+          "Utrácení zlata nic nestojí",
+          "Spending gold costs nothing"
+        ],
+        "Viac zlata": [
+          "Více zlata",
+          "More gold"
+        ],
+        "Každé zdvihnuté zlato dá o zadané množstvo viac": [
+          "Každé sebrané zlato dá o zadané množství více",
+          "Every gold pickup gives the set amount more"
+        ],
+        "Pridať kryštály": [
+          "Přidat krystaly",
+          "Add crystals"
+        ],
+        "Jednorazovo pridá zadaný počet kryštálov vzostupu": [
+          "Jednorázově přidá zadaný počet krystalů vzestupu",
+          "Adds the set number of ascension crystals once"
+        ],
+        "Kryštály: {0:N0}": [
+          "Krystaly: {0:N0}",
+          "Crystals: {0:N0}"
+        ],
+        "Kryštály neklesajú": [
+          "Krystaly neklesají",
+          "Crystals never drop"
+        ],
+        "Míňanie kryštálov vzostupu nič nestojí": [
+          "Utrácení krystalů vzestupu nic nestojí",
+          "Spending ascension crystals costs nothing"
+        ],
+        "Viac predmetov z nepriateľov": [
+          "Více předmětů z nepřátel",
+          "More item drops"
+        ],
+        "Násobič šance, že z nepriateľa vypadne predmet": [
+          "Násobič šance, že z nepřítele vypadne předmět",
+          "Multiplies the chance of enemies dropping an item"
+        ],
+        "Viac semienok a úlomkov": [
+          "Více semínek a úlomků",
+          "More seeds and shards"
+        ],
+        "Násobič šance na semienka Yggdrasilu a úlomky Valhaly": [
+          "Násobič šance na semínka Yggdrasilu a úlomky Valhaly",
+          "Multiplies the chance of Yggdrasil seeds and Valhalla shards"
+        ],
+        "Najvzácnejšie predmety": [
+          "Nejvzácnější předměty",
+          "Rarest items"
+        ],
+        "Z koristi, oltárov a ponúk padá takmer vždy najvyššia vzácnosť, akú majú": [
+          "Z kořisti, oltářů a nabídek padá téměř vždy nejvyšší vzácnost, jakou mají",
+          "Loot, shrines and offers almost always give the highest rarity they hold"
+        ],
+        "Vyhodiť legendárne truhly": [
+          "Vyhodit legendární truhly",
+          "Drop legendary chests"
+        ],
+        "Jednorazovo vyhodí k hrdinovi zadaný počet legendárnych truhiel (max. 20)": [
+          "Jednorázově vyhodí k hrdinovi zadaný počet legendárních truhel (max. 20)",
+          "Drops the set number of legendary chests next to the hero once (max. 20)"
+        ],
+        "Vyhodiť legendárne runy": [
+          "Vyhodit legendární runy",
+          "Drop legendary runes"
+        ],
+        "Jednorazovo vyhodí k hrdinovi každú legendárnu runu zadaný počet ráz (max. 20)": [
+          "Jednorázově vyhodí k hrdinovi každou legendární runu zadaný počet krát (max. 20)",
+          "Drops every legendary rune next to the hero the set number of times (max. 20)"
+        ],
+        "Pridať skúsenosti": [
+          "Přidat zkušenosti",
+          "Add XP"
+        ],
+        "Jednorazovo pridá zadané skúsenosti, hrdina hneď postúpi o levely": [
+          "Jednorázově přidá zadané zkušenosti, hrdina hned postoupí o úrovně",
+          "Adds the set XP once, the hero levels up at once"
+        ],
+        "Level: {0:N0}": [
+          "Úroveň: {0:N0}",
+          "Level: {0:N0}"
+        ],
+        "Viac skúseností": [
+          "Více zkušeností",
+          "More XP"
+        ],
+        "Násobič získaných skúseností": [
+          "Násobič získaných zkušeností",
+          "Multiplies the XP gained"
+        ],
+        "Pridať body konštelácie": [
+          "Přidat body konstelace",
+          "Add constellation points"
+        ],
+        "Jednorazovo pridá zadaný počet bodov na vylepšenie zbraní a relikvií": [
+          "Jednorázově přidá zadaný počet bodů na vylepšení zbraní a relikvií",
+          "Adds the set number of points for upgrading weapons and relics once"
+        ],
+        "Body: {0:N0}": [
+          "Body: {0:N0}",
+          "Points: {0:N0}"
+        ],
+        "Body konštelácie neklesajú": [
+          "Body konstelace neklesají",
+          "Constellation points never drop"
+        ],
+        "Vylepšovanie zbraní a relikvií nič nestojí": [
+          "Vylepšování zbraní a relikvií nic nestojí",
+          "Upgrading weapons and relics costs nothing"
+        ],
+        "Neobmedzené prehodenia": [
+          "Neomezená přehození",
+          "Unlimited rerolls"
+        ],
+        "Prehodenie ponuky v konštelácii a truhliciach je stále zadarmo": [
+          "Přehození nabídky v konstelaci a truhlách je stále zdarma",
+          "Rerolling offers in the constellation and chests is always free"
+        ],
+        "Pridať semienka Yggdrasilu": [
+          "Přidat semínka Yggdrasilu",
+          "Add Yggdrasil seeds"
+        ],
+        "Natrvalo pridá zadaný počet semienok (aj v menu)": [
+          "Natrvalo přidá zadaný počet semínek (i v menu)",
+          "Permanently adds the set number of seeds (in the menu too)"
+        ],
+        "Semienka: {0:N0}": [
+          "Semínka: {0:N0}",
+          "Seeds: {0:N0}"
+        ],
+        "Pridať listy Yggdrasilu": [
+          "Přidat listy Yggdrasilu",
+          "Add Yggdrasil leaves"
+        ],
+        "Natrvalo pridá listy na trvalé vylepšenia, najviac po limit výmeny za semienka (aj v menu)": [
+          "Natrvalo přidá listy na trvalá vylepšení, nejvýše po limit výměny za semínka (i v menu)",
+          "Permanently adds leaves for permanent upgrades, up to the limit of the seed exchange (in the menu too)"
+        ],
+        "Voľné listy: {0:N0}": [
+          "Volné listy: {0:N0}",
+          "Free leaves: {0:N0}"
+        ],
+        "Pridať medaily": [
+          "Přidat medaile",
+          "Add medals"
+        ],
+        "Natrvalo pridá zadaný počet medailí na zlaté vzhľady (aj v menu)": [
+          "Natrvalo přidá zadaný počet medailí na zlaté vzhledy (i v menu)",
+          "Permanently adds the set number of medals for golden skins (in the menu too)"
+        ],
+        "Medaily: {0:N0}": [
+          "Medaile: {0:N0}",
+          "Medals: {0:N0}"
+        ],
+        "Pridať úlomky Valhaly": [
+          "Přidat úlomky Valhaly",
+          "Add Valhalla shards"
+        ],
+        "Natrvalo pridá zadaný počet úlomkov na vylepšenia veže (aj v menu)": [
+          "Natrvalo přidá zadaný počet úlomků na vylepšení věže (i v menu)",
+          "Permanently adds the set number of shards for tower upgrades (in the menu too)"
+        ],
+        "Úlomky: {0:N0}": [
+          "Úlomky: {0:N0}",
+          "Shards: {0:N0}"
+        ],
+        "Pridať skúsenosti majstrovstva": [
+          "Přidat zkušenosti mistrovství",
+          "Add mastery XP"
+        ],
+        "Natrvalo pridá skúsenosti majstrovstva vybranej postave (aj v menu)": [
+          "Natrvalo přidá zkušenosti mistrovství vybrané postavě (i v menu)",
+          "Permanently adds mastery XP to the selected character (in the menu too)"
+        ],
+        "Úroveň majstrovstva: {0:N0}": [
+          "Úroveň mistrovství: {0:N0}",
+          "Mastery level: {0:N0}"
+        ],
+        "Zlato pre Gnokiho": [
+          "Zlato pro Gnokiho",
+          "Gold for Gnoki"
+        ],
+        "Natrvalo započíta zadané zlato do Gnokiho spokojnosti (aj v menu)": [
+          "Natrvalo započítá zadané zlato do Gnokiho spokojenosti (i v menu)",
+          "Permanently counts the set gold towards the happiness of Gnoki (in the menu too)"
+        ],
+        "Úroveň spokojnosti: {0:N0}": [
+          "Úroveň spokojenosti: {0:N0}",
+          "Happiness level: {0:N0}"
+        ],
+        "Neobmedzená energia relikvií": [
+          "Neomezená energie relikvií",
+          "Unlimited relic energy"
+        ],
+        "Pri výmene relikvií pred behom energia nedôjde (aj v menu)": [
+          "Při výměně relikvií před během energie nedojde (i v menu)",
+          "Energy never runs out in the relic exchange before a run (in the menu too)"
+        ],
+        "Odomknúť všetky postavy": [
+          "Odemknout všechny postavy",
+          "Unlock all characters"
+        ],
+        "Natrvalo odomkne postavy (DLC iba ak ho máš) aj ich achievementy (aj v menu)": [
+          "Natrvalo odemkne postavy (DLC jen pokud ho máš) i jejich achievementy (i v menu)",
+          "Permanently unlocks characters (DLC only if you own it) and their achievements (in the menu too)"
+        ],
+        "Postavy: {0:N0}": [
+          "Postavy: {0:N0}",
+          "Characters: {0:N0}"
+        ],
+        "Odomknúť všetky vzhľady": [
+          "Odemknout všechny vzhledy",
+          "Unlock all skins"
+        ],
+        "Natrvalo odomkne vzhľady postáv (DLC iba ak ho máš) aj ich achievementy (aj v menu)": [
+          "Natrvalo odemkne vzhledy postav (DLC jen pokud ho máš) i jejich achievementy (i v menu)",
+          "Permanently unlocks character skins (DLC only if you own it) and their achievements (in the menu too)"
+        ],
+        "Vzhľady: {0:N0}": [
+          "Vzhledy: {0:N0}",
+          "Skins: {0:N0}"
+        ],
+        "Odomknúť mapy a náročnosti": [
+          "Odemknout mapy a obtížnosti",
+          "Unlock maps and difficulties"
+        ],
+        "Natrvalo odomkne mapy a všetky ich náročnosti aj s achievementmi (aj v menu)": [
+          "Natrvalo odemkne mapy a všechny jejich obtížnosti i s achievementy (i v menu)",
+          "Permanently unlocks maps and all their difficulties with achievements (in the menu too)"
+        ],
+        "Mapy: {0:N0}": [
+          "Mapy: {0:N0}",
+          "Maps: {0:N0}"
+        ],
+        "Odomknúť relikvie a predmety": [
+          "Odemknout relikvie a předměty",
+          "Unlock relics and items"
+        ],
+        "Natrvalo odomkne relikvie, predmety a herné režimy aj s achievementmi (aj v menu)": [
+          "Natrvalo odemkne relikvie, předměty a herní režimy i s achievementy (i v menu)",
+          "Permanently unlocks relics, items and game modes with achievements (in the menu too)"
+        ],
+        "Odstrániť kliatby": [
+          "Odstranit kletby",
+          "Remove curses"
+        ],
+        "Jednorazovo zruší kliatby behu a skazu vo veži Valhaly": [
+          "Jednorázově zruší kletby běhu a zkázu ve věži Valhaly",
+          "Removes the curses of the run and the corruption in the Valhalla tower once"
+        ],
+        "Kliatby: {0:N0}": [
+          "Kletby: {0:N0}",
+          "Curses: {0:N0}"
+        ],
+        "Rýchlosť hry": [
+          "Rychlost hry",
+          "Game speed"
+        ],
+        "Násobič rýchlosti celej hry (max. 20)": [
+          "Násobič rychlosti celé hry (max. 20)",
+          "Multiplies the speed of the whole game (max. 20)"
+        ],
+        "Rýchlosť: {0:0.##}×": [
+          "Rychlost: {0:0.##}×",
+          "Speed: {0:0.##}×"
         ]
       }
     },
@@ -19543,9 +20670,9 @@
     }
   ],
   "host": {
-    "version": "3.1.8",
-    "url": "releases/NioTrainer-3.1.8.exe",
-    "sha256": "c58a0ac7c7f3acb7dc3d3dccf534346a1d4f05ca62f5353a9b911881ddd14785",
-    "size": 1759843
+    "version": "3.1.9",
+    "url": "releases/NioTrainer-3.1.9.exe",
+    "sha256": "90d457cf20d37354b07706e9cb11a9a1c5e17cce813e07b08243bc36709f6610",
+    "size": 1845859
   }
 }
