@@ -1,5 +1,5 @@
 {
-  "seq": 1797994377,
+  "seq": 1798648836,
   "games": [
     {
       "id": "ACMirage",
@@ -15545,6 +15545,1276 @@
       }
     },
     {
+      "id": "PizzaHouseSimulator",
+      "name": "Pizza House Simulator",
+      "titleTop": "Pizza House",
+      "titleBottom": "Simulator",
+      "steamAppId": 4132330,
+      "process": "PizzaHouseSimulator-Win64-Shipping",
+      "version": "1.0.0.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/PizzaHouseSimulator-1.0.0.0.nio",
+      "sha256": "663aa18da5a37f869d38b3f6776b6fe058bb5a7ea43281db0c61e532effb661d",
+      "size": 99840,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Peniaze nikdy neklesnú",
+          "desc": "Čo minieš, hneď sa vráti; zárobok pribúda ďalej",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Pridať peniaze",
+          "desc": "Pripíše peniaze reštaurácii",
+          "hasValue": true,
+          "default": 10000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Nastaviť peniaze",
+          "desc": "Nastaví presnú sumu",
+          "hasValue": true,
+          "default": 50000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Vyšší zárobok",
+          "desc": "Násobok peňazí za objednávky",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Vyššie sprepitné",
+          "desc": "Násobok sprepitného",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Vždy dvojité sprepitné",
+          "desc": "Každý spokojný zákazník dá dvojnásobok",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Automaticky zbierať peniaze",
+          "desc": "Peniaze zo stolov sa pripíšu samé",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Nákup takmer zadarmo",
+          "desc": "Každý kus v obchode stojí najviac 5 $",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Kreditné skóre",
+          "desc": "Skóre v banke, od neho závisia pôžičky",
+          "hasValue": true,
+          "default": 850,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Pôžičky bez úrokov",
+          "desc": "Nové pôžičky majú úrok 0 %",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Akcie bez poplatkov",
+          "desc": "Obchodovanie na burze nestojí nič navyše",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Automat vždy vyhrá",
+          "desc": "Výherný automat v reštaurácii pri každom potiahnutí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Vyššie výhry v kasíne",
+          "desc": "Násobok výhier v blackjacku a na dostihoch",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Pridať skúsenosti",
+          "desc": "Skúsenosti reštaurácie, aj s postupom na ďalšiu úroveň",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Viac skúseností",
+          "desc": "Násobok skúseností za objednávky",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Úroveň reštaurácie",
+          "desc": "Zvýši úroveň, znížiť sa nedá",
+          "hasValue": true,
+          "default": 10,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Prestíž",
+          "desc": "Viac prestíže prináša viac zákazníkov (0 – 300)",
+          "hasValue": true,
+          "default": 300,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Náročnosť objednávok",
+          "desc": "Hra ju mení podľa tvojho výkonu (0 – 20)",
+          "hasValue": true,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Splniť všetky úlohy",
+          "desc": "Dokončí každú úlohu, odmeny si vyzdvihneš sám",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Splniť ďalší stupeň úloh",
+          "desc": "Dokončí iba najbližší stupeň",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Vyzdvihnúť všetky odmeny",
+          "desc": "Odmeny za splnené úlohy",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Dokončiť návody",
+          "desc": "Preskočí všetky tutoriály",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Vylepšenia zadarmo",
+          "desc": "Vylepšenia staníc a rezačka bez peňazí aj bez potrebnej úrovne",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Kúpiť všetky vylepšenia",
+          "desc": "Všetky stanice na najvyšší stupeň, zadarmo",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Dekorácie zadarmo",
+          "desc": "Vzhľad reštaurácie bez peňazí, potrebnej úrovne aj úloh",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Poháre SliceAdvisor",
+          "desc": "Poháre na schopnosti šéfkuchára",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Nekonečné suroviny",
+          "desc": "Porcie v krabiciach a miskách neubúdajú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Nič sa nespáli",
+          "desc": "Hotové jedlo môže zostať v peci aj vo fritéze",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Okamžité pečenie",
+          "desc": "Pečenie, smaženie aj príprava cesta takmer hneď",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Stanice sa neopotrebujú",
+          "desc": "Vybavenie sa používaním neničí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Okamžitá oprava",
+          "desc": "Oprava kľúčom trvá chvíľku",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Opraviť všetko",
+          "desc": "Všetky stanice budú ako nové",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 5
+        },
+        {
+          "name": "Rýchla rezačka",
+          "desc": "Automatická rezačka vydáva porcie takmer hneď",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Nápoje hneď studené",
+          "desc": "V chladničke sa vychladia okamžite a vonku sa nezohrejú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Stále čisto",
+          "desc": "Každá špina hneď zmizne",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Rýchle upratovanie",
+          "desc": "Špinu utrieš jedným ťahom",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Trpezliví zákazníci",
+          "desc": "Noví zákazníci vydržia čakať prakticky donekonečna",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Objednávky nevypršia",
+          "desc": "Nové objednávky majú neobmedzený čas",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Automaticky prijímať objednávky",
+          "desc": "Zákazníci pri pokladni nečakajú na obsluhu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Dokončiť objednávky",
+          "desc": "Všetky prijaté objednávky sa vybavia správne",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Automaticky vybaviť objednávky",
+          "desc": "Každá prijatá objednávka sa hneď vybaví správne",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Viac zákazníkov",
+          "desc": "Zákazníci chodia častejšie",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Privolať zákazníka",
+          "desc": "Funguje počas otvoreného dňa",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Poslať zákazníkov preč",
+          "desc": "Reštaurácia sa hneď vyprázdni",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Bez sťažností na špinu",
+          "desc": "Zákazníkom špina neprekáža",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "[Personál] Výplaty zadarmo",
+          "desc": "Zamestnanci pracujú bez mzdy",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "[Personál] Nábor zadarmo",
+          "desc": "Prijatie aj noví uchádzači nestoja nič",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "[Personál] Školenie zadarmo",
+          "desc": "Povýšenie zamestnanca bez peňazí a skúseností",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "[Personál] Najvyššia úroveň",
+          "desc": "Všetci zamestnanci na úroveň 5 v každej práci",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "[Personál] Rýchlejší pohyb",
+          "desc": "Násobok rýchlosti chôdze",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "[Personál] Bez prestávok",
+          "desc": "Zamestnanci pracujú celý deň",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "[Personál] Všetky miesta",
+          "desc": "Všetkých 9 miest; po vypnutí hra pri ďalšej úrovni prepustí zamestnancov navyše",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Dlhší deň",
+          "desc": "Násobok dĺžky dňa",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Zastaviť čas",
+          "desc": "Hodiny stoja, hra beží ďalej",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Posunúť čas",
+          "desc": "Hodiny dopredu, záporné číslo dozadu",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Začať deň",
+          "desc": "Spustí deň a otvorí reštauráciu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobok rýchlosti celej hry",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Spustiť efekt",
+          "desc": "Efekty, ktoré inak spúšťajú diváci na Twitchi",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6,
+          "options": [
+            "Vrecká s peniazmi",
+            "Turbo kuchyňa",
+            "Výpredaj",
+            "Upratanie",
+            "Jarné upratovanie",
+            "Poctivý kontakt",
+            "Nával zákazníkov",
+            "Obor",
+            "Trpaslík",
+            "Citlivá myš",
+            "Šmykľavá podlaha",
+            "Opačné ovládanie",
+            "Hore nohami",
+            "Závrat",
+            "Ospalosť",
+            "Výpadok prúdu",
+            "Zlodej"
+          ]
+        },
+        {
+          "name": "Zrušiť efekty",
+          "desc": "Ukončí všetky bežiace efekty",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Dážď z pizze",
+          "desc": "Z neba popadajú pizze",
+          "hasValue": true,
+          "default": 30,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Rýchlejšia chôdza aj šprint (násobok)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Vyšší skok",
+          "desc": "Výška skoku (násobok)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Neobmedzené skoky",
+          "desc": "Skákanie aj vo vzduchu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Lietanie",
+          "desc": "Medzerník stúpa, Ctrl klesá, vypnutím pristaneš",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Dlhší dosah",
+          "desc": "Predmety zoberieš z väčšej diaľky (násobok)",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Teleport do reštaurácie",
+          "desc": "Vráti ťa na začiatočné miesto",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        }
+      ],
+      "minHost": "2.0.16",
+      "texts": {
+        "V hre chýba {0} (iná verzia hry?)": [
+          "Ve hře chybí {0} (jiná verze hry?)",
+          "{0} is missing in the game (different game version?)"
+        ],
+        "V hre chýba funkcia {0} (iná verzia hry?)": [
+          "Ve hře chybí funkce {0} (jiná verze hry?)",
+          "Function {0} is missing in the game (different game version?)"
+        ],
+        "Vyber spustenú hru v traineri.": [
+          "Vyber spuštěnou hru v traineru.",
+          "Select the running game in the trainer."
+        ],
+        "Čakám na hru (spusti Pizza House Simulator)": [
+          "Čekám na hru (spusť Pizza House Simulator)",
+          "Waiting for the game (start Pizza House Simulator)"
+        ],
+        "Načítaj uloženú hru": [
+          "Načti uloženou hru",
+          "Load a saved game"
+        ],
+        "Hodnota v hre nie je dostupná.": [
+          "Hodnota ve hře není dostupná.",
+          "The value is not available in the game."
+        ],
+        "Windows nepovolil prístup k procesu hry.": [
+          "Windows nepovolil přístup k procesu hry.",
+          "Windows denied access to the game process."
+        ],
+        "Nedá sa čítať pamäť hry.": [
+          "Nelze číst paměť hry.",
+          "The game memory cannot be read."
+        ],
+        "Táto verzia hry nie je podporovaná (chýba tabuľka objektov).": [
+          "Tato verze hry není podporovaná (chybí tabulka objektů).",
+          "This game version is not supported (object table missing)."
+        ],
+        "Táto verzia hry nie je podporovaná (ProcessEvent).": [
+          "Tato verze hry není podporovaná (ProcessEvent).",
+          "This game version is not supported (ProcessEvent)."
+        ],
+        "Táto verzia hry nie je podporovaná (online rebríček).": [
+          "Tato verze hry není podporovaná (online žebříček).",
+          "This game version is not supported (online leaderboard)."
+        ],
+        "Hra sa ešte načítava.": [
+          "Hra se ještě načítá.",
+          "The game is still loading."
+        ],
+        "Tabuľka hry nie je dostupná.": [
+          "Tabulka hry není dostupná.",
+          "The game's table is not available."
+        ],
+        "Reštaurácia ešte nie je načítaná.": [
+          "Restaurace ještě není načtená.",
+          "The restaurant is not loaded yet."
+        ],
+        "Postava hráča nie je načítaná.": [
+          "Postava hráče není načtená.",
+          "The player character is not loaded."
+        ],
+        "Volanie herných funkcií nie je dostupné.": [
+          "Volání herních funkcí není dostupné.",
+          "Calling game functions is not available."
+        ],
+        "Hra neodpovedá (pauza alebo načítavanie?)": [
+          "Hra neodpovídá (pauza nebo načítání?)",
+          "The game is not responding (paused or loading?)"
+        ],
+        "Násobok ×{0:0.#}": [
+          "Násobek ×{0:0.#}",
+          "Multiplier ×{0:0.#}"
+        ],
+        "Rýchlosť ×{0:0.#}": [
+          "Rychlost ×{0:0.#}",
+          "Speed ×{0:0.#}"
+        ],
+        "Aktuálne: {0:N0}": [
+          "Aktuálně: {0:N0}",
+          "Current: {0:N0}"
+        ],
+        "Aktuálne: {0:N0} $": [
+          "Aktuálně: {0:N0} $",
+          "Current: {0:N0} $"
+        ],
+        "Teraz je {0:0} h": [
+          "Teď je {0:0} h",
+          "It is {0:0}:00 now"
+        ],
+        "Peniaze nikdy neklesnú": [
+          "Peníze nikdy neklesnou",
+          "Money never drops"
+        ],
+        "Čo minieš, hneď sa vráti; zárobok pribúda ďalej": [
+          "Co utratíš, hned se vrátí; výdělek přibývá dál",
+          "What you spend comes right back; income still adds up"
+        ],
+        "Pridať peniaze": [
+          "Přidat peníze",
+          "Add money"
+        ],
+        "Pripíše peniaze reštaurácii": [
+          "Připíše peníze restauraci",
+          "Adds money to the restaurant"
+        ],
+        "Nastaviť peniaze": [
+          "Nastavit peníze",
+          "Set money"
+        ],
+        "Nastaví presnú sumu": [
+          "Nastaví přesnou částku",
+          "Sets the exact amount"
+        ],
+        "Vyšší zárobok": [
+          "Vyšší výdělek",
+          "Higher income"
+        ],
+        "Násobok peňazí za objednávky": [
+          "Násobek peněz za objednávky",
+          "Multiplier of money for orders"
+        ],
+        "Vyššie sprepitné": [
+          "Vyšší spropitné",
+          "Bigger tips"
+        ],
+        "Násobok sprepitného": [
+          "Násobek spropitného",
+          "Tip multiplier"
+        ],
+        "Vždy dvojité sprepitné": [
+          "Vždy dvojité spropitné",
+          "Always double tips"
+        ],
+        "Každý spokojný zákazník dá dvojnásobok": [
+          "Každý spokojený zákazník dá dvojnásobek",
+          "Every happy customer tips double"
+        ],
+        "Automaticky zbierať peniaze": [
+          "Automaticky sbírat peníze",
+          "Collect money automatically"
+        ],
+        "Peniaze zo stolov sa pripíšu samé": [
+          "Peníze ze stolů se připíšou samy",
+          "Money left on tables is collected for you"
+        ],
+        "Nákup takmer zadarmo": [
+          "Nákup téměř zdarma",
+          "Almost free shopping"
+        ],
+        "Každý kus v obchode stojí najviac 5 $": [
+          "Každý kus v obchodě stojí nejvýš 5 $",
+          "Every item in the shop costs $5 at most"
+        ],
+        "Kreditné skóre": [
+          "Kreditní skóre",
+          "Credit score"
+        ],
+        "Skóre v banke, od neho závisia pôžičky": [
+          "Skóre v bance, závisí na něm půjčky",
+          "Your bank score, loans depend on it"
+        ],
+        "Pôžičky bez úrokov": [
+          "Půjčky bez úroků",
+          "Interest-free loans"
+        ],
+        "Nové pôžičky majú úrok 0 %": [
+          "Nové půjčky mají úrok 0 %",
+          "New loans have 0% interest"
+        ],
+        "Akcie bez poplatkov": [
+          "Akcie bez poplatků",
+          "Stocks without fees"
+        ],
+        "Obchodovanie na burze nestojí nič navyše": [
+          "Obchodování na burze nestojí nic navíc",
+          "Trading stocks costs nothing extra"
+        ],
+        "Automat vždy vyhrá": [
+          "Automat vždy vyhraje",
+          "Slot machine always wins"
+        ],
+        "Výherný automat v reštaurácii pri každom potiahnutí": [
+          "Výherní automat v restauraci při každém zatažení",
+          "The slot machine in the restaurant, on every pull"
+        ],
+        "Vyššie výhry v kasíne": [
+          "Vyšší výhry v kasinu",
+          "Bigger casino wins"
+        ],
+        "Násobok výhier v blackjacku a na dostihoch": [
+          "Násobek výher v blackjacku a na dostizích",
+          "Multiplier of blackjack and horse racing wins"
+        ],
+        "Pridať skúsenosti": [
+          "Přidat zkušenosti",
+          "Add experience"
+        ],
+        "Skúsenosti reštaurácie, aj s postupom na ďalšiu úroveň": [
+          "Zkušenosti restaurace, i s postupem na další úroveň",
+          "Restaurant experience, including level-ups"
+        ],
+        "Viac skúseností": [
+          "Více zkušeností",
+          "More experience"
+        ],
+        "Násobok skúseností za objednávky": [
+          "Násobek zkušeností za objednávky",
+          "Multiplier of experience for orders"
+        ],
+        "Úroveň reštaurácie": [
+          "Úroveň restaurace",
+          "Restaurant level"
+        ],
+        "Zvýši úroveň, znížiť sa nedá": [
+          "Zvýší úroveň, snížit nejde",
+          "Raises the level, it cannot be lowered"
+        ],
+        "Reštaurácia už túto úroveň má.": [
+          "Restaurace už tuto úroveň má.",
+          "The restaurant already has this level."
+        ],
+        "Prestíž": [
+          "Prestiž",
+          "Prestige"
+        ],
+        "Viac prestíže prináša viac zákazníkov (0 – 300)": [
+          "Více prestiže přináší více zákazníků (0 – 300)",
+          "More prestige brings more customers (0 – 300)"
+        ],
+        "Náročnosť objednávok": [
+          "Náročnost objednávek",
+          "Order difficulty"
+        ],
+        "Hra ju mení podľa tvojho výkonu (0 – 20)": [
+          "Hra ji mění podle tvého výkonu (0 – 20)",
+          "The game changes it with your performance (0 – 20)"
+        ],
+        "Splniť všetky úlohy": [
+          "Splnit všechny úkoly",
+          "Complete all quests"
+        ],
+        "Dokončí každú úlohu, odmeny si vyzdvihneš sám": [
+          "Dokončí každý úkol, odměny si vyzvedneš sám",
+          "Finishes every quest, you collect the rewards"
+        ],
+        "Splniť ďalší stupeň úloh": [
+          "Splnit další stupeň úkolů",
+          "Complete the next quest tier"
+        ],
+        "Dokončí iba najbližší stupeň": [
+          "Dokončí jen nejbližší stupeň",
+          "Finishes only the nearest tier"
+        ],
+        "Vyzdvihnúť všetky odmeny": [
+          "Vyzvednout všechny odměny",
+          "Claim all rewards"
+        ],
+        "Odmeny za splnené úlohy": [
+          "Odměny za splněné úkoly",
+          "Rewards of completed quests"
+        ],
+        "Dokončiť návody": [
+          "Dokončit návody",
+          "Complete tutorials"
+        ],
+        "Preskočí všetky tutoriály": [
+          "Přeskočí všechny tutoriály",
+          "Skips every tutorial"
+        ],
+        "Vylepšenia zadarmo": [
+          "Vylepšení zdarma",
+          "Free upgrades"
+        ],
+        "Vylepšenia staníc a rezačka bez peňazí aj bez potrebnej úrovne": [
+          "Vylepšení stanic a kráječ bez peněz i bez potřebné úrovně",
+          "Station upgrades and the cutter without money or the required level"
+        ],
+        "Kúpiť všetky vylepšenia": [
+          "Koupit všechna vylepšení",
+          "Buy all upgrades"
+        ],
+        "Všetky stanice na najvyšší stupeň, zadarmo": [
+          "Všechny stanice na nejvyšší stupeň, zdarma",
+          "Every station to the highest level, for free"
+        ],
+        "Všetky dostupné vylepšenia už máš.": [
+          "Všechna dostupná vylepšení už máš.",
+          "You already have every available upgrade."
+        ],
+        "Dekorácie zadarmo": [
+          "Dekorace zdarma",
+          "Free decorations"
+        ],
+        "Vzhľad reštaurácie bez peňazí, potrebnej úrovne aj úloh": [
+          "Vzhled restaurace bez peněz, potřebné úrovně i úkolů",
+          "Restaurant looks without money, the required level or quests"
+        ],
+        "Poháre SliceAdvisor": [
+          "Poháry SliceAdvisor",
+          "SliceAdvisor cups"
+        ],
+        "Poháre na schopnosti šéfkuchára": [
+          "Poháry na schopnosti šéfkuchaře",
+          "Cups for the chef's skills"
+        ],
+        "Nekonečné suroviny": [
+          "Nekonečné suroviny",
+          "Infinite ingredients"
+        ],
+        "Porcie v krabiciach a miskách neubúdajú": [
+          "Porce v krabicích a miskách neubývají",
+          "Portions in boxes and cups never run out"
+        ],
+        "Nič sa nespáli": [
+          "Nic se nespálí",
+          "Nothing burns"
+        ],
+        "Hotové jedlo môže zostať v peci aj vo fritéze": [
+          "Hotové jídlo může zůstat v peci i ve fritéze",
+          "Finished food can stay in the oven or fryer"
+        ],
+        "Okamžité pečenie": [
+          "Okamžité pečení",
+          "Instant cooking"
+        ],
+        "Pečenie, smaženie aj príprava cesta takmer hneď": [
+          "Pečení, smažení i příprava těsta téměř hned",
+          "Baking, frying and dough making take almost no time"
+        ],
+        "Stanice sa neopotrebujú": [
+          "Stanice se neopotřebují",
+          "Stations never wear out"
+        ],
+        "Vybavenie sa používaním neničí": [
+          "Vybavení se používáním neničí",
+          "Equipment is not damaged by use"
+        ],
+        "Okamžitá oprava": [
+          "Okamžitá oprava",
+          "Instant repair"
+        ],
+        "Oprava kľúčom trvá chvíľku": [
+          "Oprava klíčem trvá chvilku",
+          "Repairing with the wrench takes a moment"
+        ],
+        "Opraviť všetko": [
+          "Opravit všechno",
+          "Repair everything"
+        ],
+        "Všetky stanice budú ako nové": [
+          "Všechny stanice budou jako nové",
+          "All stations will be like new"
+        ],
+        "Rýchla rezačka": [
+          "Rychlý kráječ",
+          "Fast cutter"
+        ],
+        "Automatická rezačka vydáva porcie takmer hneď": [
+          "Automatický kráječ vydává porce téměř hned",
+          "The auto cutter drops portions almost at once"
+        ],
+        "Nápoje hneď studené": [
+          "Nápoje hned studené",
+          "Drinks cold at once"
+        ],
+        "V chladničke sa vychladia okamžite a vonku sa nezohrejú": [
+          "V lednici se vychladí okamžitě a venku se neohřejí",
+          "They chill instantly in the fridge and stay cold outside"
+        ],
+        "Stále čisto": [
+          "Stále čisto",
+          "Always clean"
+        ],
+        "Každá špina hneď zmizne": [
+          "Každá špína hned zmizí",
+          "All dirt disappears at once"
+        ],
+        "Rýchle upratovanie": [
+          "Rychlý úklid",
+          "Quick cleaning"
+        ],
+        "Špinu utrieš jedným ťahom": [
+          "Špínu utřeš jedním tahem",
+          "Wipe dirt in one stroke"
+        ],
+        "Trpezliví zákazníci": [
+          "Trpěliví zákazníci",
+          "Patient customers"
+        ],
+        "Noví zákazníci vydržia čakať prakticky donekonečna": [
+          "Noví zákazníci vydrží čekat prakticky donekonečna",
+          "New customers wait practically forever"
+        ],
+        "Objednávky nevypršia": [
+          "Objednávky nevyprší",
+          "Orders never expire"
+        ],
+        "Nové objednávky majú neobmedzený čas": [
+          "Nové objednávky mají neomezený čas",
+          "New orders have unlimited time"
+        ],
+        "Automaticky prijímať objednávky": [
+          "Automaticky přijímat objednávky",
+          "Accept orders automatically"
+        ],
+        "Zákazníci pri pokladni nečakajú na obsluhu": [
+          "Zákazníci u pokladny nečekají na obsluhu",
+          "Customers at the register do not wait to be served"
+        ],
+        "Dokončiť objednávky": [
+          "Dokončit objednávky",
+          "Complete orders"
+        ],
+        "Všetky prijaté objednávky sa vybavia správne": [
+          "Všechny přijaté objednávky se vyřídí správně",
+          "Every accepted order is completed correctly"
+        ],
+        "Automaticky vybaviť objednávky": [
+          "Automaticky vyřídit objednávky",
+          "Complete orders automatically"
+        ],
+        "Každá prijatá objednávka sa hneď vybaví správne": [
+          "Každá přijatá objednávka se hned vyřídí správně",
+          "Every accepted order is completed correctly at once"
+        ],
+        "Viac zákazníkov": [
+          "Více zákazníků",
+          "More customers"
+        ],
+        "Zákazníci chodia častejšie": [
+          "Zákazníci chodí častěji",
+          "Customers come more often"
+        ],
+        "Privolať zákazníka": [
+          "Přivolat zákazníka",
+          "Call a customer"
+        ],
+        "Funguje počas otvoreného dňa": [
+          "Funguje během otevřeného dne",
+          "Works while the day is running"
+        ],
+        "Najprv začni deň.": [
+          "Nejdřív začni den.",
+          "Start the day first."
+        ],
+        "Poslať zákazníkov preč": [
+          "Poslat zákazníky pryč",
+          "Send customers away"
+        ],
+        "Reštaurácia sa hneď vyprázdni": [
+          "Restaurace se hned vyprázdní",
+          "The restaurant empties at once"
+        ],
+        "Bez sťažností na špinu": [
+          "Bez stížností na špínu",
+          "No complaints about dirt"
+        ],
+        "Zákazníkom špina neprekáža": [
+          "Zákazníkům špína nevadí",
+          "Customers do not mind dirt"
+        ],
+        "[Personál] Výplaty zadarmo": [
+          "[Personál] Výplaty zdarma",
+          "[Staff] Free wages"
+        ],
+        "Zamestnanci pracujú bez mzdy": [
+          "Zaměstnanci pracují bez mzdy",
+          "Employees work without pay"
+        ],
+        "[Personál] Nábor zadarmo": [
+          "[Personál] Nábor zdarma",
+          "[Staff] Free hiring"
+        ],
+        "Prijatie aj noví uchádzači nestoja nič": [
+          "Přijetí i noví uchazeči nestojí nic",
+          "Hiring and new candidates cost nothing"
+        ],
+        "[Personál] Školenie zadarmo": [
+          "[Personál] Školení zdarma",
+          "[Staff] Free training"
+        ],
+        "Povýšenie zamestnanca bez peňazí a skúseností": [
+          "Povýšení zaměstnance bez peněz a zkušeností",
+          "Level up employees without money or experience"
+        ],
+        "[Personál] Najvyššia úroveň": [
+          "[Personál] Nejvyšší úroveň",
+          "[Staff] Highest level"
+        ],
+        "Všetci zamestnanci na úroveň 5 v každej práci": [
+          "Všichni zaměstnanci na úroveň 5 v každé práci",
+          "All employees to level 5 in every job"
+        ],
+        "Nemáš žiadnych zamestnancov.": [
+          "Nemáš žádné zaměstnance.",
+          "You have no employees."
+        ],
+        "[Personál] Rýchlejší pohyb": [
+          "[Personál] Rychlejší pohyb",
+          "[Staff] Faster movement"
+        ],
+        "Násobok rýchlosti chôdze": [
+          "Násobek rychlosti chůze",
+          "Walking speed multiplier"
+        ],
+        "[Personál] Bez prestávok": [
+          "[Personál] Bez přestávek",
+          "[Staff] No breaks"
+        ],
+        "Zamestnanci pracujú celý deň": [
+          "Zaměstnanci pracují celý den",
+          "Employees work all day"
+        ],
+        "[Personál] Všetky miesta": [
+          "[Personál] Všechna místa",
+          "[Staff] All slots"
+        ],
+        "Všetkých 9 miest; po vypnutí hra pri ďalšej úrovni prepustí zamestnancov navyše": [
+          "Všech 9 míst; po vypnutí hra při další úrovni propustí zaměstnance navíc",
+          "All 9 slots; after switching off the game lets extra staff go on the next level-up"
+        ],
+        "Dlhší deň": [
+          "Delší den",
+          "Longer day"
+        ],
+        "Násobok dĺžky dňa": [
+          "Násobek délky dne",
+          "Day length multiplier"
+        ],
+        "Zastaviť čas": [
+          "Zastavit čas",
+          "Stop time"
+        ],
+        "Hodiny stoja, hra beží ďalej": [
+          "Hodiny stojí, hra běží dál",
+          "The clock stands still, the game goes on"
+        ],
+        "Posunúť čas": [
+          "Posunout čas",
+          "Move time"
+        ],
+        "Hodiny dopredu, záporné číslo dozadu": [
+          "Hodiny dopředu, záporné číslo dozadu",
+          "Hours forward, a negative number goes back"
+        ],
+        "Začať deň": [
+          "Začít den",
+          "Start the day"
+        ],
+        "Spustí deň a otvorí reštauráciu": [
+          "Spustí den a otevře restauraci",
+          "Starts the day and opens the restaurant"
+        ],
+        "Deň už beží.": [
+          "Den už běží.",
+          "The day is already running."
+        ],
+        "Rýchlosť hry": [
+          "Rychlost hry",
+          "Game speed"
+        ],
+        "Násobok rýchlosti celej hry": [
+          "Násobek rychlosti celé hry",
+          "Speed multiplier of the whole game"
+        ],
+        "Spustiť efekt": [
+          "Spustit efekt",
+          "Start an effect"
+        ],
+        "Efekty, ktoré inak spúšťajú diváci na Twitchi": [
+          "Efekty, které jinak spouštějí diváci na Twitchi",
+          "Effects normally started by Twitch viewers"
+        ],
+        "Zrušiť efekty": [
+          "Zrušit efekty",
+          "Clear effects"
+        ],
+        "Ukončí všetky bežiace efekty": [
+          "Ukončí všechny běžící efekty",
+          "Ends every running effect"
+        ],
+        "Dážď z pizze": [
+          "Déšť z pizzy",
+          "Pizza rain"
+        ],
+        "Z neba popadajú pizze": [
+          "Z nebe popadají pizzy",
+          "Pizzas fall from the sky"
+        ],
+        "Rýchlosť pohybu": [
+          "Rychlost pohybu",
+          "Movement speed"
+        ],
+        "Rýchlejšia chôdza aj šprint (násobok)": [
+          "Rychlejší chůze i sprint (násobek)",
+          "Faster walking and sprinting (multiplier)"
+        ],
+        "Vyšší skok": [
+          "Vyšší skok",
+          "Higher jump"
+        ],
+        "Výška skoku (násobok)": [
+          "Výška skoku (násobek)",
+          "Jump height (multiplier)"
+        ],
+        "Neobmedzené skoky": [
+          "Neomezené skoky",
+          "Unlimited jumps"
+        ],
+        "Skákanie aj vo vzduchu": [
+          "Skákání i ve vzduchu",
+          "Jump in mid-air too"
+        ],
+        "Lietanie": [
+          "Létání",
+          "Flying"
+        ],
+        "Medzerník stúpa, Ctrl klesá, vypnutím pristaneš": [
+          "Mezerník stoupá, Ctrl klesá, vypnutím přistaneš",
+          "Space goes up, Ctrl down, turn off to land"
+        ],
+        "Dlhší dosah": [
+          "Delší dosah",
+          "Longer reach"
+        ],
+        "Predmety zoberieš z väčšej diaľky (násobok)": [
+          "Předměty vezmeš z větší dálky (násobek)",
+          "Pick up items from farther away (multiplier)"
+        ],
+        "Teleport do reštaurácie": [
+          "Teleport do restaurace",
+          "Teleport to the restaurant"
+        ],
+        "Vráti ťa na začiatočné miesto": [
+          "Vrátí tě na začáteční místo",
+          "Takes you back to the starting point"
+        ],
+        "Vrecká s peniazmi": [
+          "Pytlíky s penězi",
+          "Money bags"
+        ],
+        "Turbo kuchyňa": [
+          "Turbo kuchyně",
+          "Turbo kitchen"
+        ],
+        "Výpredaj": [
+          "Výprodej",
+          "Clearance sale"
+        ],
+        "Upratanie": [
+          "Úklid",
+          "Sweep"
+        ],
+        "Jarné upratovanie": [
+          "Jarní úklid",
+          "Spring cleaning"
+        ],
+        "Poctivý kontakt": [
+          "Poctivý kontakt",
+          "Honest contact"
+        ],
+        "Nával zákazníkov": [
+          "Nával zákazníků",
+          "Customer rush"
+        ],
+        "Obor": [
+          "Obr",
+          "Giant"
+        ],
+        "Trpaslík": [
+          "Trpaslík",
+          "Tiny"
+        ],
+        "Citlivá myš": [
+          "Citlivá myš",
+          "Sensitive mouse"
+        ],
+        "Šmykľavá podlaha": [
+          "Kluzká podlaha",
+          "Slippery floor"
+        ],
+        "Opačné ovládanie": [
+          "Obrácené ovládání",
+          "Reversed controls"
+        ],
+        "Hore nohami": [
+          "Vzhůru nohama",
+          "Upside down"
+        ],
+        "Závrat": [
+          "Závrať",
+          "Vertigo"
+        ],
+        "Ospalosť": [
+          "Ospalost",
+          "Drowsiness"
+        ],
+        "Výpadok prúdu": [
+          "Výpadek proudu",
+          "Power cut"
+        ],
+        "Zlodej": [
+          "Zloděj",
+          "Thief"
+        ]
+      }
+    },
+    {
       "id": "RimWorld",
       "name": "RimWorld",
       "titleTop": "Rim",
@@ -20670,9 +21940,9 @@
     }
   ],
   "host": {
-    "version": "3.1.9",
-    "url": "releases/NioTrainer-3.1.9.exe",
-    "sha256": "90d457cf20d37354b07706e9cb11a9a1c5e17cce813e07b08243bc36709f6610",
-    "size": 1845859
+    "version": "3.1.10",
+    "url": "releases/NioTrainer-3.1.10.exe",
+    "sha256": "ff97eaea45ed706b3a5a99c806a643c3d6e7cf598e817ef165b4d52ba8429028",
+    "size": 1862245
   }
 }
