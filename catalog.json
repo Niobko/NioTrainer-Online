@@ -1,5 +1,5 @@
 {
-  "seq": 1798648836,
+  "seq": 1798756762,
   "games": [
     {
       "id": "ACMirage",
@@ -21614,6 +21614,1007 @@
       }
     },
     {
+      "id": "VacationCafeSimulator",
+      "name": "Vacation Cafe Simulator",
+      "titleTop": "Vacation Cafe",
+      "titleBottom": "Simulator",
+      "steamAppId": 3196440,
+      "process": "VacationCafe",
+      "version": "1.0.0.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/VacationCafeSimulator-1.0.0.0.nio",
+      "sha256": "4bfe75030c3101dd9bcf2f6b16427f542f9de444f947aa50e12f094ed9ca145c",
+      "size": 217088,
+      "testedBuilds": [
+        26968829
+      ],
+      "cheats": [
+        {
+          "name": "Pridať peniaze",
+          "desc": "Jednorazovo pridá zadanú sumu",
+          "hasValue": true,
+          "default": 100000,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Peniaze neklesnú",
+          "desc": "Čo zaplatíš, hneď dostaneš späť (na nákup musíš mať dosť peňazí)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Násobič príjmov",
+          "desc": "Každý príjem kaviarne sa vynásobí zadaným číslom",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Naplniť sklad",
+          "desc": "Jednorazovo pridá do skladu zadaný počet z každej suroviny a tovaru z obchodu",
+          "hasValue": true,
+          "default": 20,
+          "isAction": true,
+          "category": 5
+        },
+        {
+          "name": "Pridať všetok nábytok",
+          "desc": "Jednorazovo pridá jeden kus z každého nábytku a zariadenia z obchodu do stavebného inventára (trvá niekoľko sekúnd)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 5
+        },
+        {
+          "name": "Vyprázdniť vrecká",
+          "desc": "Jednorazovo zmaže všetko, čo nesie hráč (nedá sa vrátiť)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 5
+        },
+        {
+          "name": "Vyššia cena predaja nábytku",
+          "desc": "Násobič sumy, ktorú dostaneš za predaný nábytok",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Pridať XP",
+          "desc": "Jednorazovo pridá zadané množstvo skúseností",
+          "hasValue": true,
+          "default": 1000,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Násobič XP",
+          "desc": "Kaviareň získava viac skúseností za všetko",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Pridať level",
+          "desc": "Jednorazovo zvýši level kaviarne o zadaný počet",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť všetky recepty",
+          "desc": "Jednorazovo odomkne všetky recepty na menu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Získať všetky perky",
+          "desc": "Jednorazovo získa a zapne všetky perky",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Všetky vylepšenia kaviarne",
+          "desc": "Jednorazovo dokončí všetky vylepšenia kaviarne zadarmo a bez ohľadu na level (nedá sa vrátiť)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Materiály zadarmo",
+          "desc": "Farby a materiály na prestavbu nič nestoja a nepotrebujú level",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Dokončiť aktívne úlohy",
+          "desc": "Jednorazovo dokončí úlohy, ktoré máš práve rozrobené",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Dokončiť všetky úlohy",
+          "desc": "Jednorazovo dokončí všetky úlohy v hre vrátane príbehu (nedá sa vrátiť)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Pozbierať zberateľské mince",
+          "desc": "Jednorazovo pozbiera všetky zberateľské mince, ktoré sú na mape",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Denný bonus hneď",
+          "desc": "Jednorazovo sprístupní ďalší denný bonus bez čakania",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 3
+        },
+        {
+          "name": "Rýchlosť pohybu",
+          "desc": "Násobič rýchlosti chôdze a behu",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Výška skoku",
+          "desc": "Násobič sily skoku",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť plávania",
+          "desc": "Násobič rýchlosti plávania",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Neobmedzený kyslík",
+          "desc": "Pod vodou sa kyslík nemíňa",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Dlhší dosah",
+          "desc": "Násobič vzdialenosti, na ktorú vieš brať a používať veci",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Dlhší dosah stavania",
+          "desc": "Násobič vzdialenosti, na ktorú vieš ukladať nábytok",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Uvoľniť zaseknutú postavu",
+          "desc": "Jednorazovo presunie zaseknutú postavu na voľné miesto (nie na motorke)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Otvoriť / zatvoriť kaviareň",
+          "desc": "Jednorazovo prepne kaviareň na otvorenú alebo zatvorenú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Obslúžiť všetky stoly",
+          "desc": "Jednorazovo donesie každému hosťovi, čo si objednal",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Automatická obsluha",
+          "desc": "Objednávky hostí sa obslúžia samy každé 2 sekundy",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Hostia jedia okamžite",
+          "desc": "Hosť dojedol hneď po podaní jedla a zaplatí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Hostia objednávajú hneď",
+          "desc": "Hosť si po usadení objedná bez rozmýšľania",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Viac hostí",
+          "desc": "Násobič najvyššieho počtu hostí naraz (potrebuješ dosť miest na sedenie)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Hostia chodia častejšie",
+          "desc": "Noví hostia prichádzajú toľkokrát rýchlejšie",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Okamžité stroje",
+          "desc": "Rúry, kávovary, umývanie a ostatné stroje s časovačom sú hneď hotové",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Ľahké smaženie",
+          "desc": "Pri smažení stačí jeden zásah a vždy sa podarí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchle umývanie riadu",
+          "desc": "Riad je čistý po prvom utretí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchle upratovanie",
+          "desc": "Špina na zemi zmizne po prvom utretí",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Bez novej špiny",
+          "desc": "Hostia po sebe nenechávajú špinu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Upratať všetko",
+          "desc": "Jednorazovo odstráni všetku špinu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Naplniť otočný stôl",
+          "desc": "Jednorazovo naplní otočný stôl jedlom",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Vlasec sa nepretrhne",
+          "desc": "Rybársky vlasec vydrží každú rybu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Ryby zaberú hneď",
+          "desc": "Ryba zaberie takmer hneď po nahodení (návnadu potrebuješ)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchle navíjanie",
+          "desc": "Násobič rýchlosti priťahovania ryby",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Ďalší hod udicou",
+          "desc": "Násobič sily hodu udicou",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Okamžité kvasenie vína",
+          "desc": "Víno v sudoch je hneď hotové",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Okamžitý rast rastlín",
+          "desc": "Zaliata rastlina je hneď zrelá na zber",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Krhla je vždy plná",
+          "desc": "Voda v krhle sa neminie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchle lisovanie hrozna",
+          "desc": "Na vylisovanie stačia dva skoky alebo jedno otočenie lisu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Viac objednávok na rozvoz",
+          "desc": "Najvyšší počet objednávok na rozvoz naraz",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Telefón zvoní bez čakania",
+          "desc": "Ďalšia objednávka na rozvoz príde do niekoľkých sekúnd",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Vyššia odmena za rozvoz",
+          "desc": "Násobič peňazí a XP za doručenú objednávku (objednávky s pevnou odmenou sa nemenia)",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Privolať ďalší hovor",
+          "desc": "Naplánovaný telefonát zazvoní hneď",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť motorky",
+          "desc": "Násobič najvyššej rýchlosti motorky",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Zrýchlenie motorky",
+          "desc": "Násobič zrýchlenia motorky",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Získať všetky motorky",
+          "desc": "Jednorazovo pridá zadarmo všetky motorky, ktoré ešte nemáš (treba voľné parkovacie miesta)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Privolať motorku",
+          "desc": "Jednorazovo presunie tvoju motorku k tebe",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobič rýchlosti celej hry",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Zastaviť čas dňa",
+          "desc": "Čas dňa stojí (stojí aj rast rastlín a čakanie na denný bonus)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchlejší deň",
+          "desc": "Deň ubieha toľkokrát rýchlejšie",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Nastaviť hodinu",
+          "desc": "Jednorazovo nastaví čas dňa na zadanú hodinu (0–23)",
+          "hasValue": true,
+          "default": 8,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Zmeniť počasie",
+          "desc": "Jednorazovo zmení počasie na zadané číslo (počet druhov vidíš pri cheate)",
+          "hasValue": true,
+          "default": 1,
+          "isAction": true,
+          "category": 6
+        }
+      ],
+      "minHost": "3.1.9",
+      "texts": {
+        "Pridať peniaze": [
+          "Přidat peníze",
+          "Add money"
+        ],
+        "Jednorazovo pridá zadanú sumu": [
+          "Jednorázově přidá zadanou částku",
+          "Adds the set amount once"
+        ],
+        "Peniaze: {0:N0} $": [
+          "Peníze: {0:N0} $",
+          "Money: {0:N0} $"
+        ],
+        "Peniaze neklesnú": [
+          "Peníze neklesnou",
+          "Money never drops"
+        ],
+        "Čo zaplatíš, hneď dostaneš späť (na nákup musíš mať dosť peňazí)": [
+          "Co zaplatíš, hned dostaneš zpět (na nákup musíš mít dost peněz)",
+          "Whatever you pay is refunded at once (you still need enough money to buy)"
+        ],
+        "Násobič príjmov": [
+          "Násobič příjmů",
+          "Income multiplier"
+        ],
+        "Každý príjem kaviarne sa vynásobí zadaným číslom": [
+          "Každý příjem kavárny se vynásobí zadaným číslem",
+          "Every café income is multiplied by the set number"
+        ],
+        "Naplniť sklad": [
+          "Naplnit sklad",
+          "Fill the warehouse"
+        ],
+        "Jednorazovo pridá do skladu zadaný počet z každej suroviny a tovaru z obchodu": [
+          "Jednorázově přidá do skladu zadaný počet z každé suroviny a zboží z obchodu",
+          "Adds the set number of every ingredient and item sold in the shop to the warehouse once"
+        ],
+        "Pridať všetok nábytok": [
+          "Přidat veškerý nábytek",
+          "Add all furniture"
+        ],
+        "Jednorazovo pridá jeden kus z každého nábytku a zariadenia z obchodu do stavebného inventára (trvá niekoľko sekúnd)": [
+          "Jednorázově přidá jeden kus z každého nábytku a zařízení z obchodu do stavebního inventáře (trvá několik sekund)",
+          "Adds one of every piece of furniture and equipment from the shop to the building inventory once (takes a few seconds)"
+        ],
+        "Vyprázdniť vrecká": [
+          "Vyprázdnit kapsy",
+          "Empty pockets"
+        ],
+        "Jednorazovo zmaže všetko, čo nesie hráč (nedá sa vrátiť)": [
+          "Jednorázově smaže vše, co hráč nese (nelze vrátit)",
+          "Deletes everything the player carries once (cannot be undone)"
+        ],
+        "Vyššia cena predaja nábytku": [
+          "Vyšší cena prodeje nábytku",
+          "Higher furniture sell price"
+        ],
+        "Násobič sumy, ktorú dostaneš za predaný nábytok": [
+          "Násobič částky, kterou dostaneš za prodaný nábytek",
+          "Multiplier of the money you get for sold furniture"
+        ],
+        "Pridať XP": [
+          "Přidat XP",
+          "Add XP"
+        ],
+        "Jednorazovo pridá zadané množstvo skúseností": [
+          "Jednorázově přidá zadané množství zkušeností",
+          "Adds the set amount of experience once"
+        ],
+        "XP: {0:N0}": [
+          "XP: {0:N0}",
+          "XP: {0:N0}"
+        ],
+        "Násobič XP": [
+          "Násobič XP",
+          "XP multiplier"
+        ],
+        "Kaviareň získava viac skúseností za všetko": [
+          "Kavárna získává více zkušeností za všechno",
+          "The café earns more experience for everything"
+        ],
+        "Pridať level": [
+          "Přidat level",
+          "Add level"
+        ],
+        "Jednorazovo zvýši level kaviarne o zadaný počet": [
+          "Jednorázově zvýší level kavárny o zadaný počet",
+          "Raises the café level by the set number once"
+        ],
+        "Level: {0:N0}": [
+          "Level: {0:N0}",
+          "Level: {0:N0}"
+        ],
+        "Odomknúť všetky recepty": [
+          "Odemknout všechny recepty",
+          "Unlock all recipes"
+        ],
+        "Jednorazovo odomkne všetky recepty na menu": [
+          "Jednorázově odemkne všechny recepty na menu",
+          "Unlocks every recipe for the menu once"
+        ],
+        "Získať všetky perky": [
+          "Získat všechny perky",
+          "Get all perks"
+        ],
+        "Jednorazovo získa a zapne všetky perky": [
+          "Jednorázově získá a zapne všechny perky",
+          "Obtains and switches on every perk once"
+        ],
+        "Všetky vylepšenia kaviarne": [
+          "Všechna vylepšení kavárny",
+          "All café upgrades"
+        ],
+        "Jednorazovo dokončí všetky vylepšenia kaviarne zadarmo a bez ohľadu na level (nedá sa vrátiť)": [
+          "Jednorázově dokončí všechna vylepšení kavárny zdarma a bez ohledu na level (nelze vrátit)",
+          "Completes every café upgrade once, for free and at any level (cannot be undone)"
+        ],
+        "Materiály zadarmo": [
+          "Materiály zdarma",
+          "Free materials"
+        ],
+        "Farby a materiály na prestavbu nič nestoja a nepotrebujú level": [
+          "Barvy a materiály na přestavbu nic nestojí a nepotřebují level",
+          "Paints and materials for remodelling cost nothing and need no level"
+        ],
+        "Dokončiť aktívne úlohy": [
+          "Dokončit aktivní úkoly",
+          "Complete active quests"
+        ],
+        "Jednorazovo dokončí úlohy, ktoré máš práve rozrobené": [
+          "Jednorázově dokončí úkoly, které máš právě rozdělané",
+          "Completes the quests you have active once"
+        ],
+        "Dokončiť všetky úlohy": [
+          "Dokončit všechny úkoly",
+          "Complete all quests"
+        ],
+        "Jednorazovo dokončí všetky úlohy v hre vrátane príbehu (nedá sa vrátiť)": [
+          "Jednorázově dokončí všechny úkoly ve hře včetně příběhu (nelze vrátit)",
+          "Completes every quest in the game including the story once (cannot be undone)"
+        ],
+        "Pozbierať zberateľské mince": [
+          "Posbírat sběratelské mince",
+          "Collect the collectible coins"
+        ],
+        "Jednorazovo pozbiera všetky zberateľské mince, ktoré sú na mape": [
+          "Jednorázově posbírá všechny sběratelské mince, které jsou na mapě",
+          "Collects every collectible coin present on the map once"
+        ],
+        "Denný bonus hneď": [
+          "Denní bonus hned",
+          "Daily bonus now"
+        ],
+        "Jednorazovo sprístupní ďalší denný bonus bez čakania": [
+          "Jednorázově zpřístupní další denní bonus bez čekání",
+          "Makes the next daily bonus available without waiting once"
+        ],
+        "Rýchlosť pohybu": [
+          "Rychlost pohybu",
+          "Movement speed"
+        ],
+        "Násobič rýchlosti chôdze a behu": [
+          "Násobič rychlosti chůze a běhu",
+          "Walking and running speed multiplier"
+        ],
+        "Výška skoku": [
+          "Výška skoku",
+          "Jump height"
+        ],
+        "Násobič sily skoku": [
+          "Násobič síly skoku",
+          "Jump force multiplier"
+        ],
+        "Rýchlosť plávania": [
+          "Rychlost plavání",
+          "Swimming speed"
+        ],
+        "Násobič rýchlosti plávania": [
+          "Násobič rychlosti plavání",
+          "Swimming speed multiplier"
+        ],
+        "Neobmedzený kyslík": [
+          "Neomezený kyslík",
+          "Unlimited oxygen"
+        ],
+        "Pod vodou sa kyslík nemíňa": [
+          "Pod vodou kyslík neubývá",
+          "Oxygen does not run out under water"
+        ],
+        "Dlhší dosah": [
+          "Delší dosah",
+          "Longer reach"
+        ],
+        "Násobič vzdialenosti, na ktorú vieš brať a používať veci": [
+          "Násobič vzdálenosti, na kterou umíš brát a používat věci",
+          "Multiplier of the distance at which you can grab and use things"
+        ],
+        "Dlhší dosah stavania": [
+          "Delší dosah stavění",
+          "Longer building reach"
+        ],
+        "Násobič vzdialenosti, na ktorú vieš ukladať nábytok": [
+          "Násobič vzdálenosti, na kterou umíš pokládat nábytek",
+          "Multiplier of the distance at which you can place furniture"
+        ],
+        "Uvoľniť zaseknutú postavu": [
+          "Uvolnit zaseknutou postavu",
+          "Unstick the character"
+        ],
+        "Jednorazovo presunie zaseknutú postavu na voľné miesto (nie na motorke)": [
+          "Jednorázově přesune zaseknutou postavu na volné místo (ne na motorce)",
+          "Moves a stuck character to a free spot once (not on a bike)"
+        ],
+        "Otvoriť / zatvoriť kaviareň": [
+          "Otevřít / zavřít kavárnu",
+          "Open / close the café"
+        ],
+        "Jednorazovo prepne kaviareň na otvorenú alebo zatvorenú": [
+          "Jednorázově přepne kavárnu na otevřenou nebo zavřenou",
+          "Switches the café between open and closed once"
+        ],
+        "Obslúžiť všetky stoly": [
+          "Obsloužit všechny stoly",
+          "Serve all tables"
+        ],
+        "Jednorazovo donesie každému hosťovi, čo si objednal": [
+          "Jednorázově donese každému hostovi, co si objednal",
+          "Brings every guest what they ordered once"
+        ],
+        "Automatická obsluha": [
+          "Automatická obsluha",
+          "Automatic service"
+        ],
+        "Objednávky hostí sa obslúžia samy každé 2 sekundy": [
+          "Objednávky hostů se obslouží samy každé 2 sekundy",
+          "Guest orders are served by themselves every 2 seconds"
+        ],
+        "Hostia jedia okamžite": [
+          "Hosté jedí okamžitě",
+          "Guests eat instantly"
+        ],
+        "Hosť dojedol hneď po podaní jedla a zaplatí": [
+          "Host dojí hned po podání jídla a zaplatí",
+          "A guest finishes right after being served and pays"
+        ],
+        "Hostia objednávajú hneď": [
+          "Hosté objednávají hned",
+          "Guests order at once"
+        ],
+        "Hosť si po usadení objedná bez rozmýšľania": [
+          "Host si po usazení objedná bez přemýšlení",
+          "A seated guest orders without thinking"
+        ],
+        "Viac hostí": [
+          "Více hostů",
+          "More guests"
+        ],
+        "Násobič najvyššieho počtu hostí naraz (potrebuješ dosť miest na sedenie)": [
+          "Násobič nejvyššího počtu hostů najednou (potřebuješ dost míst k sezení)",
+          "Multiplier of the highest number of guests at once (you need enough seats)"
+        ],
+        "Hostia chodia častejšie": [
+          "Hosté chodí častěji",
+          "Guests come more often"
+        ],
+        "Noví hostia prichádzajú toľkokrát rýchlejšie": [
+          "Noví hosté přicházejí tolikrát rychleji",
+          "New guests arrive that many times faster"
+        ],
+        "Okamžité stroje": [
+          "Okamžité stroje",
+          "Instant machines"
+        ],
+        "Rúry, kávovary, umývanie a ostatné stroje s časovačom sú hneď hotové": [
+          "Trouby, kávovary, mytí a ostatní stroje s časovačem jsou hned hotové",
+          "Ovens, coffee machines, washing machines and other timed machines finish at once"
+        ],
+        "Ľahké smaženie": [
+          "Lehké smažení",
+          "Easy frying"
+        ],
+        "Pri smažení stačí jeden zásah a vždy sa podarí": [
+          "Při smažení stačí jeden zásah a vždy se podaří",
+          "Frying needs a single hit and it always succeeds"
+        ],
+        "Rýchle umývanie riadu": [
+          "Rychlé mytí nádobí",
+          "Quick dishwashing"
+        ],
+        "Riad je čistý po prvom utretí": [
+          "Nádobí je čisté po prvním otření",
+          "Dishes are clean after the first wipe"
+        ],
+        "Rýchle upratovanie": [
+          "Rychlý úklid",
+          "Quick cleaning"
+        ],
+        "Špina na zemi zmizne po prvom utretí": [
+          "Špína na zemi zmizí po prvním otření",
+          "Dirt on the floor is gone after the first wipe"
+        ],
+        "Bez novej špiny": [
+          "Bez nové špíny",
+          "No new dirt"
+        ],
+        "Hostia po sebe nenechávajú špinu": [
+          "Hosté po sobě nenechávají špínu",
+          "Guests leave no dirt behind"
+        ],
+        "Upratať všetko": [
+          "Uklidit vše",
+          "Clean everything"
+        ],
+        "Jednorazovo odstráni všetku špinu": [
+          "Jednorázově odstraní veškerou špínu",
+          "Removes all dirt once"
+        ],
+        "Naplniť otočný stôl": [
+          "Naplnit otočný stůl",
+          "Fill the turntable"
+        ],
+        "Jednorazovo naplní otočný stôl jedlom": [
+          "Jednorázově naplní otočný stůl jídlem",
+          "Fills the turntable with food once"
+        ],
+        "Vlasec sa nepretrhne": [
+          "Vlasec se nepřetrhne",
+          "Fishing line never breaks"
+        ],
+        "Rybársky vlasec vydrží každú rybu": [
+          "Rybářský vlasec vydrží každou rybu",
+          "The fishing line holds any fish"
+        ],
+        "Ryby zaberú hneď": [
+          "Ryby zaberou hned",
+          "Fish bite at once"
+        ],
+        "Ryba zaberie takmer hneď po nahodení (návnadu potrebuješ)": [
+          "Ryba zabere téměř hned po nahození (návnadu potřebuješ)",
+          "A fish bites almost right after casting (bait is still needed)"
+        ],
+        "Rýchle navíjanie": [
+          "Rychlé navíjení",
+          "Fast reeling"
+        ],
+        "Násobič rýchlosti priťahovania ryby": [
+          "Násobič rychlosti přitahování ryby",
+          "Multiplier of the speed at which you reel in a fish"
+        ],
+        "Ďalší hod udicou": [
+          "Delší hod prutem",
+          "Longer cast"
+        ],
+        "Násobič sily hodu udicou": [
+          "Násobič síly hodu prutem",
+          "Cast force multiplier"
+        ],
+        "Okamžité kvasenie vína": [
+          "Okamžité kvašení vína",
+          "Instant wine fermentation"
+        ],
+        "Víno v sudoch je hneď hotové": [
+          "Víno v sudech je hned hotové",
+          "Wine in the barrels is ready at once"
+        ],
+        "Okamžitý rast rastlín": [
+          "Okamžitý růst rostlin",
+          "Instant plant growth"
+        ],
+        "Zaliata rastlina je hneď zrelá na zber": [
+          "Zalitá rostlina je hned zralá ke sklizni",
+          "A watered plant is ready to harvest at once"
+        ],
+        "Krhla je vždy plná": [
+          "Konev je vždy plná",
+          "Watering can always full"
+        ],
+        "Voda v krhle sa neminie": [
+          "Voda v konvi nedojde",
+          "The watering can never runs dry"
+        ],
+        "Rýchle lisovanie hrozna": [
+          "Rychlé lisování hroznů",
+          "Quick grape pressing"
+        ],
+        "Na vylisovanie stačia dva skoky alebo jedno otočenie lisu": [
+          "Na vylisování stačí dva skoky nebo jedno otočení lisu",
+          "Two jumps or one turn of the press are enough"
+        ],
+        "Viac objednávok na rozvoz": [
+          "Více objednávek na rozvoz",
+          "More delivery orders"
+        ],
+        "Najvyšší počet objednávok na rozvoz naraz": [
+          "Nejvyšší počet objednávek na rozvoz najednou",
+          "Highest number of delivery orders at once"
+        ],
+        "Telefón zvoní bez čakania": [
+          "Telefon zvoní bez čekání",
+          "Phone rings without waiting"
+        ],
+        "Ďalšia objednávka na rozvoz príde do niekoľkých sekúnd": [
+          "Další objednávka na rozvoz přijde do několika sekund",
+          "The next delivery order comes within seconds"
+        ],
+        "Vyššia odmena za rozvoz": [
+          "Vyšší odměna za rozvoz",
+          "Higher delivery reward"
+        ],
+        "Násobič peňazí a XP za doručenú objednávku (objednávky s pevnou odmenou sa nemenia)": [
+          "Násobič peněz a XP za doručenou objednávku (objednávky s pevnou odměnou se nemění)",
+          "Multiplier of money and XP for a delivered order (orders with a fixed reward stay the same)"
+        ],
+        "Privolať ďalší hovor": [
+          "Přivolat další hovor",
+          "Trigger the next call"
+        ],
+        "Naplánovaný telefonát zazvoní hneď": [
+          "Naplánovaný telefonát zazvoní hned",
+          "The scheduled phone call rings now"
+        ],
+        "Rýchlosť motorky": [
+          "Rychlost motorky",
+          "Bike speed"
+        ],
+        "Násobič najvyššej rýchlosti motorky": [
+          "Násobič nejvyšší rychlosti motorky",
+          "Multiplier of the top speed of a bike"
+        ],
+        "Zrýchlenie motorky": [
+          "Zrychlení motorky",
+          "Bike acceleration"
+        ],
+        "Násobič zrýchlenia motorky": [
+          "Násobič zrychlení motorky",
+          "Bike acceleration multiplier"
+        ],
+        "Získať všetky motorky": [
+          "Získat všechny motorky",
+          "Get all bikes"
+        ],
+        "Jednorazovo pridá zadarmo všetky motorky, ktoré ešte nemáš (treba voľné parkovacie miesta)": [
+          "Jednorázově přidá zdarma všechny motorky, které ještě nemáš (jsou potřeba volná parkovací místa)",
+          "Adds every bike you do not own yet for free once (free parking spots are needed)"
+        ],
+        "Privolať motorku": [
+          "Přivolat motorku",
+          "Summon the bike"
+        ],
+        "Jednorazovo presunie tvoju motorku k tebe": [
+          "Jednorázově přesune tvou motorku k tobě",
+          "Moves your bike to you once"
+        ],
+        "Rýchlosť hry": [
+          "Rychlost hry",
+          "Game speed"
+        ],
+        "Násobič rýchlosti celej hry": [
+          "Násobič rychlosti celé hry",
+          "Speed multiplier of the whole game"
+        ],
+        "Zastaviť čas dňa": [
+          "Zastavit čas dne",
+          "Freeze time of day"
+        ],
+        "Čas dňa stojí (stojí aj rast rastlín a čakanie na denný bonus)": [
+          "Čas dne stojí (stojí i růst rostlin a čekání na denní bonus)",
+          "Time of day stands still (so do plant growth and the daily bonus wait)"
+        ],
+        "Hodina: {0:0.0}": [
+          "Hodina: {0:0.0}",
+          "Hour: {0:0.0}"
+        ],
+        "Rýchlejší deň": [
+          "Rychlejší den",
+          "Faster day"
+        ],
+        "Deň ubieha toľkokrát rýchlejšie": [
+          "Den ubíhá tolikrát rychleji",
+          "The day passes that many times faster"
+        ],
+        "Nastaviť hodinu": [
+          "Nastavit hodinu",
+          "Set the hour"
+        ],
+        "Jednorazovo nastaví čas dňa na zadanú hodinu (0–23)": [
+          "Jednorázově nastaví čas dne na zadanou hodinu (0–23)",
+          "Sets the time of day to the given hour once (0–23)"
+        ],
+        "Zmeniť počasie": [
+          "Změnit počasí",
+          "Change the weather"
+        ],
+        "Jednorazovo zmení počasie na zadané číslo (počet druhov vidíš pri cheate)": [
+          "Jednorázově změní počasí na zadané číslo (počet druhů vidíš u cheatu)",
+          "Changes the weather to the given number once (the cheat shows how many there are)"
+        ],
+        "Druhov počasia: {0:N0}": [
+          "Druhů počasí: {0:N0}",
+          "Weather types: {0:N0}"
+        ]
+      }
+    },
+    {
       "id": "YetAnotherZombieSurvivors",
       "name": "Yet Another Zombie Survivors",
       "titleTop": "Yet Another",
@@ -21940,9 +22941,9 @@
     }
   ],
   "host": {
-    "version": "3.1.10",
-    "url": "releases/NioTrainer-3.1.10.exe",
-    "sha256": "ff97eaea45ed706b3a5a99c806a643c3d6e7cf598e817ef165b4d52ba8429028",
-    "size": 1862245
+    "version": "3.1.11",
+    "url": "releases/NioTrainer-3.1.11.exe",
+    "sha256": "485ed1b63fec08f188d8b49064503ee18f9771334fbbb7eade4f5b79493e8df4",
+    "size": 1919589
   }
 }
