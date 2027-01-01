@@ -1,5 +1,5 @@
 {
-  "seq": 1798756762,
+  "seq": 1798823467,
   "games": [
     {
       "id": "ACMirage",
@@ -19365,6 +19365,3307 @@
         "Skoky: {0:N0}": [
           "Skoky: {0:N0}",
           "Jumps: {0:N0}"
+        ]
+      }
+    },
+    {
+      "id": "Satisfactory",
+      "name": "Satisfactory",
+      "titleTop": "Satis",
+      "titleBottom": "factory",
+      "steamAppId": 526870,
+      "process": "FactoryGameEGS-Win64-Shipping",
+      "version": "1.0.2.0",
+      "sdk": "1.4.0.0",
+      "url": "releases/Satisfactory-1.0.2.0.nio",
+      "sha256": "c5155ac99f9d3ce7b1f6eabac316573f7df5b56f79a4cca7accc1289b67fb3dc",
+      "size": 445952,
+      "testedBuilds": [],
+      "cheats": [
+        {
+          "name": "Nesmrteľnosť",
+          "desc": "Postava nedostáva žiadne poškodenie",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečné zdravie",
+          "desc": "Zdravie sa hneď doplní na maximum",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Bez poškodenia pádom",
+          "desc": "Pád z akejkoľvek výšky nezraní",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Bez radiácie a plynu",
+          "desc": "Radiácia ani jedovatý plyn nezraňujú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečné palivo jetpacku",
+          "desc": "Palivo v jetpacku neubúda",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Ťah jetpacku",
+          "desc": "Násobok ťahu a rýchlosti stúpania",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Neobmedzený dosah hoverpacku",
+          "desc": "Hoverpack sa napojí na elektrinu z akejkoľvek vzdialenosti",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť hoverpacku",
+          "desc": "Násobok rýchlosti letu s hoverpackom",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Dosah interakcie",
+          "desc": "Násobok vzdialenosti, na ktorú dosiahneš",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Jas baterky",
+          "desc": "Násobok svietivosti baterky",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Ponechať inventár po smrti",
+          "desc": "Po smrti ti ostanú všetky veci aj výstroj",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Super rýchlosť",
+          "desc": "Násobok rýchlosti chôdze, behu, plávania a lezenia",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Výška skoku",
+          "desc": "Násobok výšky skoku",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečné skoky",
+          "desc": "Skákať sa dá aj vo vzduchu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Sila gravitácie",
+          "desc": "Násobok gravitácie pre tvoju postavu (menej = ľahší pád)",
+          "hasValue": true,
+          "default": 0.5,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Lietanie",
+          "desc": "Voľný let postavy, hodnota je násobok rýchlosti letu",
+          "hasValue": true,
+          "default": 1,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť ziplinu",
+          "desc": "Násobok rýchlosti jazdy po drôtoch",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť v hypertrubici",
+          "desc": "Násobok najnižšej rýchlosti a zrýchlenia v hypertrubiciach",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Rýchlosť výťahov",
+          "desc": "Násobok rýchlosti osobných výťahov",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 1
+        },
+        {
+          "name": "Nekonečné predmety",
+          "desc": "Použité predmety sa do inventára hneď vrátia (nedajú sa teda ani vyhodiť)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Ľahká výroba",
+          "desc": "Každý recept potrebuje z každej suroviny len 1 kus",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Väčší inventár",
+          "desc": "Počet políčok navyše; po vypnutí obsadené políčka ostanú, kým ich nevyprázdniš",
+          "hasValue": true,
+          "default": 50,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Pridať vybraný predmet",
+          "desc": "Vyber predmet a zadaj počet kusov (max 100 000)",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 5,
+          "options": [
+            "Adaptívna riadiaca jednotka",
+            "AI Expansion Server",
+            "Alien DNA Capsule",
+            "Alien Power Matrix",
+            "Automatizované vedenie",
+            "Balená kyselina dusičná",
+            "Balená kyselina sírová",
+            "Balená ropa",
+            "Balená voda",
+            "Balená zvyšová ťažká ropa",
+            "Balené palivo",
+            "Balené tekuté biopalivo",
+            "Balené turbopalivo",
+            "Balený dusík",
+            "Balený roztok oxidu hlinitého",
+            "Balíček FICSMAS ozdôb",
+            "Ballistic Warp Drive",
+            "Batéria",
+            "Bauxit",
+            "Berylový orech",
+            "Betón",
+            "Bezdymový pušný prach",
+            "Biochemical Sculptor",
+            "Biomasa",
+            "Brokový roxor",
+            "Catériová ruda",
+            "Červená FICSMAS ozdoba",
+            "Chladiaci systém",
+            "Cukrobušok",
+            "Cukrová palička",
+            "Dark Matter Crystal",
+            "Detonátor nobeliskov",
+            "Diamonds",
+            "Doska plošných spojov",
+            "Drevo",
+            "Drôt",
+            "Duralový plech",
+            "Elektrický úlomok",
+            "Elektromagnetická regulačná tyč",
+            "Exkluzívny ohňostroj",
+            "Fialový elektroslimák",
+            "Ficsite Ingot",
+            "Ficsite Trigon",
+            "FICSMAS Actual Snow",
+            "FICSMAS Data Cartridge Day 1",
+            "FICSMAS Data Cartridge Day 14",
+            "FICSMAS Data Cartridge Day 4",
+            "FICSMAS Data Cartridge Day 8",
+            "FICSMAS konár",
+            "FICSMAS mašľa",
+            "FICSMAS zázračná hviezda",
+            "Ficsonium",
+            "Ficsonium Fuel Rod",
+            "FISCSMAS darček",
+            "FISCSMAS veniec",
+            "Generátor magnetického poľa",
+            "Guma",
+            "Hliníkové puzdro",
+            "Hliníkový šrot",
+            "Hog Remains",
+            "Hoverpack",
+            "Ingot catéria",
+            "Ingot hliníka",
+            "Ingot medi",
+            "Ingot ocele",
+            "Ingot železa",
+            "Inteligentné pláty",
+            "Iodine-Infused Filter",
+            "Iskrivý ohňostroj",
+            "Jadrové cestoviny",
+            "Jadrový Nobelisk",
+            "Jetpack",
+            "Kábel",
+            "Kazetový nobelisk",
+            "Kladka na lanový sklz",
+            "Kocka na konverziu tlaku",
+            "Kremenný piesok",
+            "Kryštál kremeňa",
+            "Kryštálový oscilátor",
+            "Liečivý inhalátor",
+            "Lisované uhlie",
+            "Lístie",
+            "Medená FICSMAS ozdoba",
+            "Medená ruda",
+            "Medený plech",
+            "Medený prach",
+            "Mercerova guľa",
+            "Mimozemská bielkovina",
+            "Modrá FICSMAS ozdoba",
+            "Modrý elektroslimák",
+            "Modulárny motor",
+            "Modulárny rám",
+            "Motor",
+            "Motorová píla",
+            "Neural-Quantum Processor",
+            "Nobelisk",
+            "Non-Fissile Uranium",
+            "Obmedzovač AI",
+            "Oceľová rúra",
+            "Oceľový nosník",
+            "Ochranný oblek",
+            "Omračujúci roxor",
+            "Packaged Ionized Fuel",
+            "Packaged Rocket Fuel",
+            "Padák",
+            "Pamalina",
+            "Parádny ohňostroj",
+            "Pasívny chladič",
+            "Pečiarka slaninová",
+            "Pištoľ na roxory",
+            "Plast",
+            "Plutóniová granula",
+            "Plutóniová palivová tyč",
+            "Plutonium Waste",
+            "Plynová maska",
+            "Plynový filter",
+            "Plynový nobelisk",
+            "Počítač",
+            "Podhubie",
+            "Polymérna živica",
+            "Pozostatky bodača",
+            "Pozostatky liahne",
+            "Prádzna fľaša na tekutiny",
+            "Prázdny kanister",
+            "Prenosný exkavátor",
+            "Puška",
+            "Pušný prach",
+            "Rádiová riadiaca jednotka",
+            "Raketa termálneho pohonu",
+            "Reanimated SAM",
+            "Riadené strelivo do pušky",
+            "Riadiaci montážny systém",
+            "Ropný koks",
+            "Rotor",
+            "Rýchlodrôt",
+            "Rýchloobuv",
+            "SAM Fluctuator",
+            "Singularity Cell",
+            "Síra",
+            "Skener predmetov",
+            "Skrutka",
+            "Snehová guľa",
+            "Somersloop",
+            "Spevnený železný plát",
+            "Spitter Remains",
+            "Stator",
+            "Strelivo do pušky",
+            "Superpočítač",
+            "Superpozičný oscilátor",
+            "Surový kremeň",
+            "Ťažký modulárny rám",
+            "Textil",
+            "Time Crystal",
+            "Tlakový nobelisk",
+            "Továrenský vozík™",
+            "Tuhé biopalivo",
+            "Turbo strelivo do pušky",
+            "Turbomotor",
+            "Uhlie",
+            "Univerzálna konštrukcia",
+            "Urán",
+            "Uránová palivová tyč",
+            "Uránový odpad",
+            "Uzavretý plutóniový článok",
+            "Uzavretý uránový článok",
+            "Vápenec",
+            "Výbušný roxor",
+            "Vysokorýchlostný konektor",
+            "Xenobuch",
+            "Xenošok",
+            "Železná FICSMAS ozdoba",
+            "Železná ruda",
+            "Železná tyč",
+            "Železný plát",
+            "Železný roxor",
+            "Železobetónový nosník",
+            "Zlatý továrenský vozík™",
+            "Žltý elektroslimák",
+            "ZMK",
+            "Zváraný modulárny rám"
+          ]
+        },
+        {
+          "name": "Pozbierať predmety v okolí",
+          "desc": "Zoberie rastliny, slimáky a iné predmety do zadaného počtu metrov",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 5
+        },
+        {
+          "name": "Okamžitá ručná výroba",
+          "desc": "Každý ručný recept potrebuje iba 1 buchnutie kladivom, tempo ostáva normálne",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Okamžité nahrávanie do skladu",
+          "desc": "Dimenzionálny sklad nahráva predmety bez čakania",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Kapacita dimenzionálneho skladu",
+          "desc": "Násobok počtu kusov z každého predmetu",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Korisť jašteričieho psíka",
+          "desc": "Skrotený psík nosí predmety toľkokrát častejšie",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Vytvoriť skroteného jašteričieho psíka",
+          "desc": "Objaví sa na mieste, kam sa pozeráš",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 5
+        },
+        {
+          "name": "Padajúce darčeky",
+          "desc": "Každých toľko sekúnd pri tebe padne darček (mimo FICSMAS debna s materiálom)",
+          "hasValue": true,
+          "default": 30,
+          "isAction": false,
+          "category": 5
+        },
+        {
+          "name": "Odomknúť všetky míľniky",
+          "desc": "Všetky stupne HUB-u natrvalo",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť všetok výskum MAM",
+          "desc": "Všetky stromy výskumu natrvalo",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť všetky alternatívne recepty",
+          "desc": "Všetky recepty z pevných diskov natrvalo",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Odomknúť celý AWESOME Shop",
+          "desc": "Všetko z obchodu natrvalo, predmety sa pridajú do inventára",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Dokončiť fázu vesmírneho výťahu",
+          "desc": "Aktuálna fáza projektu sa uzavrie ako splnená",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Okamžitý výskum MAM",
+          "desc": "Spustený výskum je hneď hotový",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Nekonečné prehodenia pevného disku",
+          "desc": "Ponuku receptov z disku môžeš meniť bez obmedzenia",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Okamžitý návrat lode HUB-u",
+          "desc": "Po dokončení míľnika je loď hneď späť",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Odomykanie zadarmo",
+          "desc": "Míľniky, výskum ani obchod nič nestoja",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Opravy havarovaných lodí zadarmo",
+          "desc": "Otvorenie lode s pevným diskom nepotrebuje diely ani elektrinu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Pridať FICSIT kupóny",
+          "desc": "Počet kupónov, vytlačíš si ich v AWESOME Sinku",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 4
+        },
+        {
+          "name": "Body AWESOME Sinku",
+          "desc": "Násobok bodov za každý predmet",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Pravidelný alternatívny recept",
+          "desc": "Každých toľko minút hra odomkne náhodný alternatívny recept",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 4
+        },
+        {
+          "name": "Zabitie jedným zásahom",
+          "desc": "Nepriateľské stvorenia padnú od prvého zásahu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Poškodenie zbraní",
+          "desc": "Násobok poškodenia tvojich zbraní",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Nekonečná munícia",
+          "desc": "Zásobník nabitej zbrane ostáva plný",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Okamžité prebíjanie",
+          "desc": "Zbrane sa prebijú hneď",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť streľby",
+          "desc": "Násobok rýchlosti streľby",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Bez rozptylu",
+          "desc": "Zbrane strieľajú presne na zameriavač",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Dosah výbuchu",
+          "desc": "Násobok polomeru výbuchu tvojej munície",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Dosah zbraní na blízko",
+          "desc": "Násobok dosahu Xeno-Zappera a Xeno-Bashera",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Neviditeľnosť",
+          "desc": "Stvorenia na teba neútočia",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zabiť stvorenia v okolí",
+          "desc": "Nepriateľské stvorenia do zadaného počtu metrov; skrotené ostanú",
+          "hasValue": true,
+          "default": 100,
+          "isAction": true,
+          "category": 2
+        },
+        {
+          "name": "Bez nových stvorení",
+          "desc": "Nové stvorenia sa neobjavujú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Bez pavúkov",
+          "desc": "Namiesto štipcov sa objavujú iné stvorenia",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Zmraziť stvorenia",
+          "desc": "Všetky stvorenia stoja na mieste",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Korisť zo stvorení",
+          "desc": "Násobok koristi zo stvorení zabitých do 150 m",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Nájazd divej zveri",
+          "desc": "Každých toľko minút zaútočí 5 stvorení z okolia",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Lov na odmenu",
+          "desc": "Počet kupónov v AWESOME Sinku za každé stvorenie zabité do 150 m",
+          "hasValue": true,
+          "default": 1,
+          "isAction": false,
+          "category": 2
+        },
+        {
+          "name": "Rýchlosť výroby",
+          "desc": "Násobok rýchlosti strojov a ťažby",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Pretaktovanie bez úlomkov energie",
+          "desc": "Každý stroj sa dá nastaviť až na 250 %",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Zosilnenie bez Somersloopov",
+          "desc": "Každý stroj s touto možnosťou dokáže zdvojnásobiť výrobu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Nekonečné suroviny strojov",
+          "desc": "Stroje s nastaveným receptom majú suroviny stále doplnené",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Čisté náleziská",
+          "desc": "Všetky náleziská majú čistotu „čisté“ (nové aj existujúce bane)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Nekonečná elektrina",
+          "desc": "Stroje nepotrebujú elektrinu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Bez vyhodených poistiek",
+          "desc": "Vyhodená poistka sa hneď sama zapne",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Nekonečné palivo generátorov",
+          "desc": "Generátory bežia bez paliva",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Bez jadrového odpadu",
+          "desc": "Jadrové elektrárne nevyrábajú odpad",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Generátory bez vody",
+          "desc": "Uhoľné a jadrové elektrárne nepotrebujú vodu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Dosah stavania",
+          "desc": "Násobok dosahu stavacej pištole",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Stavanie bez voľného miesta",
+          "desc": "Budovy sa môžu prekrývať",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Okamžité rozoberanie",
+          "desc": "Rozobratie budovy netreba držať",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Limit hromadného rozoberania",
+          "desc": "Násobok počtu budov (v hre 50)",
+          "hasValue": true,
+          "default": 10,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Zoop strojov",
+          "desc": "Aj stroje sa dajú stavať v rade naraz (režim stavania Zoop)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Limit zoopu",
+          "desc": "Násobok počtu kusov postavených naraz",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Neobmedzené pripojenia káblov",
+          "desc": "Na stĺp aj stroj sa dá pripojiť až 250 káblov",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Dĺžka pásov, potrubí a káblov",
+          "desc": "Násobok najväčšej dĺžky jedného kusa",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Rýchlosť pásov",
+          "desc": "Násobok rýchlosti dopravníkov",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Prietok potrubí",
+          "desc": "Násobok najväčšieho prietoku",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Okamžitá motorová píla",
+          "desc": "Strom padne hneď",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Záber motorovej píly",
+          "desc": "Násobok okruhu, v ktorom píla zoberie aj okolité rastliny",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Dosah skenera objektov",
+          "desc": "Násobok dosahu ručného skenera",
+          "hasValue": true,
+          "default": 4,
+          "isAction": false,
+          "category": 3
+        },
+        {
+          "name": "Rýchlosť hry",
+          "desc": "Násobok rýchlosti celej hry (0,1 – 20)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Kamera z tretej osoby",
+          "desc": "Hodnota je vzdialenosť kamery v metroch",
+          "hasValue": true,
+          "default": 4,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Nekonečné palivo vozidiel",
+          "desc": "Vozidlá jazdia aj s prázdnou nádržou",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť vozidiel",
+          "desc": "Násobok sily motora vozidiel",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť vlakov",
+          "desc": "Násobok najvyššej rýchlosti vlakov",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Okamžité nakladanie vlakov a vozidiel",
+          "desc": "Nákladné stanice vlakov aj vozidiel nečakajú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť dronov",
+          "desc": "Násobok rýchlosti letu dronov",
+          "hasValue": true,
+          "default": 3,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Postaviť vozidlo na kolesá",
+          "desc": "Prevráti späť vozidlo, v ktorom sedíš",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Privolať vozidlo",
+          "desc": "Najbližšie vozidlo sa presunie pred teba",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Jazda pod vodou",
+          "desc": "Voda nevypne motor vozidla",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Nastaviť čas dňa",
+          "desc": "Hodina 0 – 24, napríklad 6,5 = 6:30",
+          "hasValue": true,
+          "default": 12,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Zastaviť čas dňa",
+          "desc": "Slnko sa nehýbe, hra beží ďalej",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Rýchlosť dňa",
+          "desc": "Násobok rýchlosti plynutia dňa a noci",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Počasie",
+          "desc": "Zvolené počasie ostane, kým nevyberieš iné alebo Automatické",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6,
+          "options": [
+            "Automatické",
+            "Jasno",
+            "Bežné",
+            "Zamračené",
+            "Slabý dážď",
+            "Dážď",
+            "Silný dážď",
+            "Búrka",
+            "Slabý vietor",
+            "Vietor",
+            "Silný vietor",
+            "Dúha",
+            "Dvojitá dúha",
+            "Polárna žiara"
+          ]
+        },
+        {
+          "name": "Bez hmly",
+          "desc": "Vypne hmlu, vidíš až na obzor",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Odhaliť mapu",
+          "desc": "Celá mapa bez čiernych miest",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Zobraziť všetky náleziská",
+          "desc": "Všetky náleziská surovín na mape a kompase",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Odstrániť balvany v okolí",
+          "desc": "Zničiteľné skaly a plynové stĺpy do zadaného počtu metrov, natrvalo",
+          "hasValue": true,
+          "default": 50,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Odstrániť rastliny v okolí",
+          "desc": "Stromy a kríky do zadaného počtu metrov, natrvalo",
+          "hasValue": true,
+          "default": 30,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Hon za pokladom",
+          "desc": "Každých toľko minút sa do 200 m od teba objaví debna s materiálom",
+          "hasValue": true,
+          "default": 5,
+          "isAction": false,
+          "category": 6
+        },
+        {
+          "name": "Teleport na značku",
+          "desc": "Na poslednú značku, ktorú si pridal na mapu",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Teleport k HUB-u",
+          "desc": "Na strechu tvojho HUB-u alebo vedľa neho",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Teleport k zberateľskému predmetu",
+          "desc": "K najbližšiemu, ktorý si ešte nezobral",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6,
+          "options": [
+            "Havarovaná loď (pevný disk)",
+            "Slimák energie (hociktorý)",
+            "Modrý slimák energie",
+            "Žltý slimák energie",
+            "Fialový slimák energie",
+            "Somersloop",
+            "Mercerova guľa",
+            "Paleberry",
+            "Berylový orech",
+            "Slaninová huba"
+          ]
+        },
+        {
+          "name": "Teleport do oblasti",
+          "desc": "Doprostred zvolenej oblasti mapy",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6,
+          "options": [
+            "Trávnaté pláne",
+            "Skalnatá púšť",
+            "Severný les",
+            "Piesočná púšť",
+            "Západný dunový les",
+            "Kráterové jazerá",
+            "Pobrežie veží",
+            "Púštny kaňon",
+            "Jazerný les",
+            "Labyrintový kaňon",
+            "Polia červeného bambusu",
+            "Červená džungľa",
+            "Džungľové veže",
+            "Titánsky les",
+            "Močiar",
+            "Útesy priepasti",
+            "Modrý kráter",
+            "Južný les"
+          ]
+        },
+        {
+          "name": "Teleport na zameriavač",
+          "desc": "Na miesto, kam sa pozeráš (do 2 km)",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Teleport k debne po smrti",
+          "desc": "K najbližšej debne s vecami, ktoré ti po smrti vypadli",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Teleport späť",
+          "desc": "Tam, kde si bol pred posledným teleportom",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Náhodný výsadok",
+          "desc": "Na náhodné miesto na mape",
+          "hasValue": false,
+          "default": 0,
+          "isAction": true,
+          "category": 6
+        },
+        {
+          "name": "Jeden život",
+          "desc": "Po smrti sa hra vráti do hlavnej ponuky; uložené hry ostanú",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false
+        },
+        {
+          "name": "Silnejšia radiácia a plyn",
+          "desc": "Násobok poškodenia radiáciou a plynom",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Bez obnovy zdravia",
+          "desc": "Zdravie sa samo neobnovuje",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false
+        },
+        {
+          "name": "Po smrti stratíš aj výstroj",
+          "desc": "V debne ostanú všetky veci aj výstroj",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false
+        },
+        {
+          "name": "Preťaženie",
+          "desc": "Čím plnší inventár, tým pomalší pohyb",
+          "hasValue": false,
+          "default": 0,
+          "isAction": false
+        },
+        {
+          "name": "Drahšie súčiastky",
+          "desc": "Násobok surovín v receptoch (okrem budov)",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Drahší vesmírny výťah",
+          "desc": "Násobok dielov pre vesmírny výťah",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Drahšie odomykanie",
+          "desc": "Násobok ceny míľnikov, výskumu a obchodu",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Drahšie opravy havarovaných lodí",
+          "desc": "Násobok dielov a elektriny na otvorenie",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Slabšie zbrane",
+          "desc": "Poškodenie tvojich zbraní sa vydelí týmto číslom",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Vyššia spotreba vozidiel",
+          "desc": "Násobok spotreby paliva vozidiel",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Agresívnejšie stvorenia",
+          "desc": "Stvorenia si ťa všimnú a zaútočia toľkokrát rýchlejšie",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Vyššie prijaté poškodenie",
+          "desc": "Násobok každého poškodenia, ktoré dostaneš",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Rýchlejšie stvorenia",
+          "desc": "Násobok rýchlosti nepriateľských stvorení",
+          "hasValue": true,
+          "default": 1.5,
+          "isAction": false
+        },
+        {
+          "name": "Vyššia spotreba strojov",
+          "desc": "Násobok spotreby elektriny",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        },
+        {
+          "name": "Pomalšia výroba",
+          "desc": "Výroba a ťažba sa toľkokrát spomalia",
+          "hasValue": true,
+          "default": 2,
+          "isAction": false
+        }
+      ],
+      "minHost": null,
+      "texts": {
+        "Vyber spustenú hru v traineri.": [
+          "Vyber spuštěnou hru v traineru.",
+          "Select the running game in the trainer."
+        ],
+        "Cheaty sa v hre nepodarilo spustiť (kód {0}). Reštartuj hru.": [
+          "Cheaty se ve hře nepodařilo spustit (kód {0}). Restartuj hru.",
+          "Cheats could not start in the game (code {0}). Restart the game."
+        ],
+        "V hre beží iná verzia modulu. Ulož a reštartuj hru.": [
+          "Ve hře běží jiná verze modulu. Ulož a restartuj hru.",
+          "Another module version runs in the game. Save and restart the game."
+        ],
+        "Hra neodpovedá. Prepni sa do nej alebo počkaj, kým sa načíta.": [
+          "Hra neodpovídá. Přepni se do ní nebo počkej, až se načte.",
+          "The game is not responding. Switch to it or wait until it loads."
+        ],
+        "Hra sa spúšťa. Čakám na jej načítanie.": [
+          "Hra se spouští. Čekám na její načtení.",
+          "The game is starting. Waiting for it to load."
+        ],
+        "Modul sa nepodarilo načítať do hry. Skontroluj hlásenia zabezpečenia a reštartuj hru.": [
+          "Modul se nepodařilo načíst do hry. Zkontroluj hlášení zabezpečení a restartuj hru.",
+          "The module could not be loaded into the game. Check your security software alerts and restart the game."
+        ],
+        "Hra neodpovedá – akcia sa vykoná, keď sa do nej prepneš.": [
+          "Hra neodpovídá – akce se provede, až se do ní přepneš.",
+          "The game is not responding – the action runs when you switch to it."
+        ],
+        "Modul sa nedá zapísať do {0}: {1}": [
+          "Modul nelze zapsat do {0}: {1}",
+          "The module cannot be written to {0}: {1}"
+        ],
+        "Windows nepovolil prístup k procesu hry.": [
+          "Windows nepovolil přístup k procesu hry.",
+          "Windows denied access to the game process."
+        ],
+        "Do hry sa nepodarilo zapísať cestu k modulu.": [
+          "Do hry se nepodařilo zapsat cestu k modulu.",
+          "The module path could not be written into the game."
+        ],
+        "Hra nepovolila načítanie modulu.": [
+          "Hra nepovolila načtení modulu.",
+          "The game did not allow loading the module."
+        ],
+        "Hra nenačítala modul včas.": [
+          "Hra nenačetla modul včas.",
+          "The game did not load the module in time."
+        ],
+        "Hra odmietla načítať modul.": [
+          "Hra odmítla načíst modul.",
+          "The game refused to load the module."
+        ],
+        "Táto verzia hry nemá funkcie, ktoré modul potrebuje. {0}": [
+          "Tato verze hry nemá funkce, které modul potřebuje. {0}",
+          "This game version lacks functions the module needs. {0}"
+        ],
+        "Pripojené – načítaj uloženú hru alebo začni novú hru.": [
+          "Připojeno – načti uloženou hru nebo začni novou hru.",
+          "Connected – load a save or start a new game."
+        ],
+        "Táto akcia v hre nefunguje.": [
+          "Tato akce ve hře nefunguje.",
+          "This action does not work in the game."
+        ],
+        "Akcia v hre zlyhala.": [
+          "Akce ve hře selhala.",
+          "The action failed in the game."
+        ],
+        "Najprv načítaj uloženú hru.": [
+          "Nejdřív načti uloženou hru.",
+          "Load a save first."
+        ],
+        "Najprv vystúp z vozidla.": [
+          "Nejdřív vystup z vozidla.",
+          "Get out of the vehicle first."
+        ],
+        "Najprv sa nechaj oživiť.": [
+          "Nejdřív se nech oživit.",
+          "Respawn first."
+        ],
+        "Počkaj, kým sa dokončí predošlý teleport.": [
+          "Počkej, až se dokončí předchozí teleport.",
+          "Wait until the previous teleport finishes."
+        ],
+        "Všetko z tejto skupiny už máš odomknuté.": [
+          "Vše z této skupiny už máš odemčené.",
+          "You have already unlocked everything in this group."
+        ],
+        "Tento predmet hra teraz nepozná.": [
+          "Tento předmět hra teď nezná.",
+          "The game does not know this item right now."
+        ],
+        "Inventár je plný.": [
+          "Inventář je plný.",
+          "The inventory is full."
+        ],
+        "V okolí nie je nič na zobranie.": [
+          "V okolí není nic k sebrání.",
+          "There is nothing to pick up nearby."
+        ],
+        "Na tomto mieste sa nedá vytvoriť. Pozri sa na voľnú zem.": [
+          "Na tomto místě nelze vytvořit. Podívej se na volnou zem.",
+          "It cannot appear here. Look at open ground."
+        ],
+        "Všetky fázy vesmírneho výťahu sú už hotové.": [
+          "Všechny fáze vesmírného výtahu už jsou hotové.",
+          "All Space Elevator phases are already finished."
+        ],
+        "Najprv si sadni do vozidla.": [
+          "Nejdřív si sedni do vozidla.",
+          "Sit in a vehicle first."
+        ],
+        "Vo svete nie je žiadne vozidlo.": [
+          "Ve světě není žádné vozidlo.",
+          "There is no vehicle in the world."
+        ],
+        "V okolí nie sú žiadne nepriateľské stvorenia.": [
+          "V okolí nejsou žádná nepřátelská stvoření.",
+          "There are no hostile creatures nearby."
+        ],
+        "Toto počasie hra nepozná.": [
+          "Toto počasí hra nezná.",
+          "The game does not know this weather."
+        ],
+        "V okolí nie sú žiadne zničiteľné balvany.": [
+          "V okolí nejsou žádné zničitelné balvany.",
+          "There are no destructible boulders nearby."
+        ],
+        "Na mape nemáš žiadnu značku.": [
+          "Na mapě nemáš žádnou značku.",
+          "You have no marker on the map."
+        ],
+        "HUB ešte nestojí.": [
+          "HUB ještě nestojí.",
+          "The HUB is not built yet."
+        ],
+        "Tento druh predmetov hra teraz nepozná.": [
+          "Tento druh předmětů hra teď nezná.",
+          "The game does not know this kind of item right now."
+        ],
+        "Vo svete už nezostal žiadny taký predmet.": [
+          "Ve světě už žádný takový předmět nezbyl.",
+          "No such item is left in the world."
+        ],
+        "Neznáma oblasť.": [
+          "Neznámá oblast.",
+          "Unknown region."
+        ],
+        "Zameriavač nemieri na nič do 2 km.": [
+          "Zaměřovač nemíří na nic do 2 km.",
+          "The crosshair points at nothing within 2 km."
+        ],
+        "Vo svete nie je debna s vecami po smrti.": [
+          "Ve světě není bedna s věcmi po smrti.",
+          "There is no death crate in the world."
+        ],
+        "Ešte si sa nikam neteleportoval.": [
+          "Ještě ses nikam neteleportoval.",
+          "You have not teleported anywhere yet."
+        ],
+        "Hra nemá načítaný svet.": [
+          "Hra nemá načtený svět.",
+          "The game has no world loaded."
+        ],
+        "Nesmrteľnosť": [
+          "Nesmrtelnost",
+          "God Mode"
+        ],
+        "Postava nedostáva žiadne poškodenie": [
+          "Postava nedostává žádné poškození",
+          "Your character takes no damage"
+        ],
+        "Nekonečné zdravie": [
+          "Nekonečné zdraví",
+          "Unlimited Health"
+        ],
+        "Zdravie sa hneď doplní na maximum": [
+          "Zdraví se hned doplní na maximum",
+          "Health refills to the maximum at once"
+        ],
+        "Bez poškodenia pádom": [
+          "Bez poškození pádem",
+          "No Fall Damage"
+        ],
+        "Pád z akejkoľvek výšky nezraní": [
+          "Pád z jakékoli výšky nezraní",
+          "Falling from any height does not hurt"
+        ],
+        "Bez radiácie a plynu": [
+          "Bez radiace a plynu",
+          "No Radiation and Gas Damage"
+        ],
+        "Radiácia ani jedovatý plyn nezraňujú": [
+          "Radiace ani jedovatý plyn nezraňují",
+          "Radiation and poison gas do not hurt"
+        ],
+        "Nekonečné palivo jetpacku": [
+          "Nekonečné palivo jetpacku",
+          "Unlimited Jetpack Fuel"
+        ],
+        "Palivo v jetpacku neubúda": [
+          "Palivo v jetpacku neubývá",
+          "The jetpack never runs out of fuel"
+        ],
+        "Ťah jetpacku": [
+          "Tah jetpacku",
+          "Jetpack Thrust"
+        ],
+        "Násobok ťahu a rýchlosti stúpania": [
+          "Násobek tahu a rychlosti stoupání",
+          "Multiplier of thrust and climbing speed"
+        ],
+        "Neobmedzený dosah hoverpacku": [
+          "Neomezený dosah hoverpacku",
+          "Unlimited Hoverpack Range"
+        ],
+        "Hoverpack sa napojí na elektrinu z akejkoľvek vzdialenosti": [
+          "Hoverpack se napojí na elektřinu z jakékoli vzdálenosti",
+          "The hoverpack connects to power from any distance"
+        ],
+        "Rýchlosť hoverpacku": [
+          "Rychlost hoverpacku",
+          "Hoverpack Speed"
+        ],
+        "Násobok rýchlosti letu s hoverpackom": [
+          "Násobek rychlosti letu s hoverpackem",
+          "Multiplier of the hoverpack flying speed"
+        ],
+        "Dosah interakcie": [
+          "Dosah interakce",
+          "Interaction Range"
+        ],
+        "Násobok vzdialenosti, na ktorú dosiahneš": [
+          "Násobek vzdálenosti, na kterou dosáhneš",
+          "Multiplier of how far you can reach"
+        ],
+        "Jas baterky": [
+          "Jas baterky",
+          "Flashlight Brightness"
+        ],
+        "Násobok svietivosti baterky": [
+          "Násobek svítivosti baterky",
+          "Multiplier of the flashlight brightness"
+        ],
+        "Ponechať inventár po smrti": [
+          "Ponechat inventář po smrti",
+          "Keep Inventory On Death"
+        ],
+        "Po smrti ti ostanú všetky veci aj výstroj": [
+          "Po smrti ti zůstanou všechny věci i výstroj",
+          "You keep all items and equipment when you die"
+        ],
+        "Super rýchlosť": [
+          "Super rychlost",
+          "Super Speed"
+        ],
+        "Násobok rýchlosti chôdze, behu, plávania a lezenia": [
+          "Násobek rychlosti chůze, běhu, plavání a lezení",
+          "Multiplier of walking, sprinting, swimming and climbing speed"
+        ],
+        "Výška skoku": [
+          "Výška skoku",
+          "Jump Height"
+        ],
+        "Násobok výšky skoku": [
+          "Násobek výšky skoku",
+          "Multiplier of the jump height"
+        ],
+        "Nekonečné skoky": [
+          "Nekonečné skoky",
+          "Unlimited Jumps"
+        ],
+        "Skákať sa dá aj vo vzduchu": [
+          "Skákat se dá i ve vzduchu",
+          "You can keep jumping in the air"
+        ],
+        "Sila gravitácie": [
+          "Síla gravitace",
+          "Gravity Strength"
+        ],
+        "Násobok gravitácie pre tvoju postavu (menej = ľahší pád)": [
+          "Násobek gravitace pro tvou postavu (méně = lehčí pád)",
+          "Gravity multiplier for your character (less = lighter fall)"
+        ],
+        "Lietanie": [
+          "Létání",
+          "Fly Mode"
+        ],
+        "Voľný let postavy, hodnota je násobok rýchlosti letu": [
+          "Volný let postavy, hodnota je násobek rychlosti letu",
+          "Free flight, the value multiplies the flying speed"
+        ],
+        "Rýchlosť ziplinu": [
+          "Rychlost ziplinu",
+          "Zipline Speed"
+        ],
+        "Násobok rýchlosti jazdy po drôtoch": [
+          "Násobek rychlosti jízdy po drátech",
+          "Multiplier of the zipline speed"
+        ],
+        "Rýchlosť v hypertrubici": [
+          "Rychlost v hypertrubici",
+          "Hypertube Speed"
+        ],
+        "Násobok najnižšej rýchlosti a zrýchlenia v hypertrubiciach": [
+          "Násobek nejnižší rychlosti a zrychlení v hypertrubicích",
+          "Multiplier of the minimum speed and acceleration in hypertubes"
+        ],
+        "Rýchlosť výťahov": [
+          "Rychlost výtahů",
+          "Elevator Speed"
+        ],
+        "Násobok rýchlosti osobných výťahov": [
+          "Násobek rychlosti osobních výtahů",
+          "Multiplier of the personnel elevator speed"
+        ],
+        "Nekonečné predmety": [
+          "Nekonečné předměty",
+          "Unlimited Items"
+        ],
+        "Použité predmety sa do inventára hneď vrátia (nedajú sa teda ani vyhodiť)": [
+          "Použité předměty se do inventáře hned vrátí (nedají se tedy ani vyhodit)",
+          "Used items return to your inventory at once (so they cannot be dropped either)"
+        ],
+        "Ľahká výroba": [
+          "Snadná výroba",
+          "Easy Craft"
+        ],
+        "Každý recept potrebuje z každej suroviny len 1 kus": [
+          "Každý recept potřebuje z každé suroviny jen 1 kus",
+          "Every recipe needs only 1 of each ingredient"
+        ],
+        "Väčší inventár": [
+          "Větší inventář",
+          "Super Inventory Size"
+        ],
+        "Počet políčok navyše; po vypnutí obsadené políčka ostanú, kým ich nevyprázdniš": [
+          "Počet políček navíc; po vypnutí obsazená políčka zůstanou, dokud je nevyprázdníš",
+          "Number of extra slots; after switching off, used slots stay until you empty them"
+        ],
+        "Políčka: {0:N0}": [
+          "Políčka: {0:N0}",
+          "Slots: {0:N0}"
+        ],
+        "Pridať vybraný predmet": [
+          "Přidat vybraný předmět",
+          "Add Selected Item"
+        ],
+        "Vyber predmet a zadaj počet kusov (max 100 000)": [
+          "Vyber předmět a zadej počet kusů (max 100 000)",
+          "Pick an item and enter the amount (max 100,000)"
+        ],
+        "Pozbierať predmety v okolí": [
+          "Posbírat předměty v okolí",
+          "Collect Nearby Items"
+        ],
+        "Zoberie rastliny, slimáky a iné predmety do zadaného počtu metrov": [
+          "Sebere rostliny, slimáky a jiné předměty do zadaného počtu metrů",
+          "Picks up plants, slugs and other items within the given metres"
+        ],
+        "Okamžitá ručná výroba": [
+          "Okamžitá ruční výroba",
+          "Instant Crafting"
+        ],
+        "Každý ručný recept potrebuje iba 1 buchnutie kladivom, tempo ostáva normálne": [
+          "Každý ruční recept potřebuje jen 1 bouchnutí kladivem, tempo zůstává normální",
+          "Every hand-crafted recipe needs only 1 hammer hit, at the normal pace"
+        ],
+        "Okamžité nahrávanie do skladu": [
+          "Okamžité nahrávání do skladu",
+          "Instant Dimensional Depot Upload"
+        ],
+        "Dimenzionálny sklad nahráva predmety bez čakania": [
+          "Dimenzionální sklad nahrává předměty bez čekání",
+          "The dimensional depot uploads items without waiting"
+        ],
+        "Kapacita dimenzionálneho skladu": [
+          "Kapacita dimenzionálního skladu",
+          "Dimensional Depot Capacity"
+        ],
+        "Násobok počtu kusov z každého predmetu": [
+          "Násobek počtu kusů z každého předmětu",
+          "Multiplier of how much of each item it holds"
+        ],
+        "Korisť jašteričieho psíka": [
+          "Kořist ještěrčího pejska",
+          "Lizard Doggo Loot"
+        ],
+        "Skrotený psík nosí predmety toľkokrát častejšie": [
+          "Ochočený pejsek nosí předměty tolikrát častěji",
+          "A tamed lizard doggo finds items this many times more often"
+        ],
+        "Vytvoriť skroteného jašteričieho psíka": [
+          "Vytvořit ochočeného ještěrčího pejska",
+          "Spawn Tamed Lizard Doggo"
+        ],
+        "Objaví sa na mieste, kam sa pozeráš": [
+          "Objeví se na místě, kam se díváš",
+          "It appears where you are looking"
+        ],
+        "Padajúce darčeky": [
+          "Padající dárky",
+          "Gift Drop"
+        ],
+        "Každých toľko sekúnd pri tebe padne darček (mimo FICSMAS debna s materiálom)": [
+          "Každých tolik sekund u tebe spadne dárek (mimo FICSMAS bedna s materiálem)",
+          "A gift falls near you every this many seconds (outside FICSMAS a crate of parts)"
+        ],
+        "Odomknúť všetky míľniky": [
+          "Odemknout všechny milníky",
+          "Unlock All Milestones"
+        ],
+        "Všetky stupne HUB-u natrvalo": [
+          "Všechny stupně HUBu natrvalo",
+          "Every HUB tier, permanently"
+        ],
+        "Odomknúť všetok výskum MAM": [
+          "Odemknout veškerý výzkum MAM",
+          "Unlock All MAM Research"
+        ],
+        "Všetky stromy výskumu natrvalo": [
+          "Všechny stromy výzkumu natrvalo",
+          "Every research tree, permanently"
+        ],
+        "Odomknúť všetky alternatívne recepty": [
+          "Odemknout všechny alternativní recepty",
+          "Unlock All Alternate Recipes"
+        ],
+        "Všetky recepty z pevných diskov natrvalo": [
+          "Všechny recepty z pevných disků natrvalo",
+          "Every hard drive recipe, permanently"
+        ],
+        "Odomknúť celý AWESOME Shop": [
+          "Odemknout celý AWESOME Shop",
+          "Unlock All AWESOME Shop Items"
+        ],
+        "Všetko z obchodu natrvalo, predmety sa pridajú do inventára": [
+          "Vše z obchodu natrvalo, předměty se přidají do inventáře",
+          "Everything in the shop, permanently; items go to your inventory"
+        ],
+        "Dokončiť fázu vesmírneho výťahu": [
+          "Dokončit fázi vesmírného výtahu",
+          "Complete Space Elevator Phase"
+        ],
+        "Aktuálna fáza projektu sa uzavrie ako splnená": [
+          "Aktuální fáze projektu se uzavře jako splněná",
+          "Finishes the current project phase"
+        ],
+        "Okamžitý výskum MAM": [
+          "Okamžitý výzkum MAM",
+          "Instant MAM Research"
+        ],
+        "Spustený výskum je hneď hotový": [
+          "Spuštěný výzkum je hned hotový",
+          "Started research finishes at once"
+        ],
+        "Nekonečné prehodenia pevného disku": [
+          "Nekonečná přehození pevného disku",
+          "Unlimited Hard Drive Rescans"
+        ],
+        "Ponuku receptov z disku môžeš meniť bez obmedzenia": [
+          "Nabídku receptů z disku můžeš měnit bez omezení",
+          "Reroll the recipes of a hard drive without limit"
+        ],
+        "Okamžitý návrat lode HUB-u": [
+          "Okamžitý návrat lodi HUBu",
+          "Instant Pod Return"
+        ],
+        "Po dokončení míľnika je loď hneď späť": [
+          "Po dokončení milníku je loď hned zpět",
+          "The HUB ship is back right after a milestone"
+        ],
+        "Odomykanie zadarmo": [
+          "Odemykání zdarma",
+          "No Unlock Cost"
+        ],
+        "Míľniky, výskum ani obchod nič nestoja": [
+          "Milníky, výzkum ani obchod nic nestojí",
+          "Milestones, research and the shop cost nothing"
+        ],
+        "Opravy havarovaných lodí zadarmo": [
+          "Opravy havarovaných lodí zdarma",
+          "Free Drop Pod Repairs"
+        ],
+        "Otvorenie lode s pevným diskom nepotrebuje diely ani elektrinu": [
+          "Otevření lodi s pevným diskem nepotřebuje díly ani elektřinu",
+          "Opening a crashed drop pod needs no parts or power"
+        ],
+        "Pridať FICSIT kupóny": [
+          "Přidat FICSIT kupony",
+          "Add FICSIT Coupons"
+        ],
+        "Počet kupónov, vytlačíš si ich v AWESOME Sinku": [
+          "Počet kuponů, vytiskneš si je v AWESOME Sinku",
+          "Number of coupons, print them at the AWESOME Sink"
+        ],
+        "Kupóny: {0:N0}": [
+          "Kupony: {0:N0}",
+          "Coupons: {0:N0}"
+        ],
+        "Body AWESOME Sinku": [
+          "Body AWESOME Sinku",
+          "AWESOME Sink Points"
+        ],
+        "Násobok bodov za každý predmet": [
+          "Násobek bodů za každý předmět",
+          "Multiplier of the points for every item"
+        ],
+        "Pravidelný alternatívny recept": [
+          "Pravidelný alternativní recept",
+          "Alternate Recipe Drop"
+        ],
+        "Každých toľko minút hra odomkne náhodný alternatívny recept": [
+          "Každých tolik minut hra odemkne náhodný alternativní recept",
+          "Unlocks a random alternate recipe every this many minutes"
+        ],
+        "Zabitie jedným zásahom": [
+          "Zabití jedním zásahem",
+          "One-Hit Kills"
+        ],
+        "Nepriateľské stvorenia padnú od prvého zásahu": [
+          "Nepřátelská stvoření padnou od prvního zásahu",
+          "Hostile creatures die from the first hit"
+        ],
+        "Poškodenie zbraní": [
+          "Poškození zbraní",
+          "Weapon Damage"
+        ],
+        "Násobok poškodenia tvojich zbraní": [
+          "Násobek poškození tvých zbraní",
+          "Multiplier of your weapon damage"
+        ],
+        "Nekonečná munícia": [
+          "Nekonečná munice",
+          "Unlimited Ammo"
+        ],
+        "Zásobník nabitej zbrane ostáva plný": [
+          "Zásobník nabité zbraně zůstává plný",
+          "The magazine of a loaded weapon stays full"
+        ],
+        "Okamžité prebíjanie": [
+          "Okamžité přebíjení",
+          "Instant Reload"
+        ],
+        "Zbrane sa prebijú hneď": [
+          "Zbraně se přebijí hned",
+          "Weapons reload at once"
+        ],
+        "Rýchlosť streľby": [
+          "Rychlost střelby",
+          "Fire Rate"
+        ],
+        "Násobok rýchlosti streľby": [
+          "Násobek rychlosti střelby",
+          "Multiplier of the fire rate"
+        ],
+        "Bez rozptylu": [
+          "Bez rozptylu",
+          "No Weapon Spread"
+        ],
+        "Zbrane strieľajú presne na zameriavač": [
+          "Zbraně střílejí přesně na zaměřovač",
+          "Weapons shoot exactly at the crosshair"
+        ],
+        "Dosah výbuchu": [
+          "Dosah výbuchu",
+          "Explosion Radius"
+        ],
+        "Násobok polomeru výbuchu tvojej munície": [
+          "Násobek poloměru výbuchu tvé munice",
+          "Multiplier of the explosion radius of your ammunition"
+        ],
+        "Dosah zbraní na blízko": [
+          "Dosah zbraní na blízko",
+          "Melee Range"
+        ],
+        "Násobok dosahu Xeno-Zappera a Xeno-Bashera": [
+          "Násobek dosahu Xeno-Zapperu a Xeno-Basheru",
+          "Multiplier of the Xeno-Zapper and Xeno-Basher reach"
+        ],
+        "Neviditeľnosť": [
+          "Neviditelnost",
+          "Invisibility"
+        ],
+        "Stvorenia na teba neútočia": [
+          "Stvoření na tebe neútočí",
+          "Creatures do not attack you"
+        ],
+        "Zabiť stvorenia v okolí": [
+          "Zabít stvoření v okolí",
+          "Kill Nearby Creatures"
+        ],
+        "Nepriateľské stvorenia do zadaného počtu metrov; skrotené ostanú": [
+          "Nepřátelská stvoření do zadaného počtu metrů; ochočená zůstanou",
+          "Hostile creatures within the given metres; tamed ones stay"
+        ],
+        "V okolí: {0:N0}": [
+          "V okolí: {0:N0}",
+          "Nearby: {0:N0}"
+        ],
+        "Bez nových stvorení": [
+          "Bez nových stvoření",
+          "No Creature Spawns"
+        ],
+        "Nové stvorenia sa neobjavujú": [
+          "Nová stvoření se neobjevují",
+          "No new creatures appear"
+        ],
+        "Bez pavúkov": [
+          "Bez pavouků",
+          "No Arachnids"
+        ],
+        "Namiesto štipcov sa objavujú iné stvorenia": [
+          "Místo štípačů se objevují jiná stvoření",
+          "Other creatures appear instead of stingers"
+        ],
+        "Zmraziť stvorenia": [
+          "Zmrazit stvoření",
+          "Freeze Creatures"
+        ],
+        "Všetky stvorenia stoja na mieste": [
+          "Všechna stvoření stojí na místě",
+          "All creatures stand still"
+        ],
+        "Korisť zo stvorení": [
+          "Kořist ze stvoření",
+          "Creature Drops"
+        ],
+        "Násobok koristi zo stvorení zabitých do 150 m": [
+          "Násobek kořisti ze stvoření zabitých do 150 m",
+          "Multiplier of the drops from creatures killed within 150 m"
+        ],
+        "Nájazd divej zveri": [
+          "Nájezd divé zvěře",
+          "Wildlife Surge"
+        ],
+        "Každých toľko minút zaútočí 5 stvorení z okolia": [
+          "Každých tolik minut zaútočí 5 stvoření z okolí",
+          "5 local creatures attack every this many minutes"
+        ],
+        "Lov na odmenu": [
+          "Lov na odměnu",
+          "Bounty Hunt"
+        ],
+        "Počet kupónov v AWESOME Sinku za každé stvorenie zabité do 150 m": [
+          "Počet kuponů za každé stvoření zabité do 150 m",
+          "Coupons for every creature killed within 150 m"
+        ],
+        "Rýchlosť výroby": [
+          "Rychlost výroby",
+          "Production Speed"
+        ],
+        "Násobok rýchlosti strojov a ťažby": [
+          "Násobek rychlosti strojů a těžby",
+          "Multiplier of machine and mining speed"
+        ],
+        "Pretaktovanie bez úlomkov energie": [
+          "Přetaktování bez úlomků energie",
+          "Overclock Without Power Shards"
+        ],
+        "Každý stroj sa dá nastaviť až na 250 %": [
+          "Každý stroj lze nastavit až na 250 %",
+          "Every machine can be set up to 250%"
+        ],
+        "Zosilnenie bez Somersloopov": [
+          "Zesílení bez Somersloopů",
+          "Amplify Without Somersloops"
+        ],
+        "Každý stroj s touto možnosťou dokáže zdvojnásobiť výrobu": [
+          "Každý stroj s touto možností dokáže zdvojnásobit výrobu",
+          "Every machine that supports it can double its output"
+        ],
+        "Nekonečné suroviny strojov": [
+          "Nekonečné suroviny strojů",
+          "Unlimited Machine Ingredients"
+        ],
+        "Stroje s nastaveným receptom majú suroviny stále doplnené": [
+          "Stroje s nastaveným receptem mají suroviny stále doplněné",
+          "Machines with a recipe always have their ingredients"
+        ],
+        "Čisté náleziská": [
+          "Čistá naleziště",
+          "Pure Resource Nodes"
+        ],
+        "Všetky náleziská majú čistotu „čisté“ (nové aj existujúce bane)": [
+          "Všechna naleziště mají čistotu „čisté“ (nové i stávající doly)",
+          "Every node counts as pure (new and existing miners)"
+        ],
+        "Nekonečná elektrina": [
+          "Nekonečná elektřina",
+          "Unlimited Power"
+        ],
+        "Stroje nepotrebujú elektrinu": [
+          "Stroje nepotřebují elektřinu",
+          "Machines do not need power"
+        ],
+        "Bez vyhodených poistiek": [
+          "Bez vyhozených pojistek",
+          "No Blown Fuses"
+        ],
+        "Vyhodená poistka sa hneď sama zapne": [
+          "Vyhozená pojistka se hned sama zapne",
+          "A blown fuse resets itself at once"
+        ],
+        "Nekonečné palivo generátorov": [
+          "Nekonečné palivo generátorů",
+          "Unlimited Generator Fuel"
+        ],
+        "Generátory bežia bez paliva": [
+          "Generátory běží bez paliva",
+          "Generators run without fuel"
+        ],
+        "Bez jadrového odpadu": [
+          "Bez jaderného odpadu",
+          "No Nuclear Waste"
+        ],
+        "Jadrové elektrárne nevyrábajú odpad": [
+          "Jaderné elektrárny nevyrábějí odpad",
+          "Nuclear power plants produce no waste"
+        ],
+        "Generátory bez vody": [
+          "Generátory bez vody",
+          "Run Generators Without Water"
+        ],
+        "Uhoľné a jadrové elektrárne nepotrebujú vodu": [
+          "Uhelné a jaderné elektrárny nepotřebují vodu",
+          "Coal and nuclear power plants need no water"
+        ],
+        "Dosah stavania": [
+          "Dosah stavění",
+          "Build Range"
+        ],
+        "Násobok dosahu stavacej pištole": [
+          "Násobek dosahu stavební pistole",
+          "Multiplier of the build gun reach"
+        ],
+        "Stavanie bez voľného miesta": [
+          "Stavění bez volného místa",
+          "Build Without Clearance"
+        ],
+        "Budovy sa môžu prekrývať": [
+          "Budovy se mohou překrývat",
+          "Buildings may overlap"
+        ],
+        "Okamžité rozoberanie": [
+          "Okamžité rozebírání",
+          "Instant Dismantle"
+        ],
+        "Rozobratie budovy netreba držať": [
+          "Rozebrání budovy není třeba držet",
+          "No need to hold the button to dismantle"
+        ],
+        "Limit hromadného rozoberania": [
+          "Limit hromadného rozebírání",
+          "Mass Dismantle Limit"
+        ],
+        "Násobok počtu budov (v hre 50)": [
+          "Násobek počtu budov (ve hře 50)",
+          "Multiplier of the number of buildings (50 in the game)"
+        ],
+        "Zoop strojov": [
+          "Zoop strojů",
+          "Zoop Machines"
+        ],
+        "Aj stroje sa dajú stavať v rade naraz (režim stavania Zoop)": [
+          "I stroje lze stavět v řadě najednou (režim stavění Zoop)",
+          "Machines can be built in a row too (Zoop build mode)"
+        ],
+        "Limit zoopu": [
+          "Limit zoopu",
+          "Zoop Limit"
+        ],
+        "Násobok počtu kusov postavených naraz": [
+          "Násobek počtu kusů postavených najednou",
+          "Multiplier of how many pieces are built at once"
+        ],
+        "Neobmedzené pripojenia káblov": [
+          "Neomezená připojení kabelů",
+          "Unlimited Power Connections"
+        ],
+        "Na stĺp aj stroj sa dá pripojiť až 250 káblov": [
+          "Na sloup i stroj lze připojit až 250 kabelů",
+          "Up to 250 cables on every pole and machine"
+        ],
+        "Dĺžka pásov, potrubí a káblov": [
+          "Délka pásů, potrubí a kabelů",
+          "Belt, Pipe and Cable Length"
+        ],
+        "Násobok najväčšej dĺžky jedného kusa": [
+          "Násobek největší délky jednoho kusu",
+          "Multiplier of the maximum length of one piece"
+        ],
+        "Rýchlosť pásov": [
+          "Rychlost pásů",
+          "Conveyor Speed"
+        ],
+        "Násobok rýchlosti dopravníkov": [
+          "Násobek rychlosti dopravníků",
+          "Multiplier of the conveyor speed"
+        ],
+        "Prietok potrubí": [
+          "Průtok potrubí",
+          "Pipe Flow"
+        ],
+        "Násobok najväčšieho prietoku": [
+          "Násobek největšího průtoku",
+          "Multiplier of the maximum flow"
+        ],
+        "Okamžitá motorová píla": [
+          "Okamžitá motorová pila",
+          "Instant Chainsaw"
+        ],
+        "Strom padne hneď": [
+          "Strom padne hned",
+          "Trees fall at once"
+        ],
+        "Záber motorovej píly": [
+          "Záběr motorové pily",
+          "Chainsaw Area"
+        ],
+        "Násobok okruhu, v ktorom píla zoberie aj okolité rastliny": [
+          "Násobek okruhu, ve kterém pila sebere i okolní rostliny",
+          "Multiplier of the area cleared around the cut tree"
+        ],
+        "Dosah skenera objektov": [
+          "Dosah skeneru objektů",
+          "Object Scanner Range"
+        ],
+        "Násobok dosahu ručného skenera": [
+          "Násobek dosahu ručního skeneru",
+          "Multiplier of the handheld scanner range"
+        ],
+        "Rýchlosť hry": [
+          "Rychlost hry",
+          "Game Speed"
+        ],
+        "Násobok rýchlosti celej hry (0,1 – 20)": [
+          "Násobek rychlosti celé hry (0,1 – 20)",
+          "Speed multiplier of the whole game (0.1 – 20)"
+        ],
+        "Kamera z tretej osoby": [
+          "Kamera z třetí osoby",
+          "Third Person Camera"
+        ],
+        "Hodnota je vzdialenosť kamery v metroch": [
+          "Hodnota je vzdálenost kamery v metrech",
+          "The value is the camera distance in metres"
+        ],
+        "Nekonečné palivo vozidiel": [
+          "Nekonečné palivo vozidel",
+          "Unlimited Vehicle Fuel"
+        ],
+        "Vozidlá jazdia aj s prázdnou nádržou": [
+          "Vozidla jezdí i s prázdnou nádrží",
+          "Vehicles drive even with an empty tank"
+        ],
+        "Rýchlosť vozidiel": [
+          "Rychlost vozidel",
+          "Vehicle Speed"
+        ],
+        "Násobok sily motora vozidiel": [
+          "Násobek síly motoru vozidel",
+          "Multiplier of the vehicle engine power"
+        ],
+        "Rýchlosť vlakov": [
+          "Rychlost vlaků",
+          "Train Speed"
+        ],
+        "Násobok najvyššej rýchlosti vlakov": [
+          "Násobek nejvyšší rychlosti vlaků",
+          "Multiplier of the top speed of trains"
+        ],
+        "Okamžité nakladanie vlakov a vozidiel": [
+          "Okamžité nakládání vlaků a vozidel",
+          "Instant Train and Truck Loading"
+        ],
+        "Nákladné stanice vlakov aj vozidiel nečakajú": [
+          "Nákladní stanice vlaků i vozidel nečekají",
+          "Freight platforms and truck stations do not wait"
+        ],
+        "Rýchlosť dronov": [
+          "Rychlost dronů",
+          "Drone Speed"
+        ],
+        "Násobok rýchlosti letu dronov": [
+          "Násobek rychlosti letu dronů",
+          "Multiplier of the drone flying speed"
+        ],
+        "Postaviť vozidlo na kolesá": [
+          "Postavit vozidlo na kola",
+          "Flip Vehicle"
+        ],
+        "Prevráti späť vozidlo, v ktorom sedíš": [
+          "Převrátí zpět vozidlo, ve kterém sedíš",
+          "Puts the vehicle you sit in back on its wheels"
+        ],
+        "Privolať vozidlo": [
+          "Přivolat vozidlo",
+          "Bring Vehicle to Me"
+        ],
+        "Najbližšie vozidlo sa presunie pred teba": [
+          "Nejbližší vozidlo se přesune před tebe",
+          "Moves the nearest vehicle in front of you"
+        ],
+        "Jazda pod vodou": [
+          "Jízda pod vodou",
+          "Drive Underwater"
+        ],
+        "Voda nevypne motor vozidla": [
+          "Voda nevypne motor vozidla",
+          "Water does not stop the vehicle engine"
+        ],
+        "Nastaviť čas dňa": [
+          "Nastavit čas dne",
+          "Time of Day"
+        ],
+        "Hodina 0 – 24, napríklad 6,5 = 6:30": [
+          "Hodina 0 – 24, například 6,5 = 6:30",
+          "Hour 0 – 24, for example 6.5 = 6:30"
+        ],
+        "Zastaviť čas dňa": [
+          "Zastavit čas dne",
+          "Freeze Time"
+        ],
+        "Slnko sa nehýbe, hra beží ďalej": [
+          "Slunce se nehýbe, hra běží dál",
+          "The sun stands still, the game goes on"
+        ],
+        "Rýchlosť dňa": [
+          "Rychlost dne",
+          "Time of Day Speed"
+        ],
+        "Násobok rýchlosti plynutia dňa a noci": [
+          "Násobek rychlosti plynutí dne a noci",
+          "Multiplier of the day and night speed"
+        ],
+        "Počasie": [
+          "Počasí",
+          "Weather"
+        ],
+        "Zvolené počasie ostane, kým nevyberieš iné alebo Automatické": [
+          "Zvolené počasí zůstane, dokud nevybereš jiné nebo Automatické",
+          "The chosen weather stays until you pick another one or Automatic"
+        ],
+        "Bez hmly": [
+          "Bez mlhy",
+          "No Fog"
+        ],
+        "Vypne hmlu, vidíš až na obzor": [
+          "Vypne mlhu, vidíš až na obzor",
+          "Removes the fog so you can see to the horizon"
+        ],
+        "Odhaliť mapu": [
+          "Odhalit mapu",
+          "Reveal Map"
+        ],
+        "Celá mapa bez čiernych miest": [
+          "Celá mapa bez černých míst",
+          "The whole map without black areas"
+        ],
+        "Zobraziť všetky náleziská": [
+          "Zobrazit všechna naleziště",
+          "Show All Resource Nodes"
+        ],
+        "Všetky náleziská surovín na mape a kompase": [
+          "Všechna naleziště surovin na mapě a kompasu",
+          "Every resource node on the map and the compass"
+        ],
+        "Odstrániť balvany v okolí": [
+          "Odstranit balvany v okolí",
+          "Clear Nearby Boulders"
+        ],
+        "Zničiteľné skaly a plynové stĺpy do zadaného počtu metrov, natrvalo": [
+          "Zničitelné skály a plynové sloupy do zadaného počtu metrů, natrvalo",
+          "Destructible rocks and gas pillars within the given metres, permanently"
+        ],
+        "Odstrániť rastliny v okolí": [
+          "Odstranit rostliny v okolí",
+          "Clear Nearby Foliage"
+        ],
+        "Stromy a kríky do zadaného počtu metrov, natrvalo": [
+          "Stromy a keře do zadaného počtu metrů, natrvalo",
+          "Trees and bushes within the given metres, permanently"
+        ],
+        "Hon za pokladom": [
+          "Hon za pokladem",
+          "Scavenger Hunt"
+        ],
+        "Každých toľko minút sa do 200 m od teba objaví debna s materiálom": [
+          "Každých tolik minut se do 200 m od tebe objeví bedna s materiálem",
+          "A crate of parts appears within 200 m of you every this many minutes"
+        ],
+        "Teleport na značku": [
+          "Teleport na značku",
+          "Teleport to Map Marker"
+        ],
+        "Na poslednú značku, ktorú si pridal na mapu": [
+          "Na poslední značku, kterou jsi přidal na mapu",
+          "To the last marker you added to the map"
+        ],
+        "Teleport k HUB-u": [
+          "Teleport k HUBu",
+          "Teleport to HUB"
+        ],
+        "Na strechu tvojho HUB-u alebo vedľa neho": [
+          "Na střechu tvého HUBu nebo vedle něj",
+          "Onto or next to your HUB"
+        ],
+        "Teleport k zberateľskému predmetu": [
+          "Teleport ke sběratelskému předmětu",
+          "Teleport to Selected Collectible"
+        ],
+        "K najbližšiemu, ktorý si ešte nezobral": [
+          "K nejbližšímu, který jsi ještě nesebral",
+          "To the nearest one you have not collected yet"
+        ],
+        "Teleport do oblasti": [
+          "Teleport do oblasti",
+          "Teleport to Region"
+        ],
+        "Doprostred zvolenej oblasti mapy": [
+          "Doprostřed zvolené oblasti mapy",
+          "To the middle of the chosen map region"
+        ],
+        "Teleport na zameriavač": [
+          "Teleport na zaměřovač",
+          "Teleport to Crosshair"
+        ],
+        "Na miesto, kam sa pozeráš (do 2 km)": [
+          "Na místo, kam se díváš (do 2 km)",
+          "To the place you are looking at (up to 2 km)"
+        ],
+        "Teleport k debne po smrti": [
+          "Teleport k bedně po smrti",
+          "Teleport to Death Crate"
+        ],
+        "K najbližšej debne s vecami, ktoré ti po smrti vypadli": [
+          "K nejbližší bedně s věcmi, které ti po smrti vypadly",
+          "To the nearest crate with the items you dropped when you died"
+        ],
+        "Teleport späť": [
+          "Teleport zpět",
+          "Teleport Back"
+        ],
+        "Tam, kde si bol pred posledným teleportom": [
+          "Tam, kde jsi byl před posledním teleportem",
+          "To where you were before the last teleport"
+        ],
+        "Náhodný výsadok": [
+          "Náhodný výsadek",
+          "Random Drop Zone"
+        ],
+        "Na náhodné miesto na mape": [
+          "Na náhodné místo na mapě",
+          "To a random place on the map"
+        ],
+        "Jeden život": [
+          "Jeden život",
+          "One Life"
+        ],
+        "Po smrti sa hra vráti do hlavnej ponuky; uložené hry ostanú": [
+          "Po smrti se hra vrátí do hlavní nabídky; uložené hry zůstanou",
+          "After death the game returns to the main menu; saves stay"
+        ],
+        "Silnejšia radiácia a plyn": [
+          "Silnější radiace a plyn",
+          "Double Hazard Damage"
+        ],
+        "Násobok poškodenia radiáciou a plynom": [
+          "Násobek poškození radiací a plynem",
+          "Multiplier of radiation and gas damage"
+        ],
+        "Bez obnovy zdravia": [
+          "Bez obnovy zdraví",
+          "No Health Regeneration"
+        ],
+        "Zdravie sa samo neobnovuje": [
+          "Zdraví se samo neobnovuje",
+          "Health does not come back by itself"
+        ],
+        "Po smrti stratíš aj výstroj": [
+          "Po smrti ztratíš i výstroj",
+          "Drop Equipment On Death"
+        ],
+        "V debne ostanú všetky veci aj výstroj": [
+          "V bedně zůstanou všechny věci i výstroj",
+          "All items and equipment stay in the crate"
+        ],
+        "Preťaženie": [
+          "Přetížení",
+          "Overloaded"
+        ],
+        "Čím plnší inventár, tým pomalší pohyb": [
+          "Čím plnější inventář, tím pomalejší pohyb",
+          "The fuller the inventory, the slower you move"
+        ],
+        "Drahšie súčiastky": [
+          "Dražší součástky",
+          "Costly Parts"
+        ],
+        "Násobok surovín v receptoch (okrem budov)": [
+          "Násobek surovin v receptech (kromě budov)",
+          "Multiplier of recipe ingredients (except buildings)"
+        ],
+        "Drahší vesmírny výťah": [
+          "Dražší vesmírný výtah",
+          "Costly Space Elevator"
+        ],
+        "Násobok dielov pre vesmírny výťah": [
+          "Násobek dílů pro vesmírný výtah",
+          "Multiplier of the space elevator parts"
+        ],
+        "Drahšie odomykanie": [
+          "Dražší odemykání",
+          "Costly Unlocks"
+        ],
+        "Násobok ceny míľnikov, výskumu a obchodu": [
+          "Násobek ceny milníků, výzkumu a obchodu",
+          "Cost multiplier of milestones, research and the shop"
+        ],
+        "Drahšie opravy havarovaných lodí": [
+          "Dražší opravy havarovaných lodí",
+          "Costly Drop Pod Repairs"
+        ],
+        "Násobok dielov a elektriny na otvorenie": [
+          "Násobek dílů a elektřiny na otevření",
+          "Multiplier of the parts and power needed to open them"
+        ],
+        "Slabšie zbrane": [
+          "Slabší zbraně",
+          "Weak Weapons"
+        ],
+        "Poškodenie tvojich zbraní sa vydelí týmto číslom": [
+          "Poškození tvých zbraní se vydělí tímto číslem",
+          "Your weapon damage is divided by this number"
+        ],
+        "Vyššia spotreba vozidiel": [
+          "Vyšší spotřeba vozidel",
+          "Fuel Hungry Vehicles"
+        ],
+        "Násobok spotreby paliva vozidiel": [
+          "Násobek spotřeby paliva vozidel",
+          "Multiplier of the vehicle fuel consumption"
+        ],
+        "Agresívnejšie stvorenia": [
+          "Agresivnější stvoření",
+          "Aggressive Creatures"
+        ],
+        "Stvorenia si ťa všimnú a zaútočia toľkokrát rýchlejšie": [
+          "Stvoření si tě všimnou a zaútočí tolikrát rychleji",
+          "Creatures notice and attack you this many times faster"
+        ],
+        "Vyššie prijaté poškodenie": [
+          "Vyšší přijaté poškození",
+          "Double Damage Taken"
+        ],
+        "Násobok každého poškodenia, ktoré dostaneš": [
+          "Násobek každého poškození, které dostaneš",
+          "Multiplier of all damage you take"
+        ],
+        "Rýchlejšie stvorenia": [
+          "Rychlejší stvoření",
+          "Faster Creatures"
+        ],
+        "Násobok rýchlosti nepriateľských stvorení": [
+          "Násobek rychlosti nepřátelských stvoření",
+          "Speed multiplier of hostile creatures"
+        ],
+        "Vyššia spotreba strojov": [
+          "Vyšší spotřeba strojů",
+          "Power Hungry Machines"
+        ],
+        "Násobok spotreby elektriny": [
+          "Násobek spotřeby elektřiny",
+          "Multiplier of the power consumption"
+        ],
+        "Pomalšia výroba": [
+          "Pomalejší výroba",
+          "Slow Production"
+        ],
+        "Výroba a ťažba sa toľkokrát spomalia": [
+          "Výroba a těžba se tolikrát zpomalí",
+          "Production and mining are this many times slower"
+        ],
+        "Automatické": [
+          "Automatické",
+          "Automatic"
+        ],
+        "Jasno": [
+          "Jasno",
+          "Clear"
+        ],
+        "Bežné": [
+          "Běžné",
+          "Normal"
+        ],
+        "Zamračené": [
+          "Zamračeno",
+          "Overcast"
+        ],
+        "Slabý dážď": [
+          "Slabý déšť",
+          "Light rain"
+        ],
+        "Dážď": [
+          "Déšť",
+          "Rain"
+        ],
+        "Silný dážď": [
+          "Silný déšť",
+          "Heavy rain"
+        ],
+        "Búrka": [
+          "Bouřka",
+          "Thunderstorm"
+        ],
+        "Slabý vietor": [
+          "Slabý vítr",
+          "Light wind"
+        ],
+        "Vietor": [
+          "Vítr",
+          "Wind"
+        ],
+        "Silný vietor": [
+          "Silný vítr",
+          "Strong wind"
+        ],
+        "Dúha": [
+          "Duha",
+          "Rainbow"
+        ],
+        "Dvojitá dúha": [
+          "Dvojitá duha",
+          "Double rainbow"
+        ],
+        "Polárna žiara": [
+          "Polární záře",
+          "Aurora"
+        ],
+        "Havarovaná loď (pevný disk)": [
+          "Havarovaná loď (pevný disk)",
+          "Crashed drop pod (hard drive)"
+        ],
+        "Slimák energie (hociktorý)": [
+          "Energetický slimák (kterýkoli)",
+          "Power slug (any)"
+        ],
+        "Modrý slimák energie": [
+          "Modrý energetický slimák",
+          "Blue power slug"
+        ],
+        "Žltý slimák energie": [
+          "Žlutý energetický slimák",
+          "Yellow power slug"
+        ],
+        "Fialový slimák energie": [
+          "Fialový energetický slimák",
+          "Purple power slug"
+        ],
+        "Somersloop": [
+          "Somersloop",
+          "Somersloop"
+        ],
+        "Mercerova guľa": [
+          "Mercerova koule",
+          "Mercer Sphere"
+        ],
+        "Paleberry": [
+          "Paleberry",
+          "Paleberry"
+        ],
+        "Berylový orech": [
+          "Berylový ořech",
+          "Beryl Nut"
+        ],
+        "Slaninová huba": [
+          "Slaninová houba",
+          "Bacon Agaric"
+        ],
+        "Trávnaté pláne": [
+          "Travnaté pláně",
+          "Grass Fields"
+        ],
+        "Skalnatá púšť": [
+          "Skalnatá poušť",
+          "Rocky Desert"
+        ],
+        "Severný les": [
+          "Severní les",
+          "Northern Forest"
+        ],
+        "Piesočná púšť": [
+          "Písečná poušť",
+          "Dune Desert"
+        ],
+        "Západný dunový les": [
+          "Západní dunový les",
+          "Western Dune Forest"
+        ],
+        "Kráterové jazerá": [
+          "Kráterová jezera",
+          "Crater Lakes"
+        ],
+        "Pobrežie veží": [
+          "Pobřeží věží",
+          "Spire Coast"
+        ],
+        "Púštny kaňon": [
+          "Pouštní kaňon",
+          "Desert Canyons"
+        ],
+        "Jazerný les": [
+          "Jezerní les",
+          "Lake Forest"
+        ],
+        "Labyrintový kaňon": [
+          "Labyrintový kaňon",
+          "Maze Canyons"
+        ],
+        "Polia červeného bambusu": [
+          "Pole červeného bambusu",
+          "Red Bamboo Fields"
+        ],
+        "Červená džungľa": [
+          "Červená džungle",
+          "Red Jungle"
+        ],
+        "Džungľové veže": [
+          "Džunglové věže",
+          "Jungle Spires"
+        ],
+        "Titánsky les": [
+          "Titánský les",
+          "Titan Forest"
+        ],
+        "Močiar": [
+          "Močál",
+          "Swamp"
+        ],
+        "Útesy priepasti": [
+          "Útesy propasti",
+          "Abyss Cliffs"
+        ],
+        "Modrý kráter": [
+          "Modrý kráter",
+          "Blue Crater"
+        ],
+        "Južný les": [
+          "Jižní les",
+          "Southern Forest"
+        ],
+        "Adaptívna riadiaca jednotka": [
+          "Adaptivní řídicí jednotka",
+          "Adaptive Control Unit"
+        ],
+        "AI Expansion Server": [
+          "Server pro rozšíření AI",
+          "AI Expansion Server"
+        ],
+        "Alien DNA Capsule": [
+          "Kapsle s mimozemským DNA",
+          "Alien DNA Capsule"
+        ],
+        "Alien Power Matrix": [
+          "Mimozemská energetická matrice",
+          "Alien Power Matrix"
+        ],
+        "Automatizované vedenie": [
+          "Automatická kabeláž",
+          "Automated Wiring"
+        ],
+        "Balená kyselina dusičná": [
+          "Zabalená kyselina dusičná",
+          "Packaged Nitric Acid"
+        ],
+        "Balená kyselina sírová": [
+          "Zabalená kyselina sírová",
+          "Packaged Sulfuric Acid"
+        ],
+        "Balená ropa": [
+          "Zabalená ropa",
+          "Packaged Oil"
+        ],
+        "Balená voda": [
+          "Zabalená voda",
+          "Packaged Water"
+        ],
+        "Balená zvyšová ťažká ropa": [
+          "Zabalená zbytková těžká ropa",
+          "Packaged Heavy Oil Residue"
+        ],
+        "Balené palivo": [
+          "Zabalené palivo",
+          "Packaged Fuel"
+        ],
+        "Balené tekuté biopalivo": [
+          "Zabalené kapalné biopalivo",
+          "Packaged Liquid Biofuel"
+        ],
+        "Balené turbopalivo": [
+          "Zabalené turbopalivo",
+          "Packaged Turbofuel"
+        ],
+        "Balený dusík": [
+          "Zabalený dusík",
+          "Packaged Nitrogen Gas"
+        ],
+        "Balený roztok oxidu hlinitého": [
+          "Zabalený roztok aluminy",
+          "Packaged Alumina Solution"
+        ],
+        "Balíček FICSMAS ozdôb": [
+          "Svazek FICSMAS baněk",
+          "FICSMAS Ornament Bundle"
+        ],
+        "Ballistic Warp Drive": [
+          "Balistický warp pohon",
+          "Ballistic Warp Drive"
+        ],
+        "Batéria": [
+          "Baterie",
+          "Battery"
+        ],
+        "Bauxit": [
+          "Bauxit",
+          "Bauxite"
+        ],
+        "Betón": [
+          "Beton",
+          "Concrete"
+        ],
+        "Bezdymový pušný prach": [
+          "Bezdýmný střelný prach",
+          "Smokeless Powder"
+        ],
+        "Biochemical Sculptor": [
+          "Biochemická tiskárna",
+          "Biochemical Sculptor"
+        ],
+        "Biomasa": [
+          "Biomasa",
+          "Biomass"
+        ],
+        "Brokový roxor": [
+          "Brokový roxor",
+          "Shatter Rebar"
+        ],
+        "Catériová ruda": [
+          "Cateriová ruda",
+          "Caterium Ore"
+        ],
+        "Červená FICSMAS ozdoba": [
+          "Červená FICSMAS baňka",
+          "Red FICSMAS Ornament"
+        ],
+        "Chladiaci systém": [
+          "Aktivní chladicí systém",
+          "Cooling System"
+        ],
+        "Cukrobušok": [
+          "Cukro-hůlko-bij",
+          "Candy Cane Basher"
+        ],
+        "Cukrová palička": [
+          "Cukrová hůlka",
+          "Candy Cane"
+        ],
+        "Dark Matter Crystal": [
+          "Krystal z temné hmoty",
+          "Dark Matter Crystal"
+        ],
+        "Detonátor nobeliskov": [
+          "Detonátor Nobelisků",
+          "Nobelisk Detonator"
+        ],
+        "Diamonds": [
+          "Diamanty",
+          "Diamonds"
+        ],
+        "Doska plošných spojov": [
+          "Obvodová deska",
+          "Circuit Board"
+        ],
+        "Drevo": [
+          "Dřevo",
+          "Wood"
+        ],
+        "Drôt": [
+          "Drát",
+          "Wire"
+        ],
+        "Duralový plech": [
+          "Duralový plech",
+          "Alclad Aluminum Sheet"
+        ],
+        "Elektrický úlomok": [
+          "Energetický střep",
+          "Power Shard"
+        ],
+        "Elektromagnetická regulačná tyč": [
+          "Elektromagnetická řídicí tyč",
+          "Electromagnetic Control Rod"
+        ],
+        "Exkluzívny ohňostroj": [
+          "Krásný ohňostroj",
+          "Fancy Fireworks"
+        ],
+        "Fialový elektroslimák": [
+          "Fialový energetický slimák",
+          "Purple Power Slug"
+        ],
+        "Ficsite Ingot": [
+          "Ficsitinový ingot",
+          "Ficsite Ingot"
+        ],
+        "Ficsite Trigon": [
+          "Ficsitinový trigon",
+          "Ficsite Trigon"
+        ],
+        "FICSMAS Actual Snow": [
+          "FICSMAS skutečný sníh",
+          "FICSMAS Actual Snow"
+        ],
+        "FICSMAS Data Cartridge Day 1": [
+          "FICSMAS datová kazeta 1. dne",
+          "FICSMAS Data Cartridge Day 1"
+        ],
+        "FICSMAS Data Cartridge Day 14": [
+          "FICSMAS datová kazeta 14. dne",
+          "FICSMAS Data Cartridge Day 14"
+        ],
+        "FICSMAS Data Cartridge Day 4": [
+          "FICSMAS datová kazeta 4. dne",
+          "FICSMAS Data Cartridge Day 4"
+        ],
+        "FICSMAS Data Cartridge Day 8": [
+          "FICSMAS datová kazeta 8. dne",
+          "FICSMAS Data Cartridge Day 8"
+        ],
+        "FICSMAS konár": [
+          "FICSMAS větvička",
+          "FICSMAS Tree Branch"
+        ],
+        "FICSMAS mašľa": [
+          "FICSMAS mašle",
+          "FICSMAS Bow"
+        ],
+        "FICSMAS zázračná hviezda": [
+          "FICSMAS hvězdice",
+          "FICSMAS Wonder Star"
+        ],
+        "Ficsonium": [
+          "Ficsonium",
+          "Ficsonium"
+        ],
+        "Ficsonium Fuel Rod": [
+          "Ficsoniová palivová tyč",
+          "Ficsonium Fuel Rod"
+        ],
+        "FISCSMAS darček": [
+          "FICSMAS Dárek",
+          "FICSMAS Gift"
+        ],
+        "FISCSMAS veniec": [
+          "FICSMAS věnec",
+          "FICSMAS Wreath"
+        ],
+        "Generátor magnetického poľa": [
+          "Generátor magnetického pole",
+          "Magnetic Field Generator"
+        ],
+        "Guma": [
+          "Pryž",
+          "Rubber"
+        ],
+        "Hliníkové puzdro": [
+          "Hliníková nádoba",
+          "Aluminum Casing"
+        ],
+        "Hliníkový šrot": [
+          "Hliníkový šrot",
+          "Aluminum Scrap"
+        ],
+        "Hog Remains": [
+          "Ostatky vepře",
+          "Hog Remains"
+        ],
+        "Hoverpack": [
+          "Hoverpack",
+          "Hoverpack"
+        ],
+        "Ingot catéria": [
+          "Cateriový ingot",
+          "Caterium Ingot"
+        ],
+        "Ingot hliníka": [
+          "Hliníkový ingot",
+          "Aluminum Ingot"
+        ],
+        "Ingot medi": [
+          "Měděný ingot",
+          "Copper Ingot"
+        ],
+        "Ingot ocele": [
+          "Ocelový ingot",
+          "Steel Ingot"
+        ],
+        "Ingot železa": [
+          "Železný ingot",
+          "Iron Ingot"
+        ],
+        "Inteligentné pláty": [
+          "Logické pláty",
+          "Smart Plating"
+        ],
+        "Iodine-Infused Filter": [
+          "Jódový filtr",
+          "Iodine-Infused Filter"
+        ],
+        "Iskrivý ohňostroj": [
+          "Třpytivý ohňostroj",
+          "Sparkly Fireworks"
+        ],
+        "Jadrové cestoviny": [
+          "Jaderné těstoviny",
+          "Nuclear Pasta"
+        ],
+        "Jadrový Nobelisk": [
+          "Jaderný Nobelisk",
+          "Nuke Nobelisk"
+        ],
+        "Jetpack": [
+          "Jetpack",
+          "Jetpack"
+        ],
+        "Kábel": [
+          "Kabel",
+          "Cable"
+        ],
+        "Kazetový nobelisk": [
+          "Kazetový Nobelisk",
+          "Cluster Nobelisk"
+        ],
+        "Kladka na lanový sklz": [
+          "Elektromagnetická kladka",
+          "Zipline"
+        ],
+        "Kocka na konverziu tlaku": [
+          "Kostka pro přeměnu tlaku",
+          "Pressure Conversion Cube"
+        ],
+        "Kremenný piesok": [
+          "Křemenný písek",
+          "Silica"
+        ],
+        "Kryštál kremeňa": [
+          "Křemenný krystal",
+          "Quartz Crystal"
+        ],
+        "Kryštálový oscilátor": [
+          "Krystalový oscilátor",
+          "Crystal Oscillator"
+        ],
+        "Liečivý inhalátor": [
+          "Léčivý inhalátor",
+          "Medicinal Inhaler"
+        ],
+        "Lisované uhlie": [
+          "Lisované uhlí",
+          "Compacted Coal"
+        ],
+        "Lístie": [
+          "Listí",
+          "Leaves"
+        ],
+        "Medená FICSMAS ozdoba": [
+          "Měděná FICSMAS baňka",
+          "Copper FICSMAS Ornament"
+        ],
+        "Medená ruda": [
+          "Měděná ruda",
+          "Copper Ore"
+        ],
+        "Medený plech": [
+          "Měděný plech",
+          "Copper Sheet"
+        ],
+        "Medený prach": [
+          "Měděný prášek",
+          "Copper Powder"
+        ],
+        "Mimozemská bielkovina": [
+          "Mimozemský protein",
+          "Alien Protein"
+        ],
+        "Modrá FICSMAS ozdoba": [
+          "Modrá FICSMAS baňka",
+          "Blue FICSMAS Ornament"
+        ],
+        "Modrý elektroslimák": [
+          "Modrý energetický slimák",
+          "Blue Power Slug"
+        ],
+        "Modulárny motor": [
+          "Modulární motor",
+          "Modular Engine"
+        ],
+        "Modulárny rám": [
+          "Modulární rám",
+          "Modular Frame"
+        ],
+        "Motor": [
+          "Motor",
+          "Motor"
+        ],
+        "Motorová píla": [
+          "Motorová pila",
+          "Chainsaw"
+        ],
+        "Neural-Quantum Processor": [
+          "Neuronový kvantový procesor",
+          "Neural-Quantum Processor"
+        ],
+        "Nobelisk": [
+          "Nobelisk",
+          "Nobelisk"
+        ],
+        "Non-Fissile Uranium": [
+          "Neštěpitelný uran",
+          "Non-Fissile Uranium"
+        ],
+        "Obmedzovač AI": [
+          "Omezovač AI",
+          "AI Limiter"
+        ],
+        "Oceľová rúra": [
+          "Ocelová trubka",
+          "Steel Pipe"
+        ],
+        "Oceľový nosník": [
+          "Ocelový nosník",
+          "Steel Beam"
+        ],
+        "Ochranný oblek": [
+          "Hazmat oblek",
+          "Hazmat Suit"
+        ],
+        "Omračujúci roxor": [
+          "Omračující roxor",
+          "Stun Rebar"
+        ],
+        "Packaged Ionized Fuel": [
+          "Zabalené ionizované palivo",
+          "Packaged Ionized Fuel"
+        ],
+        "Packaged Rocket Fuel": [
+          "Zabalené raketové palivo",
+          "Packaged Rocket Fuel"
+        ],
+        "Padák": [
+          "Padák",
+          "Parachute"
+        ],
+        "Pamalina": [
+          "Pamalina",
+          "Paleberry"
+        ],
+        "Parádny ohňostroj": [
+          "Sladký ohňostroj",
+          "Sweet Fireworks"
+        ],
+        "Pasívny chladič": [
+          "Pasivní chladič",
+          "Heat Sink"
+        ],
+        "Pečiarka slaninová": [
+          "Slaninovka prašivá",
+          "Bacon Agaric"
+        ],
+        "Pištoľ na roxory": [
+          "Roxorová pistole",
+          "Rebar Gun"
+        ],
+        "Plast": [
+          "Plast",
+          "Plastic"
+        ],
+        "Plutóniová granula": [
+          "Plutoniová peleta",
+          "Plutonium Pellet"
+        ],
+        "Plutóniová palivová tyč": [
+          "Plutoniová palivová tyč",
+          "Plutonium Fuel Rod"
+        ],
+        "Plutonium Waste": [
+          "Plutoniový jaderný odpad",
+          "Plutonium Waste"
+        ],
+        "Plynová maska": [
+          "Plynová maska",
+          "Gas Mask"
+        ],
+        "Plynový filter": [
+          "Plynový filtr",
+          "Gas Filter"
+        ],
+        "Plynový nobelisk": [
+          "Plynový Nobelisk",
+          "Gas Nobelisk"
+        ],
+        "Počítač": [
+          "Počítač",
+          "Computer"
+        ],
+        "Podhubie": [
+          "Podhoubí",
+          "Mycelia"
+        ],
+        "Polymérna živica": [
+          "Polymerní pryskyřice",
+          "Polymer Resin"
+        ],
+        "Pozostatky bodača": [
+          "Ostatky píchavce",
+          "Stinger Remains"
+        ],
+        "Pozostatky liahne": [
+          "Ostatky líhně",
+          "Hatcher Remains"
+        ],
+        "Prádzna fľaša na tekutiny": [
+          "Prázdná tekutinová lahev",
+          "Empty Fluid Tank"
+        ],
+        "Prázdny kanister": [
+          "Prázdný kanystr",
+          "Empty Canister"
+        ],
+        "Prenosný exkavátor": [
+          "Přenosný těžič",
+          "Portable Miner"
+        ],
+        "Puška": [
+          "Puška",
+          "Rifle"
+        ],
+        "Pušný prach": [
+          "Střelný prach",
+          "Black Powder"
+        ],
+        "Rádiová riadiaca jednotka": [
+          "Rádiová řídicí jednotka",
+          "Radio Control Unit"
+        ],
+        "Raketa termálneho pohonu": [
+          "Raketa s termálním pohonem",
+          "Thermal Propulsion Rocket"
+        ],
+        "Reanimated SAM": [
+          "Oživená SAM",
+          "Reanimated SAM"
+        ],
+        "Riadené strelivo do pušky": [
+          "Samonaváděcí munice do pušky",
+          "Homing Rifle Ammo"
+        ],
+        "Riadiaci montážny systém": [
+          "Systém pro řízení výroby",
+          "Assembly Director System"
+        ],
+        "Ropný koks": [
+          "Ropný koks",
+          "Petroleum Coke"
+        ],
+        "Rotor": [
+          "Rotor",
+          "Rotor"
+        ],
+        "Rýchlodrôt": [
+          "Rychlodrát",
+          "Quickwire"
+        ],
+        "Rýchloobuv": [
+          "Turbochůdy",
+          "Blade Runners"
+        ],
+        "SAM Fluctuator": [
+          "SAM fluktuátor",
+          "SAM Fluctuator"
+        ],
+        "Singularity Cell": [
+          "Buňka singularity",
+          "Singularity Cell"
+        ],
+        "Síra": [
+          "Síra",
+          "Sulfur"
+        ],
+        "Skener predmetov": [
+          "Skener předmětů",
+          "Object Scanner"
+        ],
+        "Skrutka": [
+          "Šroubky",
+          "Screws"
+        ],
+        "Snehová guľa": [
+          "Sněhová koule",
+          "Snowball"
+        ],
+        "Spevnený železný plát": [
+          "Vyztužený železný plát",
+          "Reinforced Iron Plate"
+        ],
+        "Spitter Remains": [
+          "Ostatky plivače",
+          "Spitter Remains"
+        ],
+        "Stator": [
+          "Stator",
+          "Stator"
+        ],
+        "Strelivo do pušky": [
+          "Munice do pušky",
+          "Rifle Ammo"
+        ],
+        "Superpočítač": [
+          "Superpočítač",
+          "Supercomputer"
+        ],
+        "Superpozičný oscilátor": [
+          "Superpoziční oscilátor",
+          "Superposition Oscillator"
+        ],
+        "Surový kremeň": [
+          "Surový křemen",
+          "Raw Quartz"
+        ],
+        "Ťažký modulárny rám": [
+          "Silný modulární rám",
+          "Heavy Modular Frame"
+        ],
+        "Textil": [
+          "Tkanina",
+          "Fabric"
+        ],
+        "Time Crystal": [
+          "Časový krystal",
+          "Time Crystal"
+        ],
+        "Tlakový nobelisk": [
+          "Tlakový Nobelisk",
+          "Pulse Nobelisk"
+        ],
+        "Továrenský vozík™": [
+          "Tovární vozík™",
+          "Factory Cart™"
+        ],
+        "Tuhé biopalivo": [
+          "Pevné biopalivo",
+          "Solid Biofuel"
+        ],
+        "Turbo strelivo do pušky": [
+          "Turbo munice do pušky",
+          "Turbo Rifle Ammo"
+        ],
+        "Turbomotor": [
+          "Turbomotor",
+          "Turbo Motor"
+        ],
+        "Uhlie": [
+          "Uhlí",
+          "Coal"
+        ],
+        "Univerzálna konštrukcia": [
+          "Univerzální konstrukce",
+          "Versatile Framework"
+        ],
+        "Urán": [
+          "Uran",
+          "Uranium"
+        ],
+        "Uránová palivová tyč": [
+          "Uranová palivová tyč",
+          "Uranium Fuel Rod"
+        ],
+        "Uránový odpad": [
+          "Uranový jaderný odpad",
+          "Uranium Waste"
+        ],
+        "Uzavretý plutóniový článok": [
+          "Plutoniový článek",
+          "Encased Plutonium Cell"
+        ],
+        "Uzavretý uránový článok": [
+          "Uranový článek",
+          "Encased Uranium Cell"
+        ],
+        "Vápenec": [
+          "Vápenec",
+          "Limestone"
+        ],
+        "Výbušný roxor": [
+          "Výbušný roxor",
+          "Explosive Rebar"
+        ],
+        "Vysokorýchlostný konektor": [
+          "Vysokorychlostní spojka",
+          "High-Speed Connector"
+        ],
+        "Xenobuch": [
+          "Emzákobij",
+          "Xeno-Basher"
+        ],
+        "Xenošok": [
+          "Emzákopal",
+          "Xeno-Zapper"
+        ],
+        "Železná FICSMAS ozdoba": [
+          "Železná FICSMAS baňka",
+          "Iron FICSMAS Ornament"
+        ],
+        "Železná ruda": [
+          "Železná ruda",
+          "Iron Ore"
+        ],
+        "Železná tyč": [
+          "Železná tyč",
+          "Iron Rod"
+        ],
+        "Železný plát": [
+          "Železný plát",
+          "Iron Plate"
+        ],
+        "Železný roxor": [
+          "Železný roxor",
+          "Iron Rebar"
+        ],
+        "Železobetónový nosník": [
+          "Vyztužený betonový nosník",
+          "Encased Industrial Beam"
+        ],
+        "Zlatý továrenský vozík™": [
+          "Zlatý Tovární vozík™",
+          "Golden Factory Cart™"
+        ],
+        "Žltý elektroslimák": [
+          "Žlutý energetický slimák",
+          "Yellow Power Slug"
+        ],
+        "ZMK": [
+          "SAM",
+          "SAM"
+        ],
+        "Zváraný modulárny rám": [
+          "Tavený modulární rám",
+          "Fused Modular Frame"
         ]
       }
     },
